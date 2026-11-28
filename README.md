@@ -4,7 +4,7 @@
 
 1. Download [`Beyond_the_Kelp_Line_2.0.79.html`](Beyond_the_Kelp_Line_2.0.79.html) or start it directly at https://beyond-the-kelp-line.zeittresor.de/
 2. Open it in **Chrome** or **Edge** or **Firefox** on a desktop computer.
-3. Wait a few seconds while the world is built, then press **Dive** or **Screensaver** and enjoy.
+3. Wait a few seconds while the world is built, then press **Dive** (to dive for yourself), **VIM** (to observe an NPC who lives there) or **Screensaver** and enjoy.
 
 <img width="2560" height="1080" alt="2026-11-28 22_00_43-Greenshot" src="https://github.com/user-attachments/assets/99a70124-8ffd-45f8-80c9-c490040dd778" />
 <img width="2560" height="1080" alt="2026-11-28 22_08_34-Greenshot" src="https://github.com/user-attachments/assets/0fcfa68d-a79e-47c3-a5f6-56321279e5bd" />
