@@ -2,7 +2,9 @@
 
 **A dreamy underwater world you can swim through, right in your browser.**
 
-Towering kelp forests, sunbeams pouring through a rippling surface, a sunken ship, manta rays gliding overhead.
+1. Download [`Beyond_the_Kelp_Line_2.0.78.html`](Beyond_the_Kelp_Line_2.0.78.html) or start it directly at https://beyond-the-kelp-line.zeittresor.de/
+2. Open it in **Chrome** or **Edge** or **Firefox** on a desktop computer.
+3. Wait a few seconds while the world is built, then press **Dive** or **Screensaver** and enjoy.
 
 <img width="2560" height="1080" alt="2026-11-28 22_00_43-Greenshot" src="https://github.com/user-attachments/assets/99a70124-8ffd-45f8-80c9-c490040dd778" />
 <img width="2560" height="1080" alt="2026-11-28 22_08_34-Greenshot" src="https://github.com/user-attachments/assets/0fcfa68d-a79e-47c3-a5f6-56321279e5bd" />
@@ -10,12 +12,6 @@ Towering kelp forests, sunbeams pouring through a rippling surface, a sunken shi
 <img width="2560" height="1080" alt="710170152-ee1f1e53-de28-46b4-b46c-34ef48103afc" src="https://github.com/user-attachments/assets/e2d9dd97-f30d-40f8-a784-26e9ef11e1df" />
 <img width="2560" height="1080" alt="2026-11-18 18_52_06-Greenshot" src="https://github.com/user-attachments/assets/6b206345-55e7-42a1-8233-49e386cb6ff2" />
 <img width="2560" height="1080" alt="2026-11-18 18_53_50-Greenshot" src="https://github.com/user-attachments/assets/7e8ab920-5eff-46fa-8efe-d7db05358587" />
-
-## Try it
-
-1. Download [`Beyond_the_Kelp_Line_2.0.78.html`](Beyond_the_Kelp_Line_2.0.78.html) or start it directly at https://beyond-the-kelp-line.zeittresor.de/
-2. Open it in **Chrome** or **Edge** or **Firefox** on a desktop computer.
-3. Wait a few seconds while the world is built, then press **Dive** or **Screensaver** and enjoy.
 
 Nothing to install, and it works offline. It needs a browser with **WebGPU**. If you see *"This scene needs WebGPU"*, update your browser or switch to Chrome / Edge. Do not use this using Smartphone because it could happen that the sound is not working or something like that.
 
