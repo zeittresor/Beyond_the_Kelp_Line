@@ -1,11 +1,16 @@
 <!doctype html>
-<!-- Beyond the Kelp Line 2.0.79
+<!-- Beyond the Kelp Line 2.0.80
 
 Original work: Abyssal Garden by Maksymilian Dendura (Noniv)
 This edition is a substantially modified and expanded fork maintained by Mirko A. Reimers (Zeittresor).
 VIM mode inspired by Michael A. Colicos's Virtual Intelligence Matrix (Quantum Flux).
 VIM character uses CC0 meshes, rig and textures from the MakeHuman Team and system assets contributors.
 VIM dance uses Action_dance from Quaternius' Universal Animation Library, via KinemIQ's CC0 FBX export.
+Night-sky data: HYG v4.1 by David Nash (Astronexus), CC BY-SA 4.0.
+https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+https://creativecommons.org/licenses/by-sa/4.0/
+Changes: magnitude cutoff of 6.2, quantized coordinates, magnitude and B-V color index.
+The data license applies to the adapted stellar catalogue (NIGHT_CATALOG).
 https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0
 
 MIT License
@@ -30,7 +35,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
-<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.0.79</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
+<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.0.80</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
 /* Size each control label for both languages. The hidden copy affects only layout. */
 .ui-copy {
   display:inline-grid;
@@ -626,8 +631,27 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
 #xr-main-status:not(:empty) { display:block; grid-column:1/-1; }
 #xr-exit[hidden] { display:none; }
 #xr-exit:not([hidden]) { position:fixed; display:block; z-index:12; top:.7rem; right:.7rem; font-size:.86rem; padding:.5em .85em; }
+#dive-tools[hidden],#dive-tools [hidden],#dive-actions [hidden]{display:none}
+#dive-tools {position:fixed;bottom:.85rem;left:.85rem;z-index:3;display:grid;grid-template-columns:auto auto;gap:.35rem;align-items:center}
+#dive-tools button {font-size:.69rem;text-transform:none;letter-spacing:.02em;padding:.46rem .65rem;border:1px solid #77c8db8c;background:#0a2533df;color:#e7faff;box-shadow:none}
+#dive-view[aria-pressed=true] {background:#205566}
+#dive-interact,#dive-activity {grid-column:1/-1;justify-self:start}
+#dive-activity {font-size:.78rem;color:#fff2d9;text-shadow:0 1px 4px #001018;background:#0a2533df;padding:.36rem .55rem;border-radius:.35rem}
+#dive-actions {margin:.75rem 0;text-align:left;border:1px solid #66acc366;border-radius:.5rem;padding:.58rem}
+#dive-actions summary {cursor:pointer;font-weight:700}
+#dive-resources {display:block;margin:.55rem 0;font-size:.79rem;color:#c7eef4}
+#dive-kit-actions,#dive-outfit {display:grid;gap:.38rem}
+#dive-chest,#dive-books {margin-top:.65rem}
+#dive-chest-controls article,#dive-book-content section {margin-top:.55rem}
+#dive-chest-controls div {display:flex;justify-content:space-between;align-items:center;gap:.3rem;margin:.23rem 0;font-size:.72rem}
+#dive-chest-controls button,#dive-book-content button {font-size:.68rem;text-transform:none;letter-spacing:0;padding:.29rem .43rem}
+#dive-book-content p {font-size:.8rem;color:#dceff6}
+#dive-kit-actions button {padding:.36rem .58rem;width:100%;justify-content:space-between;font-size:.73rem;text-transform:none;letter-spacing:0;white-space:normal;text-align:left}
+#dive-kit-actions button span+small {opacity:.79;text-align:right;padding-left:.5rem}
+#dive-outfit label {display:grid;grid-template-columns:minmax(5.6rem,.62fr) 1fr;gap:.34rem;align-items:center;font-size:.78rem}
+#dive-outfit select {width:100%;background:#102f3a;color:#eafaff;border:1px solid #64afc884;border-radius:.34rem;padding:.3rem}
 </style></head><body class=l><canvas id=c></canvas><div id=m><h1>Beyond the Kelp Line</h1><div id=a><div id=l><div id=p role=progressbar aria-label="Ladefortschritt" aria-valuemin=0 aria-valuemax=100 aria-valuenow=0><i id=b></i></div><p id=s>Der Tauchgang wird vorbereitet …</p><pre id=graphics-details hidden></pre><button id=retry-load type=button hidden>Mit niedrigen Details neu starten</button></div><div id=g><div id=menu-actions><button id=d>Abtauchen</button><button id=vim-start type=button>VIM beobachten</button><button id=drift-start type=button>Bildschirmschoner</button><button id=settings-open type=button aria-expanded=false aria-controls=settings>Einstellungen</button><div id=xr-menu hidden><button id=xr-dive type=button>In VR abtauchen</button>
-<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.0.79</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p></div><div id=k><p><i><b>W</b><b>A</b><b>S</b><b>D</b></i><span class=help-description>Schwimmen</span><i><b>Q</b><b>Leertaste</b></i><span class=help-description>Ab- / Auftauchen, an Land springen</span><i><b>Umschalt</b></i><span class=help-description>Schneller</span><i><b>1</b>–<b>6</b></i><span class=help-description>Kelpbecken</span><i><b>7</b>–<b>0</b></i><span class=help-description>Nahe Gebiete</span><i><b>F2</b>–<b>F5</b></i><span class=help-description>Außenregionen</span><i><b>I</b></i><span class=help-description>Inventar</span></p><p><i><b>Esc</b></i><span id=escape-hint>Menü</span><i><b>E</b></i><span class=help-description>Tauchlampe</span><i><b>Umschalt</b><b>E</b></i><span class=help-description>Normallicht / Fernlicht</span><i><b>M</b></i><span class=help-description>Ton umschalten</span><i><b>H</b></i><span class=help-description>Leistungsdaten</span><i><b>N</b></i><span class=help-description>Karte</span><i><b>J</b></i><span class=help-description>Zur Insel schwimmen</span><i><b>F</b></i><span class=help-description>Fackel werfen</span><i><b>R</b></i><span class=help-description>Vorratskiste nutzen</span><i><b>G</b></i><span class=help-description>Interagieren oder klettern</span><i><b>Maus bewegen</b></i><span class=help-description>Umsehen</span><i class=desktop-only><b>F11</b></i><span class=desktop-only>Vollbild</span></p></div><p id=h>Gedrückt halten zum Schwimmen · ziehen zum Steuern · zweiter Finger für mehr Tempo</p></details><details id=stereo-settings><summary>VR und Stereo-3D</summary><div class=stereo-content>
+<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.0.80</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p></div><div id=k><p><i><b>W</b><b>A</b><b>S</b><b>D</b></i><span class=help-description>Schwimmen</span><i><b>Q</b><b>Leertaste</b></i><span class=help-description>Ab- / Auftauchen, an Land springen</span><i><b>Umschalt</b></i><span class=help-description>Schneller</span><i><b>1</b>–<b>6</b></i><span class=help-description>Kelpbecken</span><i><b>7</b>–<b>0</b></i><span class=help-description>Nahe Gebiete</span><i><b>F2</b>–<b>F5</b></i><span class=help-description>Außenregionen</span><i><b>I</b></i><span class=help-description>Inventar</span></p><p><i><b>Esc</b></i><span id=escape-hint>Menü</span><i><b>E</b></i><span class=help-description>Tauchlampe</span><i><b>Umschalt</b><b>E</b></i><span class=help-description>Normallicht / Fernlicht</span><i><b>M</b></i><span class=help-description>Ton umschalten</span><i><b>H</b></i><span class=help-description>Leistungsdaten</span><i><b>N</b></i><span class=help-description>Karte</span><i><b>J</b></i><span class=help-description>Zur Insel schwimmen</span><i><b>F</b></i><span class=help-description>Fackel werfen</span><i><b>R</b></i><span class=help-description>Vorratskiste nutzen</span><i><b>G</b></i><span class=help-description>Interagieren oder klettern</span><i><b>Maus bewegen</b></i><span class=help-description>Umsehen</span><i class=desktop-only><b>F11</b></i><span class=desktop-only>Vollbild</span></p></div><p id=h>Gedrückt halten zum Schwimmen · ziehen zum Steuern · zweiter Finger für mehr Tempo</p></details><details id=stereo-settings><summary>VR und Stereo-3D</summary><div class=stereo-content>
 <label class=setting-toggle><input type=checkbox id=setting-vrMode> VR-Modus aktivieren</label>
 <p id=xr-help hidden>VR im Hauptmenü starten. Links bewegen, rechts in 30°-Schritten drehen oder auf- und abtauchen. Im Tauchgang schaltet der rechte Trigger die Lampe, der linke interagiert. Bei VIM wechselt der rechte Trigger die Ansicht und der linke pausiert. Griffdruck zentriert die Position neu.</p>
 <label class=setting-toggle><input type=checkbox id=setting-anaglyph> Rot/Cyan-Anaglyphen-3D</label>
@@ -657,7 +681,24 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
 <label class=setting-toggle><input type=checkbox id=vim-debug-log-enabled> Debug-Logging aktivieren</label>
 <button id=vim-debug-log-save type=button disabled>Debug-Log speichern</button>
 <output id=vim-debug-log-status role=status></output>
-</div><details id=debug-settings class=vim-debug-editor data-vim-debug-panel hidden><summary>VIM-Editor</summary><div class=vim-editor-grid><figure class=vim-editor-figure data-preview-pane=face><figcaption>Gesichtsvorschau</figcaption><div class=vim-preview-stage><canvas data-vim-preview=face aria-label="Gesichtsvorschau"></canvas></div><div class=vim-preview-tools><label><span>Drehen</span><input type=range min=-180 max=180 step=1 value=0 data-vim-preview-angle aria-label="Gesicht drehen"></label></div></figure><div class=vim-editor-form tabindex=0><details class=vim-editor-group open><summary>Kleidung, Farben und Transparenz</summary><div class="vim-editor-controls vim-garment-selects"><label><span>Kleidung anzeigen</span><select data-vim-preview-clothing><option value=shore>Landkleidung</option><option value=dive>Taucheranzug</option></select></label></div><div class="vim-editor-controls vim-garment-selects" data-vim-clothing-controls=shore hidden><div class=vim-garment-material><label><span>Oberteil</span><select data-vim-garment=top disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=top aria-label="Oberteilfarbe" disabled></label><input type=color data-vim-garment-color=top aria-label="Oberteilfarbe" value=#808080 disabled></div><label><span>Oberteil-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=top disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Unterteil</span><select data-vim-garment=bottom disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=bottom aria-label="Unterteilfarbe" disabled></label><input type=color data-vim-garment-color=bottom aria-label="Unterteilfarbe" value=#808080 disabled></div><label><span>Unterteil-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=bottom disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Schuhe</span><select data-vim-garment=shoes disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=shoes aria-label="Schuhfarbe" disabled></label><input type=color data-vim-garment-color=shoes aria-label="Schuhfarbe" value=#808080 disabled></div><label><span>Schuh-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=shoes disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Socken</span><select data-vim-garment=socks disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=socks aria-label="Sockenfarbe" disabled></label><input type=color data-vim-garment-color=socks aria-label="Sockenfarbe" value=#808080 disabled></div><label><span>Socken-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=socks disabled><output>0 %</output></label></div></div><div class=vim-editor-controls data-vim-clothing-controls=dive hidden><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=suit aria-label="Taucheranzugfarbe" disabled></label><input type=color data-vim-garment-color=suit aria-label="Taucheranzugfarbe" value=#808080 disabled></div><label><span>Taucheranzug-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=suit disabled><output>0 %</output></label></div><p class=vim-wardrobe-locked data-vim-wardrobe-locked>Weitere Kleidung findet VIM in Truhen und im Treibgut.</p><button type=button data-vim-garment-reset>Kleidung zurücksetzen</button></details><details class=vim-editor-group><summary>Körper und Alter</summary><div class=vim-editor-controls><label for=debug-settings-age><span>Alter</span><input type=range data-vim-profile=age id=debug-settings-age min=18 max=75 value=25 step=1 data-unit=years><output for=debug-settings-age>25</output></label><label for=debug-settings-height><span>Körpergröße</span><input type=range data-vim-profile=height id=debug-settings-height min=110 max=250 value=166 step=1 data-unit=cm><output for=debug-settings-height>166</output></label><label for=debug-settings-weight><span>Körperfülle</span><input type=range data-vim-profile=weight id=debug-settings-weight min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-weight>0</output></label><label for=debug-settings-muscle><span>Muskulatur</span><input type=range data-vim-profile=muscle id=debug-settings-muscle min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-muscle>0</output></label><label for=debug-settings-shoulders><span>Schulterbreite</span><input type=range data-vim-profile=shoulders id=debug-settings-shoulders min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-shoulders>0</output></label><label for=debug-settings-torso_width><span>Oberkörperbreite</span><input type=range data-vim-profile=torso_width id=debug-settings-torso_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_width>0</output></label><label for=debug-settings-torso_depth><span>Oberkörpertiefe</span><input type=range data-vim-profile=torso_depth id=debug-settings-torso_depth min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_depth>0</output></label><label for=debug-settings-torso_length><span>Rumpflänge</span><input type=range data-vim-profile=torso_length id=debug-settings-torso_length min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_length>0</output></label><label for=debug-settings-waist><span>Taille</span><input type=range data-vim-profile=waist id=debug-settings-waist min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-waist>0</output></label><label for=debug-settings-hips><span>Hüftbreite</span><input type=range data-vim-profile=hips id=debug-settings-hips min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-hips>0</output></label><label for=debug-settings-buttocks_volume><span>Gesäßform</span><input type=range data-vim-profile=buttocks_volume id=debug-settings-buttocks_volume min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-buttocks_volume>0</output></label><label for=debug-settings-pelvic_volume><span>Beckenvolumen</span><input type=range data-vim-profile=pelvic_volume id=debug-settings-pelvic_volume min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-pelvic_volume>0</output></label></div></details><details class=vim-editor-group><summary>Brustform</summary><div class=vim-editor-controls><label for=debug-settings-chestCircumference><span>Brustumfang</span><input type=range data-vim-profile=chestCircumference id=debug-settings-chestCircumference min=-150 max=150 value=0 step=1 data-unit=relative><output for=debug-settings-chestCircumference>0</output></label><label for=debug-settings-breast_volume><span>Brustgröße</span><input type=range data-vim-profile=breast_volume id=debug-settings-breast_volume min=-220 max=250 value=0 step=1 data-unit=relative><output for=debug-settings-breast_volume>0</output></label><label for=debug-settings-breastSag><span>Hängeform</span><input type=range data-vim-profile=breastSag id=debug-settings-breastSag min=0 max=150 value=0 step=1 data-unit=relative><output for=debug-settings-breastSag>0</output></label><label for=debug-settings-breast_spacing><span>Brustabstand</span><input type=range data-vim-profile=breast_spacing id=debug-settings-breast_spacing min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_spacing>0</output></label><label for=debug-settings-breast_projection><span>Brustprojektion</span><input type=range data-vim-profile=breast_projection id=debug-settings-breast_projection min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_projection>0</output></label><label for=debug-settings-breast_height><span>Brusthöhe</span><input type=range data-vim-profile=breast_height id=debug-settings-breast_height min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_height>0</output></label><label for=debug-settings-nipple_projection><span>Brustwarzenprojektion</span><input type=range data-vim-profile=nipple_projection id=debug-settings-nipple_projection min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nipple_projection>0</output></label><label for=debug-settings-nipple_size><span>Brustwarzengröße</span><input type=range data-vim-profile=nipple_size id=debug-settings-nipple_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nipple_size>0</output></label></div></details><details class=vim-editor-group><summary>Beckenform und Behaarung</summary><div class=vim-editor-controls><label for=debug-settings-pubicContour><span>Schamhügelkontur</span><input type=range data-vim-profile=pubicContour id=debug-settings-pubicContour min=-200 max=200 value=0 step=1 data-unit=relative><output for=debug-settings-pubicContour>0</output></label><label for=debug-settings-pubicCrease><span>Schmale Mittellinie</span><input type=range data-vim-profile=pubicCrease id=debug-settings-pubicCrease min=-200 max=200 value=0 step=1 data-unit=relative><output for=debug-settings-pubicCrease>0</output></label><label for=debug-settings-pubicHairDensity><span>Dichte der Schambehaarung</span><input type=range data-vim-profile=pubicHairDensity id=debug-settings-pubicHairDensity min=0 max=100 value=34 step=1 data-unit=percent><output for=debug-settings-pubicHairDensity>34</output></label></div></details><details class=vim-editor-group><summary>Arme und Beine</summary><div class=vim-editor-controls><label for=debug-settings-upper_arm><span>Oberarmlänge</span><input type=range data-vim-profile=upper_arm id=debug-settings-upper_arm min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-upper_arm>0</output></label><label for=debug-settings-lower_arm><span>Unterarmlänge</span><input type=range data-vim-profile=lower_arm id=debug-settings-lower_arm min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-lower_arm>0</output></label><label for=debug-settings-arm_size><span>Oberarmumfang</span><input type=range data-vim-profile=arm_size id=debug-settings-arm_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-arm_size>0</output></label><label for=debug-settings-upper_leg><span>Oberschenkellänge</span><input type=range data-vim-profile=upper_leg id=debug-settings-upper_leg min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-upper_leg>0</output></label><label for=debug-settings-lower_leg><span>Unterschenkellänge</span><input type=range data-vim-profile=lower_leg id=debug-settings-lower_leg min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-lower_leg>0</output></label><label for=debug-settings-thigh_size><span>Oberschenkelumfang</span><input type=range data-vim-profile=thigh_size id=debug-settings-thigh_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-thigh_size>0</output></label><label for=debug-settings-calf_size><span>Wadenumfang</span><input type=range data-vim-profile=calf_size id=debug-settings-calf_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-calf_size>0</output></label></div></details><details class=vim-editor-group><summary>Gesicht und Farben</summary><div class=vim-editor-controls><label for=debug-settings-head_width><span>Kopfbreite</span><input type=range data-vim-profile=head_width id=debug-settings-head_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_width>0</output></label><label for=debug-settings-head_depth><span>Kopftiefe</span><input type=range data-vim-profile=head_depth id=debug-settings-head_depth min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_depth>0</output></label><label for=debug-settings-head_height><span>Kopfhöhe</span><input type=range data-vim-profile=head_height id=debug-settings-head_height min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_height>0</output></label><label for=debug-settings-neck_width><span>Halsbreite</span><input type=range data-vim-profile=neck_width id=debug-settings-neck_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-neck_width>0</output></label><label for=debug-settings-nose_width><span>Nasenbreite</span><input type=range data-vim-profile=nose_width id=debug-settings-nose_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nose_width>0</output></label><label class=vim-editor-color for=debug-settings-skinColor><span>Hautton</span><input type=color data-vim-profile=skinColor id=debug-settings-skinColor value=#c88e6b></label><label class=vim-editor-hairstyle><span>Frisur</span><select data-vim-hairstyle><option value=0>Automatisch (Outfit)</option><option value=1>Lang und offen</option><option value=2>Pferdeschwanz</option><option value=3>Kinnlanger Bob</option><option value=4>Dutt</option></select></label><label class=vim-editor-color for=debug-settings-hairColor><span>Haarfarbe</span><input type=color data-vim-profile=hairColor id=debug-settings-hairColor value=#753b28></label><label class=vim-editor-color for=debug-settings-eyeColor><span>Augenfarbe</span><input type=color data-vim-profile=eyeColor id=debug-settings-eyeColor value=#637b81></label></div></details><button type=button data-vim-profile-reset>Aussehen zurücksetzen</button><div class=vim-export-row><button type=button data-vim-export>VIM-Modell mit Rig exportieren</button><output role=status></output></div><output data-vim-morph-status role=status></output></div><figure class=vim-editor-figure data-preview-pane=body><figcaption>Ganzkörpervorschau</figcaption><div class=vim-preview-stage><canvas data-vim-preview=body aria-label="Ganzkörpervorschau"></canvas></div><div class=vim-preview-tools><label><span>Drehen</span><input type=range min=-180 max=180 step=1 value=0 data-vim-preview-angle aria-label="Körper drehen"></label><label><span>Ausschnitt</span><select data-vim-preview-frame><option value=full>Ganzer Körper</option><option value=chest>Brust</option><option value=hips>Becken</option></select></label></div></figure></div><output data-vim-preview-status role=status></output><button class=debug-observe id=debug-observe type=button>VIM live bearbeiten</button></details><div id=settings-actions><button id=settings-reset type=button>Standardwerte</button><button id=settings-back type=button>Zurück</button></div></section></div></div></div><button id=xr-exit type=button hidden>VR beenden</button><button id=o aria-label=Menü>≡</button><pre id=i></pre><div id=drift-hint hidden>Esc oder Klick zum Beenden</div><div id=flare-pickup hidden>R · Je 2 Fackeln pro Farbe aus der Vorratskiste nehmen</div><aside id=inventory role=dialog aria-modal=true aria-labelledby=inventory-title><div id=inventory-card><h2 id=inventory-title>Inventar</h2><fieldset id=flare-colors><legend>Fackeln und Strobes</legend><div><label class="flare-choice flare-choice-0"><input type=radio name=flare-color value=0 checked><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Rot</span><strong id=flare-count-0>8</strong></label><label class="flare-choice flare-choice-1"><input type=radio name=flare-color value=1><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Grün</span><strong id=flare-count-1>6</strong></label><label class="flare-choice flare-choice-2"><input type=radio name=flare-color value=2><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Blau</span><strong id=flare-count-2>6</strong></label><label class="flare-choice flare-choice-strobe"><input type=radio name=flare-color value=3><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Weißer Strobe</span><strong id=flare-count-3>4</strong></label><label class="flare-choice flare-choice-strobe-orange"><input type=radio name=flare-color value=4><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Oranger Strobe</span><strong id=flare-count-4>4</strong></label></div></fieldset><button type=button id=flare-throw>Zünden und werfen</button><section id=inventory-finds aria-labelledby=inventory-finds-title>
+</div><details id=debug-settings class=vim-debug-editor data-vim-debug-panel hidden><summary>VIM-Editor</summary><div class=vim-editor-grid><figure class=vim-editor-figure data-preview-pane=face><figcaption>Gesichtsvorschau</figcaption><div class=vim-preview-stage><canvas data-vim-preview=face aria-label="Gesichtsvorschau"></canvas></div><div class=vim-preview-tools><label><span>Drehen</span><input type=range min=-180 max=180 step=1 value=0 data-vim-preview-angle aria-label="Gesicht drehen"></label></div></figure><div class=vim-editor-form tabindex=0><details class=vim-editor-group open><summary>Kleidung, Farben und Transparenz</summary><div class="vim-editor-controls vim-garment-selects"><label><span>Kleidung anzeigen</span><select data-vim-preview-clothing><option value=shore>Landkleidung</option><option value=dive>Taucheranzug</option></select></label></div><div class="vim-editor-controls vim-garment-selects" data-vim-clothing-controls=shore hidden><div class=vim-garment-material><label><span>Oberteil</span><select data-vim-garment=top disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=top aria-label="Oberteilfarbe" disabled></label><input type=color data-vim-garment-color=top aria-label="Oberteilfarbe" value=#808080 disabled></div><label><span>Oberteil-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=top disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Unterteil</span><select data-vim-garment=bottom disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=bottom aria-label="Unterteilfarbe" disabled></label><input type=color data-vim-garment-color=bottom aria-label="Unterteilfarbe" value=#808080 disabled></div><label><span>Unterteil-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=bottom disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Schuhe</span><select data-vim-garment=shoes disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=shoes aria-label="Schuhfarbe" disabled></label><input type=color data-vim-garment-color=shoes aria-label="Schuhfarbe" value=#808080 disabled></div><label><span>Schuh-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=shoes disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Socken</span><select data-vim-garment=socks disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=socks aria-label="Sockenfarbe" disabled></label><input type=color data-vim-garment-color=socks aria-label="Sockenfarbe" value=#808080 disabled></div><label><span>Socken-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=socks disabled><output>0 %</output></label></div></div><div class=vim-editor-controls data-vim-clothing-controls=dive hidden><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=suit aria-label="Taucheranzugfarbe" disabled></label><input type=color data-vim-garment-color=suit aria-label="Taucheranzugfarbe" value=#808080 disabled></div><label><span>Taucheranzug-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=suit disabled><output>0 %</output></label></div><p class=vim-wardrobe-locked data-vim-wardrobe-locked>Weitere Kleidung findet VIM in Truhen und im Treibgut.</p><button type=button data-vim-garment-reset>Kleidung zurücksetzen</button></details><details class=vim-editor-group><summary>Körper und Alter</summary><div class=vim-editor-controls><label for=debug-settings-age><span>Alter</span><input type=range data-vim-profile=age id=debug-settings-age min=18 max=75 value=25 step=1 data-unit=years><output for=debug-settings-age>25</output></label><label for=debug-settings-height><span>Körpergröße</span><input type=range data-vim-profile=height id=debug-settings-height min=110 max=250 value=166 step=1 data-unit=cm><output for=debug-settings-height>166</output></label><label for=debug-settings-weight><span>Körperfülle</span><input type=range data-vim-profile=weight id=debug-settings-weight min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-weight>0</output></label><label for=debug-settings-muscle><span>Muskulatur</span><input type=range data-vim-profile=muscle id=debug-settings-muscle min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-muscle>0</output></label><label for=debug-settings-shoulders><span>Schulterbreite</span><input type=range data-vim-profile=shoulders id=debug-settings-shoulders min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-shoulders>0</output></label><label for=debug-settings-torso_width><span>Oberkörperbreite</span><input type=range data-vim-profile=torso_width id=debug-settings-torso_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_width>0</output></label><label for=debug-settings-torso_depth><span>Oberkörpertiefe</span><input type=range data-vim-profile=torso_depth id=debug-settings-torso_depth min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_depth>0</output></label><label for=debug-settings-torso_length><span>Rumpflänge</span><input type=range data-vim-profile=torso_length id=debug-settings-torso_length min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_length>0</output></label><label for=debug-settings-waist><span>Taille</span><input type=range data-vim-profile=waist id=debug-settings-waist min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-waist>0</output></label><label for=debug-settings-hips><span>Hüftbreite</span><input type=range data-vim-profile=hips id=debug-settings-hips min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-hips>0</output></label><label for=debug-settings-buttocks_volume><span>Gesäßform</span><input type=range data-vim-profile=buttocks_volume id=debug-settings-buttocks_volume min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-buttocks_volume>0</output></label><label for=debug-settings-pelvic_volume><span>Beckenvolumen</span><input type=range data-vim-profile=pelvic_volume id=debug-settings-pelvic_volume min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-pelvic_volume>0</output></label></div></details><details class=vim-editor-group><summary>Brustform</summary><div class=vim-editor-controls><label for=debug-settings-chestCircumference><span>Brustumfang</span><input type=range data-vim-profile=chestCircumference id=debug-settings-chestCircumference min=-150 max=150 value=0 step=1 data-unit=relative><output for=debug-settings-chestCircumference>0</output></label><label for=debug-settings-breast_volume><span>Brustgröße</span><input type=range data-vim-profile=breast_volume id=debug-settings-breast_volume min=-220 max=250 value=0 step=1 data-unit=relative><output for=debug-settings-breast_volume>0</output></label><label for=debug-settings-breastSag><span>Hängeform</span><input type=range data-vim-profile=breastSag id=debug-settings-breastSag min=0 max=150 value=0 step=1 data-unit=relative><output for=debug-settings-breastSag>0</output></label><label for=debug-settings-breast_spacing><span>Brustabstand</span><input type=range data-vim-profile=breast_spacing id=debug-settings-breast_spacing min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_spacing>0</output></label><label for=debug-settings-breast_projection><span>Brustprojektion</span><input type=range data-vim-profile=breast_projection id=debug-settings-breast_projection min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_projection>0</output></label><label for=debug-settings-breast_height><span>Brusthöhe</span><input type=range data-vim-profile=breast_height id=debug-settings-breast_height min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_height>0</output></label><label for=debug-settings-nipple_projection><span>Brustwarzenprojektion</span><input type=range data-vim-profile=nipple_projection id=debug-settings-nipple_projection min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nipple_projection>0</output></label><label for=debug-settings-nipple_size><span>Brustwarzengröße</span><input type=range data-vim-profile=nipple_size id=debug-settings-nipple_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nipple_size>0</output></label></div></details><details class=vim-editor-group><summary>Beckenform und Behaarung</summary><div class=vim-editor-controls><label for=debug-settings-pubicContour><span>Schamhügelkontur</span><input type=range data-vim-profile=pubicContour id=debug-settings-pubicContour min=-200 max=200 value=0 step=1 data-unit=relative><output for=debug-settings-pubicContour>0</output></label><label for=debug-settings-pubicCrease><span>Schmale Mittellinie</span><input type=range data-vim-profile=pubicCrease id=debug-settings-pubicCrease min=-200 max=200 value=0 step=1 data-unit=relative><output for=debug-settings-pubicCrease>0</output></label><label for=debug-settings-pubicHairDensity><span>Dichte der Schambehaarung</span><input type=range data-vim-profile=pubicHairDensity id=debug-settings-pubicHairDensity min=0 max=100 value=34 step=1 data-unit=percent><output for=debug-settings-pubicHairDensity>34</output></label></div></details><details class=vim-editor-group><summary>Arme und Beine</summary><div class=vim-editor-controls><label for=debug-settings-upper_arm><span>Oberarmlänge</span><input type=range data-vim-profile=upper_arm id=debug-settings-upper_arm min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-upper_arm>0</output></label><label for=debug-settings-lower_arm><span>Unterarmlänge</span><input type=range data-vim-profile=lower_arm id=debug-settings-lower_arm min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-lower_arm>0</output></label><label for=debug-settings-arm_size><span>Oberarmumfang</span><input type=range data-vim-profile=arm_size id=debug-settings-arm_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-arm_size>0</output></label><label for=debug-settings-upper_leg><span>Oberschenkellänge</span><input type=range data-vim-profile=upper_leg id=debug-settings-upper_leg min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-upper_leg>0</output></label><label for=debug-settings-lower_leg><span>Unterschenkellänge</span><input type=range data-vim-profile=lower_leg id=debug-settings-lower_leg min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-lower_leg>0</output></label><label for=debug-settings-thigh_size><span>Oberschenkelumfang</span><input type=range data-vim-profile=thigh_size id=debug-settings-thigh_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-thigh_size>0</output></label><label for=debug-settings-calf_size><span>Wadenumfang</span><input type=range data-vim-profile=calf_size id=debug-settings-calf_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-calf_size>0</output></label></div></details><details class=vim-editor-group><summary>Gesicht und Farben</summary><div class=vim-editor-controls><label for=debug-settings-head_width><span>Kopfbreite</span><input type=range data-vim-profile=head_width id=debug-settings-head_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_width>0</output></label><label for=debug-settings-head_depth><span>Kopftiefe</span><input type=range data-vim-profile=head_depth id=debug-settings-head_depth min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_depth>0</output></label><label for=debug-settings-head_height><span>Kopfhöhe</span><input type=range data-vim-profile=head_height id=debug-settings-head_height min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_height>0</output></label><label for=debug-settings-neck_width><span>Halsbreite</span><input type=range data-vim-profile=neck_width id=debug-settings-neck_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-neck_width>0</output></label><label for=debug-settings-nose_width><span>Nasenbreite</span><input type=range data-vim-profile=nose_width id=debug-settings-nose_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nose_width>0</output></label><label class=vim-editor-color for=debug-settings-skinColor><span>Hautton</span><input type=color data-vim-profile=skinColor id=debug-settings-skinColor value=#c88e6b></label><label class=vim-editor-hairstyle><span>Frisur</span><select data-vim-hairstyle><option value=0>Automatisch (Outfit)</option><option value=1>Lang und offen</option><option value=2>Pferdeschwanz</option><option value=3>Kinnlanger Bob</option><option value=4>Dutt</option></select></label><label class=vim-editor-color for=debug-settings-hairColor><span>Haarfarbe</span><input type=color data-vim-profile=hairColor id=debug-settings-hairColor value=#753b28></label><label class=vim-editor-color for=debug-settings-eyeColor><span>Augenfarbe</span><input type=color data-vim-profile=eyeColor id=debug-settings-eyeColor value=#637b81></label></div></details><button type=button data-vim-profile-reset>Aussehen zurücksetzen</button><div class=vim-export-row><button type=button data-vim-export>VIM-Modell mit Rig exportieren</button><output role=status></output></div><output data-vim-morph-status role=status></output></div><figure class=vim-editor-figure data-preview-pane=body><figcaption>Ganzkörpervorschau</figcaption><div class=vim-preview-stage><canvas data-vim-preview=body aria-label="Ganzkörpervorschau"></canvas></div><div class=vim-preview-tools><label><span>Drehen</span><input type=range min=-180 max=180 step=1 value=0 data-vim-preview-angle aria-label="Körper drehen"></label><label><span>Ausschnitt</span><select data-vim-preview-frame><option value=full>Ganzer Körper</option><option value=chest>Brust</option><option value=hips>Becken</option></select></label></div></figure></div><output data-vim-preview-status role=status></output><button class=debug-observe id=debug-observe type=button>VIM live bearbeiten</button></details><div id=settings-actions><button id=settings-reset type=button>Standardwerte</button><button id=settings-back type=button>Zurück</button></div></section></div></div></div><button id=xr-exit type=button hidden>VR beenden</button><button id=o aria-label=Menü>≡</button><pre id=i></pre><div id=drift-hint hidden>Esc oder Klick zum Beenden</div><div id=flare-pickup hidden>R · Je 2 Fackeln pro Farbe aus der Vorratskiste nehmen</div><aside id=inventory role=dialog aria-modal=true aria-labelledby=inventory-title><div id=inventory-card><h2 id=inventory-title>Inventar</h2><fieldset id=flare-colors><legend>Fackeln und Strobes</legend><div><label class="flare-choice flare-choice-0"><input type=radio name=flare-color value=0 checked><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Rot</span><strong id=flare-count-0>8</strong></label><label class="flare-choice flare-choice-1"><input type=radio name=flare-color value=1><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Grün</span><strong id=flare-count-1>6</strong></label><label class="flare-choice flare-choice-2"><input type=radio name=flare-color value=2><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Blau</span><strong id=flare-count-2>6</strong></label><label class="flare-choice flare-choice-strobe"><input type=radio name=flare-color value=3><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Weißer Strobe</span><strong id=flare-count-3>4</strong></label><label class="flare-choice flare-choice-strobe-orange"><input type=radio name=flare-color value=4><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Oranger Strobe</span><strong id=flare-count-4>4</strong></label></div></fieldset><button type=button id=flare-throw>Zünden und werfen</button><details id=dive-actions open>
+  <summary>Tauchausrüstung und Landgang</summary>
+  <output id=dive-resources></output>
+  <section id=dive-kit-actions aria-label="Aktionen am aktuellen Standort"></section>
+  <section id=dive-wardrobe aria-labelledby=dive-wardrobe-title>
+    <h3 id=dive-wardrobe-title>Kleidung</h3>
+    <div id=dive-outfit></div>
+  </section>
+  <details id=dive-chest hidden>
+    <summary>Truhenlager</summary>
+    <div id=dive-chest-controls></div>
+  </details>
+  <details id=dive-books hidden>
+    <summary>Buch lesen</summary>
+    <div id=dive-book-content></div>
+  </details>
+</details>
+<section id=inventory-finds aria-labelledby=inventory-finds-title>
   <h3 id=inventory-finds-title>Fundstücke</h3>
   <p id=inventory-empty>Noch keine Fundstücke.</p>
   <ul id=inventory-items>
@@ -686,7 +727,12 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
   </nav>
   <div class=sketch-page></div>
 </details>
-<button type=button id=inventory-back>Weitertauchen</button></div></aside><div id=find-notice aria-live=polite hidden><strong></strong><span hidden></span></div><div id=location-hud><span id=torch hidden>Licht an</span><span id=region></span><span id=weather-status hidden></span><span id=vim-temperature hidden></span><time id=world-clock hidden></time><span id=depth></span></div><div id=cave-hint hidden>Sinterhöhle · E Tauchlampe</div><button id=station-action type=button hidden><kbd>G</kbd> <span></span></button><div id=station-status hidden role=status></div><progress id=station-level max=100 value=100 aria-label="Wasserstand der Schleuse" hidden></progress><button id=coast-action type=button hidden><kbd>G</kbd> <span id=coast-action-label></span></button><section id=station-terminal hidden role=dialog aria-modal=true aria-labelledby=terminal-title>
+<button type=button id=inventory-back>Weitertauchen</button></div></aside><div id=find-notice aria-live=polite hidden><strong></strong><span hidden></span></div><div id=location-hud><span id=torch hidden>Licht an</span><span id=region></span><span id=weather-status hidden></span><span id=vim-temperature hidden></span><time id=world-clock hidden></time><span id=depth></span></div><div id=dive-tools hidden>
+  <button id=dive-open-kit type=button>Inventar</button>
+  <button id=dive-view type=button aria-keyshortcuts=V aria-pressed=false>Schulterkamera</button>
+  <button id=dive-interact type=button aria-keyshortcuts=G hidden><kbd>G</kbd> <span></span></button>
+  <output id=dive-activity role=status hidden></output>
+</div><div id=cave-hint hidden>Sinterhöhle · E Tauchlampe</div><button id=station-action type=button hidden><kbd>G</kbd> <span></span></button><div id=station-status hidden role=status></div><progress id=station-level max=100 value=100 aria-label="Wasserstand der Schleuse" hidden></progress><button id=coast-action type=button hidden><kbd>G</kbd> <span id=coast-action-label></span></button><section id=station-terminal hidden role=dialog aria-modal=true aria-labelledby=terminal-title>
   <div class=terminal-shell>
     <header><div><h2 id=terminal-title>Stationsterminal</h2><span id=terminal-current></span></div>
       <button id=terminal-close type=button>Terminal schließen</button>
@@ -776,6 +822,8 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
         <div data-help-expanded><dt><kbd>G</kbd></dt><dd>Fund aufnehmen, Schleuse oder Aufstieg benutzen</dd></div>
         <div data-help-expanded><dt><kbd>I</kbd> <kbd>F</kbd></dt><dd>Inventar öffnen · ausgewähltes Licht werfen</dd></div>
         <div data-help-expanded><dt><kbd>R</kbd></dt><dd>Vorräte an der Fackelkiste auffüllen</dd></div>
+        <div data-help-expanded><dt><kbd>V</kbd></dt><dd>Ich- und Schulterkamera wechseln</dd></div>
+        <div data-help-expanded><dt><kbd>Umschalt</kbd> + <kbd>F</kbd></dt><dd>Farbige Fackel halten oder ablegen</dd></div>
         <div><dt><kbd>N</kbd> <kbd>M</kbd></dt><dd>Karte öffnen · Ton umschalten</dd></div>
         <div><dt><kbd>Esc</kbd> <kbd>F1</kbd></dt><dd>Hauptmenü · Hilfe</dd></div>
       </dl>
@@ -890,6 +938,61 @@ const english=new Map(Object.entries({
   "Mit direkter Bildausgabe neu starten": "Restart with direct rendering",
   "Mit kompatibler Bildausgabe neu starten": "Restart with compatibility rendering",
   "Abtauchen": "Dive",
+  "Sternkatalog": "Star catalogue",
+  "Truhenlager": "Chest storage", "Im Rucksack": "In the pack", "In der Truhe": "In the chest",
+  "Einlagern": "Store", "Entnehmen": "Take", "Angeln und freilassen": "Catch and release",
+  "Tauchausrüstung und Landgang": "Diving gear and shore activities",
+  "Aktionen am aktuellen Standort": "Actions at the current location",
+  "Schulterkamera": "Shoulder camera",
+  "Ich- und Schulterkamera wechseln": "Switch first-person and shoulder cameras",
+  "Farbige Fackel halten oder ablegen": "Hold or drop a coloured flare",
+  "Fackel halten": "Hold flare",
+  "Fackel ablegen": "Drop flare",
+  "Fackel in der Hand": "Flare in hand",
+  "Wähle eine farbige Fackel im Inventar.": "Choose a coloured flare in the inventory.",
+  "Bauen": "Build",
+  "Anbauen": "Extend",
+  "Reparieren": "Repair",
+  "Wird gebaut …": "Building …",
+  "Fertige Bauwerke": "Completed structures",
+  "Bauplatz": "Building site",
+  "Holz": "Wood",
+  "Fasern": "Fibre",
+  "Werkzeug": "Tools",
+  "Werkzeug erforderlich": "Tools needed",
+  "Zum Bauen geh zum Bauplatz.": "Go to the building site to build.",
+  "Diesen Plan später öffnen": "Return to this plan later",
+  "Dieser Platz ist derzeit belegt oder überflutet.": "This site is occupied or flooded.",
+  "Gesammelt": "Collected",
+  "Vorrat zu klein oder Inventar voll.": "Not enough at the source or your pack is full.",
+  "Aus der Truhe nehmen": "Take from the chest",
+  "Truhe öffnen": "Open chest",
+  "Samen pflanzen": "Plant seeds",
+  "Ernten": "Harvest",
+  "Pflanzenfasern sammeln": "Gather fibre",
+  "Treibholz sammeln": "Gather driftwood",
+  "Lagerfeuer anzünden": "Light campfire",
+  "Feuer löschen": "Put out campfire",
+  "Fisch rösten": "Roast fish",
+  "Angel auswerfen": "Cast fishing line",
+  "Buch auswählen": "Choose a book",
+  "Buch lesen": "Read book",
+  "Vorige Seite": "Previous page",
+  "Nächste Seite": "Next page",
+  "Musik abspielen": "Play music",
+  "Musik aus": "Stop music",
+  "Oberteil": "Top",
+  "Hose": "Bottom",
+  "Schuhe": "Shoes",
+  "Socken": "Socks",
+  "Ein": "On",
+  "Dort ist der Boden zu nass oder zu steil.": "The ground there is too wet or too steep.",
+  "Sammeln, bauen und umziehen über das Inventar.": "Use your inventory to gather, build and change clothes.",
+  "Du hast einen Fisch gefangen.": "You caught a fish.",
+  "Heute hat nichts angebissen.": "Nothing bit this time.",
+  "Du hast dich ausgeruht.": "You rested.",
+  "Kein passender Platz für das Zelt in Reichweite.": "No suitable campsite in reach.",
+  "Das Wetter lässt die Aktion gerade nicht zu.": "Weather conditions prevent this action.",
   "Weitertauchen": "Resume dive",
   "Einstellungen": "Settings",
   "Bildschirmschoner": "Screensaver",
@@ -3302,8 +3405,46 @@ const WK = array<vec3f, 10>(vec3f(1., 2., 1.), vec3f(-2., 1., .9), vec3f(3., 1.,
 `;
 
 // ---------------------------------------------------------------- shared scene code
+// HYG v4.1 by David Nash (Astronexus), CC BY-SA 4.0. Filtered to magnitude 6.2 and quantized.
+const NIGHT_CATALOG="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guX81bwsiuVDkcogmOXWysxsnOUTeHtmteVvRbZ9u+W5T8co2+UUx8Ih8OU3QL14C+bXwJZrIOaGycwjL+bNtqx7MuZvY8BGRuZVesN9aOaIwMePb+bHWsE3i+b/UMo2kuZ5ubA0mOZQZKMWqeaRv801sebbzMxzteZpic0otubUdKcytuZ5m7o+vuZK2Kk42uY1iMA55OZDpMx27OYED8xJ7ebC0cI08ObSnMI9BOf1cMp3COcwg7J3HOeINc1TIedNaI4+JeeLvbGkPecKzsx9YOfvEY91Y+cFbLNaZOcIusopdOdr5aR9eOfqXrVzeOeAssjkfOfNyKcafucWwcuVf+fTgcCYg+cUiLaoiedrusEokOdkj8kbleeKxspzlecrZahpmudL1MqQqOfa5rR5qOeFa8U4queHuryluOdytsAjvOeY05zX0+cGa8c22efgqKJN2+cLjm6e6uesmJ6B6ucClcdT8Od4pJpG++fU2MY9/ucHUZ8gAOgVc7J9FOjt1pxKFugCG8gcMeijoLaSOujOcsimRujVb70kUuggxpwaXegQaXkyX+h0mMxAZujRg78lbuhR1ryieOiVd8w2fegOVLAnlOi5PL1Un+j3tsoexOgk18yr3OjpqrEl5Oj3I7516uiVmLhEB+n5HLySDelbCrZgFek6uM0fK+kynMIcMemDZc1CP+laz8AeVenzqLxGb+nepLEYeum6bLFCiOn4m8AlluncSn0dmOnDicxjoenrecGDwumD0MJY0On8J8ZD1+mG18yk3+nm3MQh/+mnLcw1BuoES7orEup92rKgH+oskbwoJOpRSsw+TOrKMaA8ZuoSLMtKcerfYcmmeOor2cenieoT6LBHi+pkSbx0seqNicgbveqFMMgf0eqIV7oc3OrcgL6K3Oqokr4/3+q+i7+X/+o1y8McCet80r0lMeuAv70iNuu+E8ZEQOu5dr1xQus9L6d4QevvfKgcQusxkMQgV+vp25xCW+vE2bahfevaWccXheu2frY2j+tL2baVleuT2LE3l+vvpcKIm+t7wsylqesxqcAgresxh6yXsuuLf3xytesvK76ZvesEwLGhwevCR6KQxetawM0q0OtGbJ0e6usLpJBH/evQy8xD/+uym8I+D+zdnsMeIew2PV0eJOxTpMo9KOwVUaIoKuyVT6+cNuwNwcthROypZcMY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";
+const NIGHT_SKY_LATITUDE=35*PI/180;
+function starFrame(minutes){
+  const sidereal=TAU*(minutes/1440-.5);
+  return [cos(sidereal),sin(sidereal),cos(NIGHT_SKY_LATITUDE),sin(NIGHT_SKY_LATITUDE)];
+}
+function makeStarCube(){
+  const side=1024, pitch=side*4;
+  const catalog=atob(NIGHT_CATALOG);
+  const texture=device.createTexture({size:[side,side,6],format:'rgba8unorm',usage:TU.TEXTURE_BINDING|TU.COPY_DST});
+  const faces=Array.from({length:6},()=>new Uint8Array(pitch*side));
+  const word=index=>catalog.charCodeAt(index)+256*catalog.charCodeAt(index+1);
+  for(let i=0;i<catalog.length;i+=6){
+    const ra=word(i)*TAU/65536,dec=(word(i+2)/65535-.5)*PI;
+    const mag=catalog.charCodeAt(i+4)/25-2,bv=catalog.charCodeAt(i+5)/80-.45;
+    const x=cos(dec)*cos(ra),y=cos(dec)*sin(ra),z=sin(dec);
+    const gain=clamp(.12*10**(.20*(5.3-mag)),.071,1);
+    const width=.76+.14*max(0,3.3-mag);
+    const color=[mix(.85,1,sstep(-.3,.6,bv)),mix(.94,.71,sstep(.4,2.1,bv)),mix(1,.49,sstep(.18,1.95,bv))];
+    const coords=[[x,-z,-y],[-x,z,-y],[y,x,z],[-y,x,-z],[z,x,-y],[-z,-x,-y]];
+    for(let face=0;face<6;face++){
+      const [forward,u,v]=coords[face];
+      if(forward<=0 || max(abs(u),abs(v))>1.008*forward) continue;
+      const sx=(.5+.5*u/forward)*side-.5,sy=(.5+.5*v/forward)*side-.5;
+      const reach=Math.ceil(width*2.6), pixels=faces[face];
+      for(let py=max(0,floor(sy)-reach);py<=min(side-1,Math.ceil(sy)+reach);py++)
+        for(let px=max(0,floor(sx)-reach);px<=min(side-1,Math.ceil(sx)+reach);px++){
+          const power=255*gain*exp(-1.65*((px-sx)**2+(py-sy)**2)/(width*width));
+          const index=(py*side+px)*4;
+          for(let channel=0;channel<3;channel++) pixels[index+channel]=min(255,pixels[index+channel]+round(power*color[channel]));
+        }
+    }
+  }
+  for(let face=0;face<6;face++)
+    Q.writeTexture({texture,origin:[0,0,face]},faces[face],{bytesPerRow:pitch},[side,side,1]);
+  return texture.createView({dimension:'cube'});
+}
 const S_G = /*wgsl*/`
-struct G { vp: mat4x4f, sm: mat4x4f, cam: vec4f, right: vec4f, up: vec4f, fwd: vec4f, sun: vec4f, res: vec4f, mis: vec4f, flares: array<vec4f, ${FLARE_SLOTS}>, options: vec4f, grading: vec4f, sunlight: vec4f, torchOrigin: vec4f, torchAim: vec4f, cave: vec4f, vimShadow: mat4x4f, shadowOptions: vec4f, weather: vec4f, wind: vec4f, surge: vec4f, lamps: array<vec4f,8>, discoOrigin: vec4f, discoAim: array<vec4f,${DISCO_RAYS}>, discoColor: array<vec4f,${DISCO_RAYS}>, surface: vec4f, lens: vec4f };
+struct G { vp: mat4x4f, sm: mat4x4f, cam: vec4f, right: vec4f, up: vec4f, fwd: vec4f, sun: vec4f, res: vec4f, mis: vec4f, flares: array<vec4f, ${FLARE_SLOTS}>, options: vec4f, grading: vec4f, sunlight: vec4f, torchOrigin: vec4f, torchAim: vec4f, cave: vec4f, vimShadow: mat4x4f, shadowOptions: vec4f, weather: vec4f, wind: vec4f, surge: vec4f, lamps: array<vec4f,8>, discoOrigin: vec4f, discoAim: array<vec4f,${DISCO_RAYS}>, discoColor: array<vec4f,${DISCO_RAYS}>, surface: vec4f, lens: vec4f, starFrame: vec4f };
 fn sunPosition(direction: vec3f,height: f32) -> vec3f {
   return direction*(max(120.,height)/max(.025,direction.y));
 }
@@ -3455,6 +3596,7 @@ const S_B = S_G + /*wgsl*/`
 @group(0) @binding(9) var tIslandGround: texture_2d<f32>;
 @group(0) @binding(10) var tShoreField: texture_2d<f32>;
 @group(0) @binding(11) var tVimShadow: texture_depth_2d;
+@group(0) @binding(12) var tStars: texture_cube<f32>;
 fn shoreHeight(p: vec2f) -> f32 {
   let uv=p/${SHORE_FIELD_SPAN}.+.5;
   if(any(abs(uv-.5)>vec2f(.5))) { return -12.; }
@@ -3606,17 +3748,13 @@ fn airSkyFiltered(direction: vec3f, roughness: f32) -> vec3f {
   let skyWithWisps=mix(sky,vec3f(.76,.85,1.0),curl*.74);
     let stormTint=mix(vec3f(1.),vec3f(.49,.58,.66),g.weather.y*.88);
   let daylight=mix(skyWithWisps,(cloudShade+warm*edgeSun)*stormTint,cloud)*(.74+.22*g.grading.z);
-  // Azimuthal projection covers every direction from horizon to zenith.
-  let plane=length(direction.xz);
-  let zenith=atan2(plane,max(.0,direction.y));
-  let skyCoord=direction.xz*zenith/max(.0001,plane)*164.+vec2f(.33,.71);
-  let cell=floor(skyCoord);
-  let stellar=hs(dot(cell,vec2f(7.29,19.11)));
-  let stellarCenter=vec2f(.29,.30)+.41*vec2f(hs(stellar*835.),hs(stellar*197.));
-  let star=ss(.26,.035,length(fract(skyCoord)-stellarCenter))*ss(.9815,1.,stellar)*
-    ss(.004,.094,height)*(1.-.995*cloud)*ss(.30,.0,roughness);
-  let night=mix(vec3f(.024,.035,.056),vec3f(.006,.014,.033),height)
-    +star*vec3f(1.26,1.43,1.76)*(1.-.56*g.weather.z);
+  let meridian=direction.y*g.starFrame.z+direction.z*g.starFrame.w;
+  let polar=direction.y*g.starFrame.w-direction.z*g.starFrame.z;
+  let equatorial=vec3f(meridian*g.starFrame.x-direction.x*g.starFrame.y,
+    meridian*g.starFrame.y+direction.x*g.starFrame.x,polar);
+  let clear=(1.-.987*cloud)*(1.-.57*g.weather.z)*ss(.28,.0,roughness);
+  let star=textureSampleLevel(tStars,sC,equatorial,0.).rgb*clear*ss(.004,.058,height);
+  let night=mix(vec3f(.024,.035,.056),vec3f(.006,.014,.033),height)+star*vec3f(1.40,1.52,1.68);
   return mix(night,daylight,ss(-.17,.20,g.sun.y))+
     g.sunlight.rgb*(.13*pow(sun,19.)+3.55*pow(sun,mix(1700.,150.,roughness)));
 }
@@ -8715,7 +8853,18 @@ function readIslandWorkshop(data){
       typeof value==='string' && siteIds.has(value.split(':')[0]) && /:(oil|poster)$/.test(value)))]:[],
     damage:Array.isArray(data?.damage)?[...new Set(data.damage.filter(id=>['watch','raft','balcony'].includes(id)))]:[]};
 }
-function workshopState(){return vim?.life.workshop??savedVimLife?.workshop;}
+let sharedWorkshop;
+function workshopState(){
+  const other=vim?.life.workshop??savedVimLife?.workshop;
+  const player=diverLife?.workshop;
+  if(!player || !Object.keys(player.shelters).length) return other;
+  const owned=player.shelters, existing=other?.shelters??{};
+  if(sharedWorkshop?.existing!==existing || sharedWorkshop?.owned!==owned ||
+    sharedWorkshop.count!==Object.keys(existing).length+Object.keys(owned).length)
+    sharedWorkshop={existing,owned,count:Object.keys(existing).length+Object.keys(owned).length,
+      merged:{...other,shelters:{...owned,...existing}}};
+  return sharedWorkshop.merged;
+}
 function workshopRoomDefaults(){return {paint:0,layout:0,art:0,design:0,lamp:false};}
 function workshopRooms(record){
   return [0,...ISLAND_WINGS.flatMap((_,i)=>record.wings&(1<<i)?[i+1]:[])];
@@ -8827,12 +8976,13 @@ function findVimRelocation(x,z,margin,occupied=[],flat=false){
 function updateWorkshopVegetation(){
   const life=vim?.life??savedVimLife;
   if(!expandedWorld || !workshopPlots || !vimIslandObjects) return;
-  const homes=Object.entries(life?.workshop.shelters??{}).filter(([,house])=>!house.damage);
+  const workshop=workshopState(), rooms=currentVimRooms();
+  const homes=Object.entries(workshop?.shelters??{}).filter(([,house])=>!house.damage);
   const key=homes.map(([id,house])=>id+'-'+house.wings).sort().join(',')+'|'+
-    [...(life?.rooms??[])].sort().join(',')+'|'+Boolean(life?.built.has('watch'))+'|'+(life?.workshop.fireSite??'');
+    [...(rooms??[])].sort().join(',')+'|'+Boolean(life?.built.has('watch'))+'|'+(life?.workshop.fireSite??'');
   if(life===workshopVegetationLife && key===workshopVegetationKey) return;
   workshopVegetationLife=life;
-  workshopFootprints=vimBuildingFootprints(life);
+  workshopFootprints=life?vimBuildingFootprints({...life,workshop,rooms}):[];
   const occupied=[], moves=new Map();
   const plantKey=(x,z)=>round(x*250)+','+round(z*250);
   function plantSite(x,z,margin){
@@ -8911,7 +9061,7 @@ function updateWorkshopVegetation(){
     const spot=plantSite(p.x,p.z,vimPlantMargin(p));
     return spot?[{...p,x:spot[0],y:islandFooting(...spot),z:spot[1]}]:[];
   });
-  for(const p of life?.garden??[]){
+  for(const p of [...life?.garden??[],...diverLife?.garden??[]]){
     if(!vimBuildOverlap(p.x,p.z,vimPlantMargin(p))) continue;
     const spot=plantSite(p.x,p.z,vimPlantMargin(p));
     if(spot){[p.x,p.z]=spot;delete p.y;}
@@ -9193,7 +9343,7 @@ function planIslandWorkshop(a,tasks,site,x,z){
   }
   if(!life.gear.has('tools') || a.time<(a.nextWorkshop??0)) return;
   const here=plots.filter(plot=>data.shelters[plot.id] && !data.shelters[plot.id].damage);
-  const target=plots.find(plot=>!data.shelters[plot.id]);
+  const target=plots.find(plot=>!workshopState()?.shelters[plot.id]);
   const resources=life.wood>=4 && life.cord>=2;
   if(resources && target && (site.id!=='home'||life.rooms.has('lounge')) && (!here.length || life.homeNeeds.comfort<.79)){
     tasks.push(vimTask('shelter',ISLAND_LIVING_LOG.shelter,target.x,target.z+4.73,here.length?39:58,11,{plot:target}));
@@ -9690,8 +9840,9 @@ function makeIslandSpeaker(site,playing){
 }
 function drawIslandSpeaker(pass,x,z){
   if(!expandedWorld) return;
-  const explorer=vim??suspendedVim?.explorer, playback=explorer?.islandPlayback;
-  const site=playback?.source??(!((explorer?.life??savedVimLife)?.claimed.has('speaker'))
+  const explorer=islandAudioActor(), playback=explorer?.islandPlayback;
+  const life=vim?.life??(menu?savedVimLife:diverLife)??savedVimLife;
+  const site=playback?.source??(!life?.claimed.has('speaker')
     ?{...ISLAND_SPEAKER,y:islandFooting(ISLAND_SPEAKER.x,ISLAND_SPEAKER.z)}:null);
   if(!site || !Number.isFinite(site.y) || hypot(x-site.x,z-site.z)>53) return;
   const key=[site.x,site.y,site.z].map(v=>v.toFixed(2)).join(',')+Boolean(playback);
@@ -10206,7 +10357,7 @@ function scheduleIslandBeat(song,when){
   else islandQuietBeat(output,when,track,index,bar,section,tune.chords[bar%tune.chords.length],beat);
 }
 function islandSpeakerIsDry(source){
-  return source && source.y>.16 && (expeditionLand(source.x,source.z) || cliffNearDisco(source.x,source.z)!==null) &&
+  return source && source.y>.16 && (vimLandSite(source.x,source.z) || cliffNearDisco(source.x,source.z)!==null) &&
     source.y>localSeaElevation(source.x,source.z,F[TIME]);
 }
 function islandSpeakerDepth(x,y,z){
@@ -10227,8 +10378,11 @@ function islandMusicTime(playback,fallback){
     return max(0,AC.currentTime-islandSong.origin);
   return fallback;
 }
+function islandAudioActor(){
+  return vim??(diverActor.islandPlayback?diverActor:suspendedVim?.explorer);
+}
 function paintIslandMusic(){
-  const explorer=vim??suspendedVim?.explorer;
+  const explorer=islandAudioActor();
   const playback=explorer?.islandPlayback;
   if(playback && !menu && !vim?.paused &&
     ((vim ? vim.landAction?.kind!=='dance' : weather.time>=playback.until) || !islandSpeakerIsDry(playback.source))){
@@ -10250,7 +10404,7 @@ function stopIslandSong(now){
   islandSong=null;
 }
 function advanceIslandMusic(){
-  const playback=(vim??suspendedVim?.explorer)?.islandPlayback;
+  const playback=islandAudioActor()?.islandPlayback;
   const now=AC.currentTime;
   const active=playback && !menu && !drift && !dead && !vim?.paused && settings.music &&
     (vim ? vim.landAction?.kind==='dance' : weather.time<playback.until) && islandSpeakerIsDry(playback.source);
@@ -11207,6 +11361,7 @@ function createVimSession(){
 }
 
 function startVim() {
+  if(diverActor.landAction) finishDiveActivity(diverActor.landAction,true);
   if(!menu || dead || drift || vim) return;
   const player={saved:vimPose(),torch:diveLight,savedWalking:walking};
   if(suspendedVim){
@@ -12123,27 +12278,31 @@ function readVimTent(value){
   return {x:value.x,y:value.y,z:value.z,heading:value.heading%TAU};
 }
 function currentVimTent(){
-  return (vim?.life??savedVimLife)?.campTent??null;
+  return (vim?.life??diverLife??savedVimLife)?.campTent??null;
+}
+function worldVimTents(){
+  return [(vim?.life??savedVimLife)?.campTent,diverLife?.campTent].filter(Boolean);
 }
 function vimTentLocal(tent,x,z){
   const dx=x-tent.x,dz=z-tent.z,c=cos(tent.heading),s=sin(tent.heading);
   return [dx*c+dz*s,dz*c-dx*s];
 }
 function vimTentBlocks(x,z){
-  const tent=currentVimTent();
-  if(!tent || hypot(x-tent.x,z-tent.z)>2.4) return false;
-  const [u,v]=vimTentLocal(tent,x,z);
-  const width=abs(u);
-  return abs(v)<=VIM_TENT_LENGTH+.12 && abs(width-VIM_TENT_WIDTH)<.20 ||
-    abs(v+VIM_TENT_LENGTH)<.20 && width<VIM_TENT_WIDTH+.12 ||
-    abs(v-VIM_TENT_LENGTH)<.17 && width>.53 && width<VIM_TENT_WIDTH+.12;
+  return worldVimTents().some(tent=>{
+    if(hypot(x-tent.x,z-tent.z)>2.4) return false;
+    const [u,v]=vimTentLocal(tent,x,z), width=abs(u);
+    return abs(v)<=VIM_TENT_LENGTH+.12 && abs(width-VIM_TENT_WIDTH)<.20 ||
+      abs(v+VIM_TENT_LENGTH)<.20 && width<VIM_TENT_WIDTH+.12 ||
+      abs(v-VIM_TENT_LENGTH)<.17 && width>.53 && width<VIM_TENT_WIDTH+.12;
+  });
 }
 function vimTentRoof(x,y,z,sea){
-  const tent=currentVimTent();
-  if(!tent || tent.y<=sea+.16 || hypot(x-tent.x,z-tent.z)>1.88) return false;
-  const [u,v]=vimTentLocal(tent,x,z);
-  return abs(u)<VIM_TENT_WIDTH-.12 && abs(v)<VIM_TENT_LENGTH-.08 &&
-    y>=tent.y-.29 && y<tent.y+VIM_TENT_RIDGE;
+  return worldVimTents().some(tent=>{
+    if(tent.y<=sea+.16 || hypot(x-tent.x,z-tent.z)>1.88) return false;
+    const [u,v]=vimTentLocal(tent,x,z);
+    return abs(u)<VIM_TENT_WIDTH-.12 && abs(v)<VIM_TENT_LENGTH-.08 &&
+      y>=tent.y-.29 && y<tent.y+VIM_TENT_RIDGE;
+  });
 }
 function vimTentGround(tent){
   const points=[[0,0],[-1.20,-1.45],[1.20,-1.45],[-1.20,1.45],[1.20,1.45],[0,2.18],
@@ -12169,7 +12328,7 @@ function findVimTent(site,x,z){
       if(site && vimLandSite(tent.x,tent.z)?.id!==site.id || landFooting(tent.x,tent.z)<.63 ||
         vimBuildOverlap(tent.x,tent.z,2.22) ||
         hypot(tent.x-ISLAND_CAMP.x,tent.z-ISLAND_CAMP.z)<4.4 ||
-        currentVimTent() && hypot(tent.x-currentVimTent().x,tent.z-currentVimTent().z)<4.3) continue;
+        worldVimTents().some(other=>hypot(tent.x-other.x,tent.z-other.z)<4.3)) continue;
       for(const turn of turns){
         tent.heading=downwind+turn;
         const y=vimTentGround(tent);
@@ -12234,16 +12393,22 @@ function vimCampingTask(a,site,x,z,covered=false){
   return task('tentPitch','Das Zelt aufbauen',vimTentDoor(position),113,8.1,position);
 }
 
-let vimTentVisual;
+const vimTentVisuals=new Map();
 function drawVimTent(pass,x,z){
-  const tent=currentVimTent();
-  if(vimTentVisual && vimTentVisual.site!==tent){
-    vimTentVisual.mesh.vertices.destroy();
-    vimTentVisual.mesh.indices.destroy();
-    vimTentVisual=null;
+  const tents=worldVimTents();
+  for(const [tent,mesh] of vimTentVisuals){
+    if(tents.includes(tent)) continue;
+    mesh.vertices.destroy();
+    mesh.indices.destroy();
+    vimTentVisuals.delete(tent);
   }
-  if(!tent || hypot(tent.x-x,tent.z-z)>132) return;
-  if(!vimTentVisual){
+  for(const tent of tents){
+    if(hypot(tent.x-x,tent.z-z)>132) continue;
+    if(!vimTentVisuals.has(tent)) vimTentVisuals.set(tent,makeVimTentMesh(tent));
+    drawLakeMesh(pass,vimTentVisuals.get(tent));
+  }
+}
+function makeVimTentMesh(tent){
     const m=new LakeMesh(), canvas=RGB(.145,.285,.218), hem=RGB(.105,.16,.12), webbing=RGB(.31,.24,.137);
     const p=(u,h,v)=>{
       const [x,z]=vimLocal(tent,u,v);
@@ -12277,9 +12442,7 @@ function drawVimTent(pass,x,z){
     for(const side of [-1,1])
       panel([[side*.43,.016,-1.165],[side*.43,.105,-1.165],[side*.43,.105,1.165],[side*.43,.016,1.165]],RGB(.31,.28,.192));
     m.patch(8,10,(u,v)=>p(mix(-.34,.34,u),.107+.048*sin(PI*u)*sin(PI*v),mix(-1.10,-.65,v)),RGB(.62,.578,.441),41);
-    vimTentVisual={site:tent,mesh:m.upload()};
-  }
-  drawLakeMesh(pass,vimTentVisual.mesh);
+    return m.upload();
 }
 
 const VIM_ACTIVITY_PROGRESS={
@@ -12291,8 +12454,14 @@ const VIM_ACTIVITY_PROGRESS={
   weatherRest:'Im Trockenen auf besseres Wetter warten',weatherLook:'Sich unter dem Dach umsehen',weatherWait:'Auf höherem Boden das Wetter abwarten',dance:'Am Inselufer tanzen',sun:'Sich sonnen',dive:'Zurück ins Wasser',
 };
 let savedVimBuilt,savedVimHearth=false;
+let diverLife=null;
+const diverActor={life:null,time:0,view:{yaw:0,pitch:0},avatarPose:1,stalled:0,waterStall:0,
+  seed:83297,fireUntil:0,landAction:null,flares:[]};
+let diverShoulder=false, diverCameraDistance=0, diveNoticeUntil=0;
+const diverGathered=new Map();
+
 function vimHearthBlocks(x,z) {
-  return !vimIslandObjects?.fireBlocked && (vim?.life.gear.has('wood')??savedVimHearth) && hypot(x-VIM_FIRE[0],z-VIM_FIRE[1])<.96;
+  return !vimIslandObjects?.fireBlocked && ((vim?.life.gear.has('wood')??savedVimHearth) || diverLife?.gear.has('wood') || diverActor.fireUntil>diverActor.time) && hypot(x-VIM_FIRE[0],z-VIM_FIRE[1])<.96;
 }
 
 function vimLocal(entry,u,v) {
@@ -14183,8 +14352,16 @@ function readVimHome(life,built) {
   return {rooms,homeNeeds:needs};
 }
 
+let roomUnion;
 function currentVimRooms() {
-  return vim?.life.rooms??savedVimLife?.rooms;
+  const vimRooms=vim?.life.rooms??savedVimLife?.rooms;
+  const diveRooms=diverLife?.rooms;
+  if(!diveRooms?.size) return vimRooms;
+  if(!vimRooms?.size) return diveRooms;
+  if(roomUnion?.vimRooms!==vimRooms || roomUnion?.diveRooms!==diveRooms ||
+    roomUnion.vimSize!==vimRooms.size || roomUnion.diveSize!==diveRooms.size)
+    roomUnion={vimRooms,diveRooms,vimSize:vimRooms.size,diveSize:diveRooms.size,rooms:new Set([...vimRooms,...diveRooms])};
+  return roomUnion.rooms;
 }
 function vimRoomNeighbor(room,du,dv,rooms) {
   return VIM_HOME_PLANS.find(other=>other.u===room.u+du && other.v===room.v+dv && rooms.has(other.id));
@@ -14478,8 +14655,15 @@ function drawVimHouse(pass,x,z){
   if(rooms.has('balcony')) drawLakeMesh(pass,house.deck);
 }
 
+function recordHouseRoom(life,id){
+  const room=VIM_ROOMS.find(entry=>entry.id===id);
+  if(!room || life.rooms.has(id)) return;
+  for(const required of room.needs??[]) recordHouseRoom(life,required);
+  life.built.add('hut');
+  life.rooms.add(id);
+}
 function planVimHouseTasks(a,tasks){
-  const life=a.life, rooms=life.rooms;
+  const life=a.life, rooms=currentVimRooms()??life.rooms;
   if(!rooms.has('lounge')) return;
   if(life.gear.has('tools') && life.wood>=3 && life.cord>=1 && a.time>=(a.nextBuildRoom??0)) {
     const room=VIM_ROOMS.find(room=>!rooms.has(room.id) && room.needs?.every(id=>rooms.has(id)));
@@ -14508,9 +14692,10 @@ function planVimHouseTasks(a,tasks){
 function finishVimHomeTask(a,task){
   const life=a.life, room=task.entry, id=room.id, need=life.homeNeeds;
   if(task.kind==='roomBuild'){
-    if(life.rooms.has(id) || !room.needs?.every(id=>life.rooms.has(id)) || life.wood<3 || life.cord<1) return;
+    const rooms=currentVimRooms()??life.rooms;
+    if(rooms.has(id) || !room.needs?.every(id=>rooms.has(id)) || life.wood<3 || life.cord<1) return;
     life.wood-=3; life.cord--;
-    life.rooms.add(id);
+    recordHouseRoom(life,id);
     life.workshop.damage=life.workshop.damage.filter(key=>key!==id);
     updateWorkshopVegetation();
     a.nextBuildRoom=a.time+24;
@@ -14518,7 +14703,7 @@ function finishVimHomeTask(a,task){
     writeVimLife();
     return;
   }
-  if(!life.rooms.has(id)) return;
+  if(!currentVimRooms()?.has(id)) return;
   switch(id){
     case 'lounge': need.comfort=1;need.energy=min(1,need.energy+.12);break;
     case 'kitchen':
@@ -14755,7 +14940,7 @@ function drawVimField(pass,x,y,z){
   const field=vimIslandObjects.field;
   for(const p of field.patches) if(hypot(p.x-x,p.z-z)<105) drawLakeMesh(pass,p.mesh);
   const life=vim?.life??savedVimLife, rows=field.rows;
-  const garden=(life?.garden??[]).map(p=>({...p,ripe:p.age>=VIM_SEED_TYPES[p.kind].grow && (p.kind==='flower'||p.regrow<=0),
+  const garden=[...life?.garden??[],...diverLife?.garden??[]].map(p=>({...p,ripe:p.age>=VIM_SEED_TYPES[p.kind].grow && (p.kind==='flower'||p.regrow<=0),
     scale:.25+.75*sstep(0,VIM_SEED_TYPES[p.kind].grow,p.age)}));
   const plants=field.wild.concat(garden.filter(p=>!vimBuildOverlap(p.x,p.z,vimPlantMargin(p))));
   pass.setPipeline(pShore);
@@ -14909,7 +15094,7 @@ function vimActivityMotion(a,action,t){
     const eating=sstep(10.8,12.0,t)*sstep(16.8,15.4,t);
     const bite=eating*(.79+.21*sin(t*9.3));
     const grip=[mix(.447,.48,bite),mix(-.791,-.63,bite)+.017*sin(t*3.1),mix(.18,.048,bite)];
-    if(t>=11 && !action.tasted){action.tasted=true;paintVimStatus('Den gerösteten Fisch essen');}
+    if(t>=11 && !action.tasted){action.tasted=true;(a===vim?paintVimStatus:diverMessage)('Den gerösteten Fisch essen');}
     return {hands:[grip,null],grip,angle:.04,eating:bite,spin:t*1.39,cooked:t>8.7,
       fish:true,dip:.39*(1-eating)*sstep(.1,.8,t)*sstep(17,16.18,t),pitch:mix(-.43,-.13,bite)};
   }
@@ -14921,10 +15106,10 @@ function vimActivityMotion(a,action,t){
   const left=caught?sstep(9.7,10.95,t)*sstep(14.28,13.0,t):0;
   const support=other.map((v,i)=>mix(v,[.44+.08*releasing,-.325+.15*releasing,-.043][i],left));
   const pull=caught&&t>8.9&&t<11.6;
-  if(pull && !action.reeled){action.reeled=true;paintVimStatus('Einen Fisch an Land ziehen');}
+  if(pull && !action.reeled){action.reeled=true;(a===vim?paintVimStatus:diverMessage)('Einen Fisch an Land ziehen');}
   if(caught && t>12.1 && !action.handled){
     action.handled=true;
-    paintVimStatus(keep?'Den Fang einpacken':'Den Fisch zurück ins Wasser geben');
+    (a===vim?paintVimStatus:diverMessage)(keep?'Den Fang einpacken':'Den Fisch zurück ins Wasser geben');
   }
   return {hands:[grip,support],grip,angle:.22+1.28*casting+.32*reel+.04*sin(t*3.6),
     casting:sstep(.83,1.68,t),reel,pitch:-.27+.18*reel, dip:.07*casting};
@@ -15022,8 +15207,8 @@ function vimFishingFloat(action,t,tip,cameraTime=F[TIME]){
     mix(tip[2],z,pull)];
 }
 function drawVimRecreation(pass,cx,cy,cz){
-  const action=vim?.landAction, pose=action?.propPose;
-  if(!pose || hypot(cx-F[CX],cy-F[CY],cz-F[CZ])>48) return;
+  const actor=vim??diverActor, action=actor.landAction, pose=action?.propPose;
+  if(menu || drift || !pose || hypot(cx-F[CX],cy-F[CY],cz-F[CZ])>48) return;
   if(VIM_PASTIMES.has(action.kind)){drawVimPastime(pass,action);return;}
   if(!VIM_RECREATION.has(action.kind)) return;
   const meshes=vimIslandObjects.recreation;
@@ -15038,7 +15223,7 @@ function drawVimRecreation(pass,cx,cy,cz){
   const grip=vimPosedJoint(5), facing=vimAvatar.data.slice(4,8);
   const [ax,ay,az]=rotateVimJoint(facing,[cos(pose.angle),sin(pose.angle),-.058]);
   const axis=[ax,ay,az];
-  const t=vim.time-action.start;
+  const t=actor.time-action.start;
   if(action.kind==='cookFish'){
     const mouth=vimRecreationLocal([.119,-.164,0]), towards=vimVector(mouth,grip);
     const length=hypot(...towards)||1;
@@ -15588,7 +15773,7 @@ function makeVimIslandObjects() {
   };
 }
 function drawVimIsland(r,x,y,z,shadow=false) {
-  const life=vim?.life;
+  const life=vim?.life??diverLife;
   drawVimHouse(r,x,z);
   drawVimTent(r,x,z);
   drawIslandWorkshop(r,x,y,z,shadow);
@@ -15613,7 +15798,7 @@ function drawVimIsland(r,x,y,z,shadow=false) {
     drawLakeMesh(r,build.mesh);
     if(build.supports) drawLakeMesh(r,build.supports);
   }
-  if(!vimIslandObjects.fireBlocked && (life?.gear.has('wood')??savedVimHearth) && hypot(x-VIM_FIRE[0],z-VIM_FIRE[1])<112){
+  if(!vimIslandObjects.fireBlocked && (life?.gear.has('wood') || savedVimHearth || diverLife?.gear.has('wood') || diverActor.fireUntil>diverActor.time) && hypot(x-VIM_FIRE[0],z-VIM_FIRE[1])<112){
     const fire=vimIslandObjects.fire;
     drawLakeMesh(r,fire.hearth);
 
@@ -15792,6 +15977,7 @@ function availableVimTasks(x,y,z,site=vimLandSite(x,z)??VIM_HOME) {
   planVimHouseTasks(a,tasks);
 
   for(const p of VIM_CRAFT){
+    if(p.id==='hut' && currentVimRooms()?.has('lounge')) continue;
     if(!life.skills.has(p.id)) {
       const [tx,tz]=p.lesson;
       if(hypot(x-tx,z-tz)<37) tasks.push(vimTask('learn',p.skill,tx,tz,life.gear.has('tools')?25:14,p.learn,p));
@@ -17896,8 +18082,8 @@ function vimSwimArm(index,shoulder,size,turn,trim,yawStroke,pitchStroke,phase,fl
   result.set(index+2,[hand,tip]);
 }
 
-function setVimAvatarPose(data) {
-  const a=vim, pose=walking?a.avatarPose:0, ride=a.raftRide;
+function setVimAvatarPose(data,a=vim) {
+  const pose=walking?a.avatarPose:0, ride=a.raftRide;
   const dry=walking || Boolean(ride);
   if(dry && !a.gait && !a.landAction?.anchor && pose<1.05) updateVimGait(a,0,0,0);
   const gait=dry && pose<1.05?a.gait:null;
@@ -18061,6 +18247,10 @@ function setVimAvatarPose(data) {
       const wrist=wristRest.map((v,k)=>mix(v,rotation[k]*sign,weight));
       const length=hypot(...wrist)||1;
       vimChain(index,neutral,hand,[-.12,-.92,side*.43],wrist.map(v=>v/length),overrides);
+    } else if(index===3 && a===diverActor && dry && a.diveFlare && !a.landAction){
+      const reach=[.46*size,-.53*size,.205*size];
+      const rotation=vimSwimJointFrame([.78,-.57,.27],[-.137,-.535,-.834],[.97,-.28,.05],[.06,-.46,-.89]);
+      vimChain(index,neutral,reach,[-.37,-.88,.45],rotation,overrides);
     } else if(index===6 && a.landTorch && !support && !choreography && !lie && !climbing && !consoleSeat){
       const target=[.335*size,-.476*size,-.205*size];
       const rotation=vimSwimJointFrame([.78,-.57,-.27],[-.137,-.535,.834],[.95,-.12,.08],[.06,-.48,.91]);
@@ -18159,7 +18349,7 @@ function setVimAvatarPose(data) {
   const shore=vimShoreOutfit();
   data.set([F[CX],modelHeight,F[CZ],shore?1:0]);
   data.set(facing,4);
-  data[172]=a.diveFlare && !dry?.72*sstep(0,.76,a.diveFlare.age):paddle?.hands??(posture?posture.curl*seatedPose.settled:a.landAction?.propPose?.curl??(a.landAction?.propPose?(task==='volley'?.18:.66):a.landTorch?.68:0));
+  data[172]=a.diveFlare && (!dry || a===diverActor && !a.landAction)?.72*sstep(0,.76,a.diveFlare.age):paddle?.hands??(posture?posture.curl*seatedPose.settled:a.landAction?.propPose?.curl??(a.landAction?.propPose?(task==='volley'?.18:.66):a.landTorch?.68:0));
   data.set(vimExpression(a,sstep(.68,.99,lie)),128);
   const outfit=a.landAction?.dress?.shown??a.life.outfit;
   if(shore) vimVisualOutfit(data,outfit);
@@ -18818,7 +19008,7 @@ function compactVimExportMesh(model){
 
 function vimExportGLB(model,texture){
   const {point,normal,joints,weights,uv,center,groups,minValue,maxValue}=model;
-  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.0.79'},scene:0,scenes:[{nodes:[0,1]}],
+  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.0.80'},scene:0,scenes:[{nodes:[0,1]}],
     nodes:[{name:'VIM',mesh:0,skin:0}],meshes:[],skins:[],accessors:[],bufferViews:[],buffers:[{}],
     materials:[],images:[],textures:[{source:0,sampler:0}],samplers:[{magFilter:9729,minFilter:9987,wrapS:33071,wrapT:33071}]};
   const chunks=[];
@@ -18971,7 +19161,7 @@ function sampleVimDebug(){
 }
 function vimDebugLogFile(){
   return new Blob([
-    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.0.79',dropped:vimDebugDropped})+'\n',
+    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.0.80',dropped:vimDebugDropped})+'\n',
     ...vimDebugLog.map(entry=>JSON.stringify(entry)+'\n'),
   ],{type:'text/plain'});
 }
@@ -19383,8 +19573,10 @@ function makeVimFlames(x,y,z,scale=1,smoke=true){
 }
 function activeVimFires(){
   const fires=[];
+  if(vimIslandObjects?.fire && diverActor.fireUntil>diverActor.time && !vimIslandObjects.fireBlocked)
+    fires.push(vimIslandObjects.fire);
   if(!vim) return fires;
-  if(vim.fireUntil>vim.time && !vimIslandObjects.fireBlocked) fires.push(vimIslandObjects.fire);
+  if(!fires.length && vim.fireUntil>vim.time && !vimIslandObjects.fireBlocked) fires.push(vimIslandObjects.fire);
   if(vim.homeFireUntil>vim.time) fires.push(vimIslandObjects.house.fire);
   return fires;
 }
@@ -19641,12 +19833,14 @@ const tShoreField=tex(shoreFieldSize,shoreFieldSize,'r8unorm',TU.TEXTURE_BINDING
 
 const VIM_SHADOW_MATRIX=84+FLARE_SLOTS*4, SHADOW_OPTIONS=VIM_SHADOW_MATRIX+16;
 const WATER_VIEW_UNIFORMS=DISCO_UNIFORMS+4+DISCO_RAYS*8;
-const UB = new Float32Array(WATER_VIEW_UNIFORMS+8), UBS = new Float32Array(UB.length);
+const STAR_FRAME_UNIFORMS=WATER_VIEW_UNIFORMS+8;
+const UB = new Float32Array(STAR_FRAME_UNIFORMS+4), UBS = new Float32Array(UB.length);
 const ubo = device.createBuffer({ size: UB.byteLength, usage: BU.UNIFORM | BU.COPY_DST }), uboS = device.createBuffer({ size: UB.byteLength, usage: BU.UNIFORM | BU.COPY_DST });
 const uboVimShadow=device.createBuffer({size:UB.byteLength,usage:BU.UNIFORM|BU.COPY_DST});
 const WT = new Float32Array(4), uboW = device.createBuffer({ size: 16, usage: BU.UNIFORM | BU.COPY_DST });
 
 const VF = SS.VERTEX | SS.FRAGMENT;
+const tStars=makeStarCube();
 const bgl0 = device.createBindGroupLayout({ entries: [
   { binding: 0, visibility: VF, buffer: {} },
   { binding: 1, visibility: VF, sampler: {} }, { binding: 2, visibility: VF, sampler: {} }, { binding: 3, visibility: VF, sampler: { type: 'comparison' } },
@@ -19654,12 +19848,13 @@ const bgl0 = device.createBindGroupLayout({ entries: [
   { binding: 5, visibility: VF, texture: {} }, { binding: 6, visibility: VF, texture: {} },
   { binding: 7, visibility: VF, texture: { viewDimension: '3d' } }, { binding: 8, visibility: VF, texture: {} },
   { binding: 9, visibility: SS.FRAGMENT, texture: {} }, { binding: 10, visibility: SS.FRAGMENT, texture: {} },
-  { binding: 11, visibility: SS.FRAGMENT, texture: { sampleType:'depth' } }] });
+  { binding: 11, visibility: SS.FRAGMENT, texture: { sampleType:'depth' } },
+  { binding: 12, visibility: SS.FRAGMENT, texture: { viewDimension:'cube' } }] });
 const mkBG0 = (u, sh, vimShadow=tDummy) => device.createBindGroup({ layout: bgl0, entries: [
   { binding: 0, resource: { buffer: u } }, { binding: 1, resource: sRep }, { binding: 2, resource: sClamp }, { binding: 3, resource: sCmp },
   { binding: 4, resource: sh.createView() }, { binding: 5, resource: tWater.createView() }, { binding: 6, resource: tDetail.createView() },
   { binding: 7, resource: tVol.createView() }, { binding: 8, resource: tMap.createView() }, { binding: 9, resource: tIslandGround.createView() }, { binding: 10, resource: tShoreField.createView() },
-  { binding: 11, resource:vimShadow.createView() }] });
+  { binding: 11, resource:vimShadow.createView() }, { binding: 12, resource:tStars }] });
 const bg0 = mkBG0(ubo, tShadow,tVimShadow), bg0s = mkBG0(uboS, tDummy), bgVimShadow=mkBG0(uboVimShadow,tDummy);
 const pl0 = device.createPipelineLayout({ bindGroupLayouts: [bgl0] });
 
@@ -20088,6 +20283,7 @@ function updateSun(now=performance.now()) {
     renderedSun=sunKey;
     aimSun(shadowMinute,settings.sunHeight,...shadowCenter,renderedShadowZone>=REGIONS.length);
   }
+  UB.set(starFrame(minutes),STAR_FRAME_UNIFORMS);
   const solar=sunDirection(minutes,settings.sunHeight);
   UB.set(solar,48);
   const direct=sstep(0,.18,solar[1])*(1-.47*sstep(225,345,abs(minutes-720)));
@@ -20106,7 +20302,7 @@ function homeShadowKey(){
   const rooms=currentVimRooms();
   const life=vim?.life??savedVimLife;
   return [rooms?[...rooms].sort().join(','):'',[...life?.built??[]].sort().join(','),[...life?.gear??[]].sort().join(','),
-    JSON.stringify(life?.workshop?.shelters??{}),JSON.stringify(life?.campTent??null)].join('|');
+    JSON.stringify(workshopState()?.shelters??{}),JSON.stringify(worldVimTents())].join('|');
 }
 function bakeLakeShadows() {
   shadowPlantDensity = settings.plants;
@@ -20487,7 +20683,7 @@ async function startHeadset(mode){
       if(xrRun!==xr) return;
       if(event.inputSource.handedness==='left'){
         if(vim) pauseVim();
-        else if(playerAirlockAction()!=='snake' && !usePlayerAirlock() && !usePlayerCoast()) takeLoot();
+        else if(playerAirlockAction()!=='snake') diveInteract();
       } else if(vim) toggleVimView();
       else toggleTorch();
     });
@@ -20768,7 +20964,16 @@ function prepareScene(){
     breathCount=updateVimBreath(vim,vimAvatar.data,vimBreathBuffer,wet,waterline,inLock);
     observer=vimCamera(clamp(F[TIME]-vim.lastCameraTime,0,.1));
     vim.lastCameraTime=F[TIME];
+  } else if(expandedWorld && !menu && !drift) {
+    diverActor.time=F[TIME];
+    diverActor.view={yaw:F[YAW],pitch:F[PIT]};
+    diverActor.diveFlare=activeFlares.find(flare=>flare.held)??null;
+    observer=diveShoulderView(elapsed);
+    if(observer || diverActor.landAction?.propPose) setVimAvatarPose(vimAvatar.data,diverActor);
+    if(observer) updateVimHeldFlare(diverActor);
+    else if(diverActor.diveFlare) positionDiverFlare(diverActor.diveFlare);
   }
+  paintDiveTools();
   return {observer,breathCount,playerCave,region,vimSunShadow};
 }
 function render(eye=null,target=null,shared=null){
@@ -20802,7 +21007,8 @@ function render(eye=null,target=null,shared=null){
   $('cave-hint').hidden=menu||mapOpen||inventoryOpen||Boolean(drift||vim)||!showCave||
     playerCave===2||hypot(F[CX]-CAVE_ENTRANCE[0],F[CY]-CAVE_ENTRANCE[1],F[CZ]-CAVE_ENTRANCE[2])>23;
   updateTargetHUD(cx,cy,cz,yaw);
-  updateLoot(cx,cy,cz,F[TIME]);
+  const [playerX,playerY,playerZ]=observer?.player?F:[cx,cy,cz];
+  updateLoot(playerX,playerY,playerZ,F[TIME]);
   paintPlayerAirlock();
   paintCoastAction();
   const depth=playerStation?-4:playerCave===2 ? (walking?-3:-2) : walking ? -1 : max(0,round(-F[CY]));
@@ -20813,13 +21019,13 @@ function render(eye=null,target=null,shared=null){
     else if(walking) setLocalized($('depth'),'An Land');
     else { localizedElements.delete($('depth')); $('depth').textContent=depth+' m'; }
   }
-  updateCompass(cx,cy,cz,yaw,F[TIME]);
+  updateCompass(playerX,playerY,playerZ,observer?.player?F[YAW]:yaw,F[TIME]);
   const nearStation = expandedWorld && hypot(cx-REGIONS[0].x,cz-REGIONS[0].z)<110;
   const visibleSites = findSites.filter(site=>hypot(cx-site.x,cy-site.y,cz-site.z)<110);
   if(vim) $('find-notice').hidden=true;
   else if(!menu && !drift && (!shared || !shared.finds)){
     if(shared) shared.finds=true;
-    const next=updateFinds(visibleSites,cx,cy,cz,F[TIME],playerCave);
+    const next=updateFinds(visibleSites,playerX,playerY,playerZ,F[TIME],playerCave);
     if(next) noticeUntil=next;
     else if(F[TIME]>noticeUntil) $('find-notice').hidden=true;
   }
@@ -20846,8 +21052,8 @@ function render(eye=null,target=null,shared=null){
     const {position,direction}=vimTorchFrame(vim);
     UB.set([...position,2,...direction,Number(vim.landHighBeam)],72+FLARE_SLOTS*4);
   } else if(observer && diveLight){
-    const {yaw,pitch}=vim.view, c=cos(pitch);
-    UB.set([F[CX],F[CY],F[CZ],1,c*sin(yaw),sin(pitch),-c*cos(yaw),0],72+FLARE_SLOTS*4);
+    const {yaw,pitch}=vim?.view??diverActor.view, c=cos(pitch);
+    UB.set([F[CX],F[CY],F[CZ],1,c*sin(yaw),sin(pitch),-c*cos(yaw),Number(!vim && playerHighBeam)],72+FLARE_SLOTS*4);
   } else if(!vim && !drift && diveLight && playerHighBeam){
     UB[79+FLARE_SLOTS*4]=1;
   }
@@ -21343,6 +21549,7 @@ function frame(now,xrFrame){
     dynN = dynT = dynG = dynGN = 0; resize();
   }
   F[TIME] += dt;
+  diverActor.time=F[TIME];
   if(!menu) advanceWeather(dt);
   sampleVimDebug();
   paintIslandMusic();
@@ -21365,10 +21572,21 @@ function frame(now,xrFrame){
     const ax = lkx * kq, ay = lky * kq; lkx -= ax; lky -= ay; l2x += ax; l2y += ay;
     const dyw = l2x * kq, dpt = l2y * kq; l2x -= dyw; l2y -= dpt;
     const yaw = F[YAW] + dyw; let pitch = F[PIT] - dpt; pitch = pitch < -1.55 ? -1.55 : pitch > 1.55 ? 1.55 : pitch;
-    if(controls) movePlayer(dt,controls.yaw,controls.pitch,
-      clamp(controls.forward+kf-kb,-1,1),clamp(controls.strafe+kr-kl,-1,1),
-      clamp(controls.up+ku-kd,-1,1),controls.sprint||Boolean(ks));
-    else movePlayer(dt,yaw,pitch,tId >= 0 ? .7 : kf-kb,kr-kl,ku-kd,Boolean(ks || tN>1));
+    const forward=controls?clamp(controls.forward+kf-kb,-1,1):tId>=0?.7:kf-kb;
+    const strafe=clamp((controls?.strafe??0)+kr-kl,-1,1), up=clamp((controls?.up??0)+ku-kd,-1,1);
+    const [x,,z]=F;
+    if(!stepDiveActivity(dt,Boolean(forward || strafe || up))){
+      const dash=Boolean(ks || (controls?controls.sprint:tN>1));
+      movePlayer(dt,controls?.yaw??yaw,controls?.pitch??pitch,forward,strafe,up,dash);
+    } else if(!diverActor.landAction?.bed){
+      F[YAW]=controls?.yaw??yaw;
+      F[PIT]=controls?.pitch??pitch;
+    }
+    if(diverShoulder && walking) updateVimGait(diverActor,dt,F[CX]-x,F[CZ]-z);
+    if(diverLife) for(const plant of diverLife.garden){
+      plant.age=min(86400,plant.age+dt);
+      plant.regrow=max(0,plant.regrow-dt);
+    }
 
   }
   try {
@@ -21398,9 +21616,10 @@ const key = (e, v) => {
       if (e.code === 'KeyH') { hud = !hud; hTot = 0; hPer = 1e9; info.textContent = ''; }
       else if (e.code === 'KeyM') mute();
       else if (e.code === 'KeyE') toggleTorch(e.shiftKey);
-      else if (e.code === 'KeyF' && expandedWorld) throwFlare();
+      else if (e.code === 'KeyV' && expandedWorld) toggleDiverView();
+      else if (e.code === 'KeyF' && expandedWorld) {if(e.shiftKey) toggleDiverFlare();else throwFlare();}
       else if (e.code === 'KeyR' && expandedWorld) refillFlares();
-      else if (e.code === 'KeyG' && expandedWorld) {if(!usePlayerAirlock() && !usePlayerCoast()) takeLoot();}
+      else if (e.code === 'KeyG' && expandedWorld) diveInteract();
       else if (e.code === 'Escape') ui(true);
       else {
         const jump=diveJumpDestinations().find(site=>site.code===e.code);
@@ -21585,7 +21804,7 @@ function openInventory() {
   refreshCollectedItems();
   openInventorySketchbook();
   ui(true);
-  ($('flare-throw').disabled ? $('inventory-back') : $('flare-throw')).focus();
+  $('inventory-back').focus();
 }
 function resumeFromInventory(useFlare = false) {
   inventoryOpen = false;
@@ -21595,9 +21814,16 @@ function resumeFromInventory(useFlare = false) {
 }
 $('inventory-back').onclick = () => resumeFromInventory();
 $('flare-throw').onclick = () => resumeFromInventory(true);
+$('dive-view').onclick=()=>{toggleDiverView();canvas.focus();if(!mob) capture();};
+$('dive-open-kit').onclick=openInventory;
+$('dive-interact').onclick=()=>{diveInteract();if(!inventoryOpen && !mob) capture();};
 $('drift-start').onclick = startDrift;
 vimIslandObjects=expandedWorld ? makeVimIslandObjects() : null;
 if(expandedWorld){
+  let storedDiverLife;
+  try{storedDiverLife=JSON.parse(localStorage.bklDiverLife??'null');}catch{}
+  setDiverLife(storedDiverLife);
+  addEventListener('pagehide',storeDiverLife);
   makeIslandWorkshop();
   updateWorkshopVegetation();
 }
@@ -21950,7 +22176,9 @@ const flareCrate=expandedWorld ? uploadBlenderModel('crate',...FLARE_BOX) : null
 
 function refreshInventory() {
   flareStock.forEach((count,color)=>{ $('flare-count-'+color).textContent=String(count); });
-  $('flare-throw').disabled = flareStock[selectedFlare]===0 || activeFlares.length===FLARE_SLOTS;
+  $('flare-throw').disabled = !activeFlares.some(flare=>flare.held) &&
+    (flareStock[selectedFlare]===0 || activeFlares.length===FLARE_SLOTS);
+  if(inventoryOpen) refreshDiveKit();
 }
 for(const choice of flareChoices) choice.onchange=()=>{
   selectedFlare=Number(choice.value);
@@ -21970,16 +22198,48 @@ function refillFlares() {
   refillStock = 0;
   refreshInventory();
 }
+function diverForward(){
+  const pitch=F[PIT],yaw=F[YAW],c=cos(pitch);
+  return [c*sin(yaw),sin(pitch),-c*cos(yaw)];
+}
+function positionDiverFlare(flare){
+  const [fx,fy,fz]=diverForward(), yaw=F[YAW];
+  flare.x=F[CX]+.74*fx+.28*cos(yaw);
+  flare.y=F[CY]+.68*fy-.29;
+  flare.z=F[CZ]+.74*fz+.28*sin(yaw);
+  flare.yaw=atan2(fz,fx);
+}
+function toggleDiverFlare(){
+  const held=activeFlares.find(flare=>flare.held);
+  if(held){
+    held.held=false;
+    held.vy=-.72;
+    diverMessage('Fackel ablegen');
+  } else {
+    if(selectedFlare>=3 || !flareStock[selectedFlare] || activeFlares.length===FLARE_SLOTS) return false;
+    const flare={vx:0,vy:0,vz:0,age:0,grounded:false,color:selectedFlare,held:true};
+    positionDiverFlare(flare);
+    activeFlares.push(flare);
+    flareStock[selectedFlare]--;
+    diverMessage('Fackel halten');
+  }
+  refreshInventory();
+  return true;
+}
 function throwFlare() {
-  if (!flareStock[selectedFlare] || activeFlares.length === FLARE_SLOTS) return false;
-  const fx = F[FX], fy = F[FY], fz = F[FZ];
-  activeFlares.push({
-    x: F[CX]+.28*fx, y: F[CY]+.28*fy, z: F[CZ]+.28*fz,
-    vx: fx*9.8, vy: fy*8+1.3, vz: fz*9.8,
-    yaw: atan2(fz,fx), age: 0, grounded: false, color:selectedFlare>=3?WHITE_STROBE+selectedFlare-3:selectedFlare,
-  });
-  flareStock[selectedFlare]--;
-  if(selectedFlare>=3) storeDiverStrobes();
+  const [fx,fy,fz]=diverForward(), held=activeFlares.find(flare=>flare.held);
+  const velocity={vx:fx*9.8,vy:fy*8+1.3,vz:fz*9.8,yaw:atan2(fz,fx),grounded:false};
+  if(held){
+    Object.assign(held,velocity,{held:false});
+  } else {
+    if(!flareStock[selectedFlare] || activeFlares.length===FLARE_SLOTS) return false;
+    activeFlares.push({
+      x:F[CX]+.28*fx,y:F[CY]+.28*fy,z:F[CZ]+.28*fz,...velocity,age:0,
+      color:selectedFlare>=3?WHITE_STROBE+selectedFlare-3:selectedFlare,
+    });
+    flareStock[selectedFlare]--;
+    if(selectedFlare>=3) storeDiverStrobes();
+  }
   refreshInventory();
   return true;
 }
@@ -22428,7 +22688,7 @@ function nearbyLoot(x,y,z) {
 }
 let offeredItem,lastLootToast=-Infinity;
 function updateLoot(x,y,z,time) {
-  const pickup=nearbyLoot(x,y,z),prompt=$('loot-pickup'),toast=$('loot-toast');
+  const pickup=nearbyDiveKit()?null:nearbyLoot(x,y,z),prompt=$('loot-pickup'),toast=$('loot-toast');
   if(pickup!==offeredItem) {
     offeredItem=pickup;
     prompt.hidden=!pickup;
@@ -22472,6 +22732,485 @@ for(const item of loot) {
 const SAVE_FORMAT='beyond-the-kelp-line';
 const SAVE_FILE_LIMIT=1024*1024;
 
+// Dive-mode inputs feed the same inventory, garment, building and terrain rules as VIM.
+function storeDiverLife(){
+  if(!diverLife) return;
+  keep('bklDiverLife',JSON.stringify(snapshotVimLife(diverLife)));
+}
+function setDiverLife(data){
+  diverLife=normalizeVimLife(data);
+  diverActor.life=diverLife;
+  diverGathered.clear();
+}
+function diverMessage(label){
+  setLocalized($('inventory-status'),label);
+  setLocalized($('dive-activity'),label);
+  diveNoticeUntil=F[TIME]+3.6;
+}
+function diverLand(){
+  return walking && !playerAirborne && !playerCoastMotion && F[CY]>.2 &&
+    Number.isFinite(landFooting(F[CX],F[CZ]));
+}
+function nearbyDiveKit(){
+  if(!expandedWorld || !diverLife || vim || drift || diverActor.landAction) return null;
+  const [x,y,z]=F, options=[];
+  const offer=(kind,entry,px,pz,py,radius,label)=>{
+    const distance=hypot(x-px,z-pz,(y-py)*.68);
+    if(distance<radius && (walking || densityDistance(mix(x,px,.48),mix(y,py,.48),mix(z,pz,.48))<-.06))
+      options.push({kind,entry,label,distance});
+  };
+  for(const item of vimIslandObjects.gear){
+    const alreadyOpened=item.chest && diverLife.chests[item.chest];
+    if(hypot(x-item.x,z-item.z)>=2.65 || (!alreadyOpened && !vimKitRemaining(diverLife,item)) ||
+      (!item.float && Boolean(item.water)===walking)) continue;
+    offer('kit',item,item.x,item.z,item.float?localSeaElevation(item.x,item.z,F[TIME]):item.y+.23,
+      item.chest?2.6:2.1,item.chest?'Truhe öffnen':item.label);
+  }
+  if(walking){
+    if(!diverLife.claimed.has('speaker') && hypot(x-ISLAND_SPEAKER.x,z-ISLAND_SPEAKER.z)<2.1){
+      const {x,z}=ISLAND_SPEAKER;
+      offer('speaker',null,x,z,landFooting(x,z)+.35,2.1,ISLAND_MUSIC_LOG[0]);
+    }
+    for(const patch of VIM_MATERIAL_PATCHES) if(hypot(x-patch.x,z-patch.z)<2.4 && (diverGathered.get(patch.id)??0)<=F[TIME])
+      offer('material',patch,patch.x,patch.z,landFooting(patch.x,patch.z)+.18,2.4,
+        patch.kind==='wood'?'Treibholz sammeln':'Pflanzenfasern sammeln');
+    for(const seed of vimIslandObjects.field.wild) if(seed.id && (diverGathered.get(seed.id)??0)<=F[TIME])
+      offer('seed',seed,seed.x,seed.z,seed.y+.42,2.4,VIM_SEED_TYPES[seed.kind].name);
+    for(const plant of diverLife.garden){
+      if(hypot(x-plant.x,z-plant.z)>=2.4 || plant.kind==='flower' || plant.age<VIM_SEED_TYPES[plant.kind].grow || plant.regrow>0) continue;
+      offer('harvest',plant,plant.x,plant.z,landFooting(plant.x,plant.z)+.43,2.4,'Ernten');
+    }
+  }
+  return options.sort((a,b)=>a.distance-b.distance)[0]??null;
+}
+function takeDiveKit(){
+  const target=nearbyDiveKit();
+  if(!target) return false;
+  const {kind,entry}=target, life=diverLife;
+  let acquired=false;
+  if(kind==='kit'){
+    acquired=Boolean(entry.chest && life.chests[entry.chest]) || vimCollectKit(diverActor,entry);
+    if(acquired && entry.id==='strobe-kit'){
+      for(let i=0;i<5;i++) flareStock[i]=min(100,flareStock[i]+(i<3?1:2));
+      storeDiverStrobes();
+    }
+  } else if(kind==='speaker'){
+    acquired=Boolean(vimPackAdd(life,'speaker'));
+    if(acquired) life.claimed.add('speaker');
+  } else if(kind==='harvest'){
+    acquired=Boolean(vimPackAdd(life,'food:'+entry.kind,entry.kind==='fruit'?2:3));
+    if(acquired) entry.regrow=VIM_SEED_TYPES[entry.kind].produce;
+  } else {
+    const seed=kind==='seed', id=seed?'seed:'+entry.kind:entry.kind;
+    acquired=Boolean(vimPackAdd(life,id,seed?2:entry.kind==='wood'?5:3));
+    if(acquired) diverGathered.set(entry.id,F[TIME]+(seed?156:43));
+  }
+  if(acquired){
+    storeDiverLife();
+    if(entry?.chest && !inventoryOpen && !xrRun) openInventory();
+    if(inventoryOpen) refreshInventory();
+    diverMessage(entry?.chest?'Kleidung':kind==='kit'?entry.label:'Gesammelt');
+  } else diverMessage('Vorrat zu klein oder Inventar voll.');
+  return true;
+}
+function diveInteract(){
+  if(menu || vim || drift) return;
+  if(!usePlayerAirlock() && !usePlayerCoast() && !takeDiveKit()) takeLoot();
+}
+function nearbyDiveChest(){
+  if(!diverLand()) return null;
+  return vimIslandObjects.gear.find(box=>box.chest && diverLife.chests[box.chest] &&
+    hypot(F[CX]-box.x,F[CZ]-box.z)<2.75);
+}
+function equipDiveGarment(slot,index){
+  if(!diverLand() || !Number.isInteger(index) || !VIM_OUTFIT_GARMENTS[slot]?.[index]) return false;
+  const id=vimGarmentID(slot,index), chest=nearbyDiveChest();
+  if(VIM_GARMENTS[id] && !diverLife.clothes.has(id)){
+    const stash=chest&&diverLife.chests[chest.chest];
+    if(!stash?.[id] || !vimPackAdd(diverLife,id)) return false;
+    delete stash[id];
+  }
+  diverLife.outfit[slot]=slot==='socks'?Boolean(index):index;
+  storeDiverLife();
+  return true;
+}
+function divePlanChoices(x,z){
+  const plans=[], rooms=currentVimRooms(), life=diverLife;
+  const add=(kind,id,label,wood,cord,point,entry,done=false)=>plans.push({kind,id,label,wood,cord,point,entry,done});
+  const home=vimLandSite(x,z)?.id==='home';
+  if(home){
+    const hut=VIM_CRAFT[0];
+    add('hut',hut.id,hut.label,hut.wood,hut.cord,hut.work,hut,rooms?.has('lounge'));
+    for(const room of VIM_ROOMS.slice(1)){
+      if(rooms?.has(room.id)) continue;
+      if(room.needs.every(id=>rooms?.has(id))) add('room',room.id,room.name,3,1,VIM_BUILD_YARD,room);
+    }
+  }
+  const plots=(workshopPlots??[]).filter(plot=>plot.site===vimLandSite(x,z)?.id)
+    .sort((a,b)=>hypot(x-a.x,z-a.z)-hypot(x-b.x,z-b.z));
+  for(const [index,plot] of plots.entries()){
+    const own=life.workshop.shelters[plot.id], record=workshopState()?.shelters[plot.id];
+    const point=[plot.x,plot.z+ISLAND_HALF+2.62];
+    if(!record) add('shelter',plot.id,'Werkstatthütte',4,2,point,plot);
+    else if(own?.damage) add('repair',plot.id,'Werkstatthütte',2,1,point,plot);
+    else if(own && own.wings!==7) add('wing',plot.id,'Werkstatthütte',3,1,point,plot);
+    else if(index===0) add('shelter',plot.id,'Werkstatthütte',4,2,point,plot,true);
+  }
+  return plans;
+}
+function divePlanReady(plan){
+  return diverLand() && !plan.done && !diverActor.landAction && hypot(F[CX]-plan.point[0],F[CZ]-plan.point[1])<4.1 &&
+    diverLife.gear.has('tools') && diverLife.wood>=plan.wood && diverLife.cord>=plan.cord;
+}
+function applyDiveBuild(kind,id){
+  const plan=divePlanChoices(F[CX],F[CZ]).find(plan=>plan.kind===kind && plan.id===id);
+  if(!plan || !divePlanReady(plan)) return false;
+  const life=diverLife;
+  if(weather.tsunami || localSeaElevation(...plan.point,F[TIME])>landFooting(...plan.point)-.3){
+    diverMessage('Dieser Platz ist derzeit belegt oder überflutet.');
+    return false;
+  }
+  if(kind==='hut'){
+    recordHouseRoom(life,'lounge');
+  } else if(kind==='room'){
+    recordHouseRoom(life,id);
+  } else {
+    const houses=life.workshop.shelters, record=houses[id];
+    if(kind==='shelter') houses[id]={damage:false,wings:0,rooms:Array.from({length:4},workshopRoomDefaults)};
+    else if(kind==='repair') record.damage=false;
+    else record.wings|=ISLAND_WINGS.map((_,i)=>1<<i).find(bit=>!(record.wings&bit));
+  }
+  life.wood-=plan.wood;life.cord-=plan.cord;
+  updateWorkshopVegetation();
+  storeDiverLife();
+  diverMessage(plan.label);
+  return true;
+}
+function diverPlant(kind){
+  const [x,,z]=F, yaw=F[YAW], px=x+sin(yaw)*1.28,pz=z-cos(yaw)*1.28;
+  const life=diverLife, floor=landFooting(px,pz);
+  if(!diverLand() || !expeditionLand(px,pz) || !life.seeds[kind] ||
+    life.garden.length>=24 || floor<=localSeaElevation(px,pz,F[TIME])+.48 ||
+    blocksIslandWalk(px,pz) || vimBuildOverlap(px,pz,vimPlantMargin({kind})) ||
+    abs(floor-landFooting(x,z))>.32 ||
+    [...life.garden,...(vim?.life??savedVimLife)?.garden??[]].some(p=>hypot(px-p.x,pz-p.z)<2)) {
+    diverMessage('Dort ist der Boden zu nass oder zu steil.');
+    return;
+  }
+  life.seeds[kind]--;
+  life.garden.push({kind,x:px,z:pz,age:0,regrow:0});
+  storeDiverLife();
+  diverMessage('Samen eingepflanzt');
+}
+function diverTentAction(){
+  const tent=diverLife.campTent;
+  if(tent){
+    if(hypot(F[CX]-tent.x,F[CZ]-tent.z)>4 || vimTentRoof(F[CX],F[CY],F[CZ],localSeaElevation(F[CX],F[CZ],F[TIME]))) return;
+    diverLife.campTent=null;
+    diverMessage('Das Zelt eingepackt');
+  } else {
+    const site=vimLandSite(F[CX],F[CZ]);
+    const place=findVimTent(site,F[CX],F[CZ]);
+    if(!place){diverMessage('Kein passender Platz für das Zelt in Reichweite.');return;}
+    diverLife.campTent=place;
+    diverMessage('Das Zelt aufgebaut');
+  }
+  storeDiverLife();
+}
+function diverFireAction(){
+  if(diverActor.fireUntil>F[TIME]){
+    diverActor.fireUntil=0;diverMessage('Feuer löschen');return;
+  }
+  if(!diverLife.wood || vimIslandObjects.fireBlocked || weather.values[1]>.32 ||
+    localSeaElevation(...VIM_FIRE,F[TIME])>landFooting(...VIM_FIRE)-.25) return;
+  diverLife.wood--;
+  diverActor.fireUntil=F[TIME]+159;
+  storeDiverLife();
+  diverMessage('Lagerfeuer anzünden');
+}
+function diverBed(){
+  const [x,y,z]=F, tent=diverLife.campTent;
+  if(tent && hypot(tent.x-x,tent.z-z)<2.3 && vimTentRoof(x,y,z,localSeaElevation(x,z,F[TIME]))) return vimTentBed(tent);
+  if(!vimIslandRoofAt(x,y,z)) return null;
+  if(currentVimRooms()?.has('bedroom')){
+    const home=vimBedroomBed();
+    if(hypot(home.x-x,home.z-z)<2) return home;
+  }
+  const camp=vimCampBed();
+  return hypot(camp.x-x,camp.z-z)<1.75?camp:null;
+}
+function startDiveActivity(kind,seconds,bed=null,keepCatch=true){
+  if(diverActor.landAction || !diverLand()) return false;
+  diverActor.time=F[TIME];
+  const action={kind,seconds,start:F[TIME],until:F[TIME]+seconds,anchor:vimPose(),bed};
+  if(VIM_RECREATION.has(kind) && !beginVimIslandRecreation(diverActor,action,Math.random)) return false;
+  if(kind==='fish' && action.fishing.caught) action.fishing.keep=keepCatch && vimPackRoom(diverLife)>0;
+  diverActor.landAction=action;
+  diverActor.gait=null;
+  F[VX]=F[VY]=F[VZ]=0;
+  resumeFromInventory();
+  return true;
+}
+function finishDiveActivity(action,cancelled=false){
+  diverActor.landAction=null;
+  diverActor.avatarPose=1;
+  diverActor.groundWork=0;
+  const [x,,z]=action.anchor;
+  F[CX]=x;F[CZ]=z;F[CY]=vimGroundEye(x,z);
+  if(cancelled) return;
+  if(action.kind==='fish'){
+    const caught=action.fishing.keep && vimPackAdd(diverLife,'fish');
+    diverMessage(caught?'Du hast einen Fisch gefangen.':action.fishing.caught?
+      'Fisch gefangen und freigelassen':'Heute hat nichts angebissen.');
+  } else if(action.kind==='cookFish'){
+    if(diverActor.fireUntil<=F[TIME]) return;
+    diverLife.fish--;
+    diverLife.homeNeeds.energy=min(1,diverLife.homeNeeds.energy+.51);
+    diverMessage('Einen Fisch über dem Feuer rösten');
+  } else if(action.kind==='volley'){
+    diverLife.homeNeeds.comfort=min(1,diverLife.homeNeeds.comfort+.24);
+  } else {
+    diverLife.homeNeeds.energy=1;
+    diverMessage('Du hast dich ausgeruht.');
+  }
+  storeDiverLife();
+}
+function stepDiveActivity(dt,move){
+  const action=diverActor.landAction;
+  if(!action) return false;
+  const t=F[TIME],elapsed=t-action.start,remaining=action.until-t;
+  if(move || weather.tsunami && localSeaElevation(F[CX],F[CZ],t)>landFooting(F[CX],F[CZ])-.13){
+    finishDiveActivity(action,true);
+    return false;
+  }
+  if(remaining<=0){finishDiveActivity(action);return false;}
+  const [x,y,z,yaw]=action.anchor;
+  let nx=x,ny=y,nz=z;
+  if(action.bed){
+    const bed=action.bed;
+    const blend=sstep(.30,2.9,elapsed)*sstep(0,2.15,remaining);
+    const [px,pz]=vimLocal(bed,0,bed.pillowV+vimRigJoints[2][1]+.051);
+    nx=mix(x,px,blend);nz=mix(z,pz,blend);ny=mix(y,bed.top+.19,blend);
+    diverActor.avatarPose=1+2*blend;
+    F[YAW]+=clamp(turnDelta(PI+bed.heading,F[YAW])*4,-2,2)*dt;
+  } else if(VIM_RECREATION.has(action.kind)){
+    action.propPose=vimActivityMotion(diverActor,action,elapsed);
+    ny=y-action.propPose.dip;
+    diverActor.groundWork=clamp(action.propPose.dip/.39,0,1);
+    F[YAW]+=clamp(turnDelta(yaw,F[YAW])*4,-2,2)*dt;
+  } else {
+    const blend=sstep(0,1.5,elapsed)*sstep(0,1.3,remaining);
+    diverActor.avatarPose=1+blend;
+    ny=y-.66*blend;
+  }
+  F[CX]=nx;F[CY]=ny;F[CZ]=nz;
+  return true;
+}
+function playDiverTrack(track){
+  if(!diverLand() || !diverLife.workshop.speaker) return;
+  const [x,,z]=F,yaw=F[YAW];
+  const source=[[-1.4,.25],[1.35,.3],[0,1.6]].map(([side,ahead])=>{
+    const px=x+side*cos(yaw)+ahead*sin(yaw),pz=z+side*sin(yaw)-ahead*cos(yaw);
+    return {x:px,z:pz,y:landFooting(px,pz)};
+  }).find(place=>islandSpeakerIsDry(place) && !blocksIslandWalk(place.x,place.z));
+  if(!source) return;
+  const duration=160;
+  diverActor.islandPlayback={source,track,start:weather.time,until:weather.time+duration};
+  resumeFromInventory();
+}
+function diverItemName(id){
+  const garment=VIM_GARMENTS[id];
+  if(garment) return VIM_OUTFIT_GARMENTS[garment.slot][garment.index][0];
+  if(id.startsWith('kit:')) return VIM_KIT.find(entry=>entry.id===id.slice(4))?.label??id;
+  if(id.startsWith('seed:')) return VIM_SEED_TYPES[id.slice(5)].name;
+  if(id.startsWith('food:')) return VIM_SEED_TYPES[id.slice(5)].plant;
+  return {wood:'Holz',cord:'Fasern',diveFlares:'Tauchfackeln',strobes:'Weiße Strobefackel',
+    orangeStrobes:'Orange Strobefackel',fish:'Fisch',speaker:ISLAND_MUSIC_LOG[0],
+    oil:'Öl',posters:'Poster',artwork:'Bilder'}[id]??id;
+}
+function refreshDiverChest(chest){
+  const panel=$('dive-chest'), content=$('dive-chest-controls');
+  panel.hidden=!chest;
+  content.replaceChildren();
+  if(!chest) return;
+  const worn=new Set(vimWorn(diverLife)), stash=diverLife.chests[chest.chest];
+  // Player flares use the separate throw/hold inventory, not the autonomous VIM reserves.
+  const usable=([id])=>!['diveFlares','strobes','orangeStrobes'].includes(id);
+  const fill=(label,entries,deposit)=>{
+    const section=document.createElement('article'), title=document.createElement('strong');
+    title.textContent=tr(label);section.append(title);
+    for(const [id,count] of entries.filter(usable)){
+      const item=document.createElement('div'), name=document.createElement('span'), button=document.createElement('button');
+      name.textContent=tr(diverItemName(id))+' × '+count;
+      button.type='button';button.textContent=tr(deposit?'Einlagern':'Entnehmen');
+      button.disabled=deposit?worn.has(id):!vimPackRoom(diverLife);
+      button.onclick=()=>{
+        const moved=vimMovePack(diverActor,chest.chest,{put:deposit?[[id,count]]:[],take:deposit?[]:[[id,count]]});
+        if(moved) storeDiverLife();
+        refreshInventory();
+      };
+      item.append(name,button);section.append(item);
+    }
+    content.append(section);
+  };
+  fill('Im Rucksack',vimPackEntries(diverLife),true);
+  fill('In der Truhe',Object.entries(stash),false);
+}
+function refreshDiverBooks(){
+  const panel=$('dive-books'), content=$('dive-book-content');
+  const books=diverLand()?Object.entries(VIM_BOOK_PAGES).filter(([id])=>diverLife.gear.has(id)):[];
+  panel.hidden=!books.length;
+  content.replaceChildren();
+  for(const [id,pages] of books){
+    const section=document.createElement('section'), title=document.createElement('strong'), text=document.createElement('p');
+    const previous=document.createElement('button'), next=document.createElement('button');
+    let index=min(pages.length-1,diverLife.pastimes.pages[id]??0);
+    const paint=()=>{
+      title.textContent=tr(diverItemName('kit:'+id))+' · '+(index+1)+' / '+pages.length;
+      text.textContent=tr(pages[index]);
+      previous.disabled=index===0;next.disabled=index===pages.length-1;
+    };
+    previous.type=next.type='button';
+    previous.textContent=tr('Vorige Seite');next.textContent=tr('Nächste Seite');
+    previous.onclick=()=>{index--;paint();};
+    next.onclick=()=>{
+      index++;diverLife.pastimes.pages[id]=max(index,diverLife.pastimes.pages[id]??0);
+      storeDiverLife();paint();
+    };
+    paint();section.append(title,text,previous,next);content.append(section);
+  }
+}
+function refreshDiveKit(){
+  const actions=$('dive-kit-actions'), out=$('dive-outfit'), life=diverLife;
+  actions.replaceChildren();out.replaceChildren();
+  if(!life) return;
+  $('dive-resources').textContent=[
+    tr('Holz')+' '+life.wood,tr('Fasern')+' '+life.cord,tr('Fisch')+' '+life.fish,
+    tr('Werkzeug')+' '+(life.gear.has('tools')?'✓':'—'),vimPackCount(life)+' / '+settings.vimCapacity
+  ].join(' · ');
+  const button=(label,fn,info='',enabled=true)=>{
+    const b=document.createElement('button'),text=document.createElement('span');
+    b.type='button';b.disabled=!enabled;text.textContent=tr(label);b.append(text);
+    if(info){
+      const detail=document.createElement('small');detail.textContent=info;b.append(detail);
+    }
+    b.onclick=()=>{fn();if(inventoryOpen) refreshInventory();};
+    actions.append(b);
+  };
+  const held=activeFlares.some(flare=>flare.held);
+  button(held?'Fackel ablegen':'Fackel halten',()=>{if(toggleDiverFlare()) resumeFromInventory();},
+    '⇧ + F',held || selectedFlare<3 && flareStock[selectedFlare]>0 && activeFlares.length<FLARE_SLOTS);
+  const nearby=nearbyDiveKit();
+  if(nearby) button(nearby.label,takeDiveKit,'G');
+  const land=diverLand(), chest=nearbyDiveChest();
+  refreshDiverChest(chest);
+  refreshDiverBooks();
+  $('dive-wardrobe').hidden=!land;
+  if(!land) return;
+  for(const [slot,options] of Object.entries(VIM_OUTFIT_GARMENTS)){
+    const label=document.createElement('label'), title=document.createElement('span'), select=document.createElement('select');
+    title.textContent=tr({top:'Oberteil',bottom:'Hose',shoes:'Schuhe',socks:'Socken'}[slot]);
+    options.forEach((option,index)=>{
+      const id=vimGarmentID(slot,index), stored=Boolean(chest && life.chests[chest.chest][id]);
+      if(VIM_GARMENTS[id] && !life.clothes.has(id) && !stored) return;
+      const entry=document.createElement('option');
+      entry.value=index;entry.textContent=tr(option[0])+(stored?' · '+tr('Aus der Truhe nehmen'):'');
+      select.append(entry);
+    });
+    select.value=Number(life.outfit[slot]);
+    select.onchange=()=>{if(!equipDiveGarment(slot,Number(select.value))) diverMessage('Vorrat zu klein oder Inventar voll.');refreshDiveKit();};
+    label.append(title,select);out.append(label);
+  }
+  const [x,,z]=F;
+  const plans=divePlanChoices(x,z);
+  for(const plan of plans){
+    if(plan.done) continue;
+    const ready=divePlanReady(plan);
+    const info=[plan.wood+' '+tr('Holz'),plan.cord+' '+tr('Fasern')];
+    if(!life.gear.has('tools')) info.push(tr('Werkzeug erforderlich'));
+    const distance=hypot(x-plan.point[0],z-plan.point[1]);
+    if(distance>=4.1){
+      const azimuth=atan2(plan.point[0]-x,z-plan.point[1]);
+      const direction=compassDirections[(round(4*azimuth/PI)+8)%8];
+      info.push(tr('Bauplatz')+' '+Math.round(distance)+' m '+tr(direction));
+    }
+    const verb=plan.kind==='wing'?'Anbauen':plan.kind==='repair'?'Reparieren':'Bauen';
+    button(tr(verb)+' · '+tr(plan.label),()=>applyDiveBuild(plan.kind,plan.id),info.join(' · '),ready);
+  }
+  const tent=life.campTent;
+  if(!tent || hypot(x-tent.x,z-tent.z)<4){
+    const inside=tent && vimTentRoof(x,F[CY],z,localSeaElevation(x,z,F[TIME]));
+    button(tent?'Das Zelt einpacken':'Das Zelt aufbauen',diverTentAction,'',!inside);
+  }
+  const bed=diverBed();
+  button(bed?'Schlafen':'Sich ausruhen',()=>startDiveActivity(bed?'bedSleep':'sit',bed?25:11,bed));
+  for(const [kind,count] of Object.entries(life.seeds))
+    if(count) button(tr('Samen pflanzen')+' · '+tr(VIM_SEED_TYPES[kind].plant),()=>diverPlant(kind),String(count));
+  if(life.gear.has('rod') && hypot(x-VIM_FISH_BANK[0],z-VIM_FISH_BANK[1])<5.1){
+    button('Angel auswerfen',()=>startDiveActivity('fish',17.4),'',settings.fish>0 && vimPackRoom(life)>0);
+    button('Angeln und freilassen',()=>startDiveActivity('fish',17.4,null,false),'',settings.fish>0);
+  }
+  if(hypot(x-VIM_FIRE_EDGE[0],z-VIM_FIRE_EDGE[1])<2.2){
+    const burning=diverActor.fireUntil>F[TIME];
+    button(burning?'Feuer löschen':'Lagerfeuer anzünden',diverFireAction,'',burning || life.wood>0);
+    if(burning && life.fish) button('Fisch rösten',()=>startDiveActivity('cookFish',17));
+  }
+  if(life.gear.has(VIM_VOLLEY_ID) && vimVolleySpot(x,z))
+    button('Mit dem Volleyball trainieren',()=>startDiveActivity('volley',17));
+  if(life.workshop.speaker){
+    if(diverActor.islandPlayback) button('Musik aus',()=>{diverActor.islandPlayback=null;});
+    for(const [track,entry] of ISLAND_TRACKS.entries()) if(!entry.disc || life.gear.has(entry.disc))
+      button(tr('Musik abspielen')+' · '+entry.name,()=>playDiverTrack(track));
+  }
+}
+function paintDiveTools(){
+  const visible=expandedWorld && !menu && !vim && !drift && !mapOpen && !inventoryOpen && !stationTerminalUI && !xrRun;
+  $('dive-tools').hidden=!visible;
+  if(!visible) return;
+  const item=nearbyDiveKit(), pickup=$('dive-interact'), output=$('dive-activity');
+  pickup.hidden=!item;
+  if(item && localizedElements.get(pickup.lastElementChild)!==item.label) setLocalized(pickup.lastElementChild,item.label);
+  output.hidden=F[TIME]>diveNoticeUntil;
+}
+function toggleDiverView(){
+  if(xrRun || vim || drift) return;
+  diverShoulder=!diverShoulder;
+  diverCameraDistance=0;
+  if(!diverShoulder) diverActor.gait=null;
+  $('dive-view').setAttribute('aria-pressed',String(diverShoulder));
+}
+function diveShoulderView(dt){
+  if(!diverShoulder || xrRun || menu || drift || vim) return null;
+  const [x,y,z]=F,yaw=F[YAW],pitch=F[PIT],cp=cos(pitch);
+  const forward=[cp*sin(yaw),sin(pitch),-cp*cos(yaw)], right=[cos(yaw),0,sin(yaw)];
+  const focus=[x,y-(walking?.22:.08),z], above=walking || y>localSeaElevation(x,z,F[TIME])+.16;
+  const station=stationViewAt(x,y,z), cave=caveModeAt(x,y,z);
+  const home=walking && vimIslandRoofAt(x,y,z);
+  const length=walking?3.15:3.5, shoulder=.74;
+  const destination=focus.map((value,index)=>value-forward[index]*length+right[index]*shoulder+(index===1?.32:0));
+  if(walking) destination[1]=max(destination[1],y-.96);
+  const point=f=>focus.map((value,index)=>mix(value,destination[index],f));
+  const clear=([px,py,pz])=>{
+    if(station) return Boolean(stationViewAt(px,py,pz)) && densityDistance(px,py,pz)<-.20;
+    if(above && !cave){
+      const ground=landFooting(px,pz);
+      if(py<max(.10,ground+.23) || vimRoofClip(px,py,pz)) return false;
+      if(home && !vimIslandRoofAt(px,py,pz)) return false;
+      return py>ground+2.60 || !blocksIslandWalk(px,pz,true);
+    }
+    return densityDistance(px,py,pz)<-.32 && vimRockClearance(px,py,pz)>.30 &&
+      (cave || py<localSeaElevation(px,pz,F[TIME])-.10);
+  };
+  let limit=1;
+  for(let i=1;i<=18;i++) if(!clear(point(i/18))){limit=(i-1)/18;break;}
+  diverCameraDistance=min(limit,diverCameraDistance || limit);
+  diverCameraDistance=mix(diverCameraDistance,limit,1-exp(-8.2*dt));
+  if(diverCameraDistance<.30) return null;
+  const [cx,cy,cz]=point(diverCameraDistance);
+  const aim=lookVim(cx,cy,cz,x+forward[0]*11,y+forward[1]*11,z+forward[2]*11);
+  return {x:cx,y:cy,z:cz,yaw:aim.yaw,pitch:aim.pitch,avatar:true,player:true};
+}
+
 function saveGameSnapshot() {
   const pose=vim?.saved??drift?.saved??vimPose();
   const anchor=coastSaveAnchor(playerCoastMotion);
@@ -22487,6 +23226,7 @@ function saveGameSnapshot() {
       flares:activeFlares.map(flare=>({...flare})),
       points:waypoints.map(point=>({...point})),target:mapTarget,terminal:terminalRecord(diverTerminal),
       airlock:normalizeStationLock(playerAirlock),
+      life:diverLife?snapshotVimLife(diverLife):null,shoulder:diverShoulder,
     },
     vim:{...(vim?snapshotLiveVim():snapshotVimSurvey(readVimSurvey())),appearance:{...vimAppearance}},
   };
@@ -22522,13 +23262,16 @@ function parseSaveGame(text) {
     ids.add(p.id);
     return {id:p.id,name:p.name.trim().slice(0,48),x:p.x,y:p.y,z:p.z};
   });
+  let holdingFlare=false;
   const flares=diver.flares.map(f=>{
     if(!f || ![f.x,f.y,f.z,f.vx,f.vy,f.vz,f.yaw,f.age].every(Number.isFinite) ||
       hypot(f.x,f.z)>LAKE_RADIUS+COAST_MARGIN || f.y<DIVE_LIMIT-6 || f.y>25 ||
       hypot(f.vx,f.vy,f.vz)>22 || f.age<0 || f.age>=FLARE_LIFE ||
       typeof f.grounded!=='boolean' || ![0,1,2,WHITE_STROBE,ORANGE_STROBE].includes(f.color)) throw new Error('format');
     const {x,y,z,vx,vy,vz,yaw,age,grounded,color}=f;
-    return {x,y,z,vx,vy,vz,yaw,age,grounded,color};
+    const held=f.held===true && color<3 && !holdingFlare;
+    if(held) holdingFlare=true;
+    return {x,y,z,vx,vy,vz,yaw,age,grounded,color,held};
   });
   const discoveries=diver.discoveries.filter(name=>FIND_SITES.some(site=>site.name===name));
   const items=diver.items.filter(id=>loot.some(item=>item.id===id));
@@ -22540,7 +23283,7 @@ function parseSaveGame(text) {
   });
   if(survey.pose && !validSavePose(survey.pose)) survey.pose=null;
   return {
-    diver:{...diver,points,flares,discoveries,items,target:diver.target.slice(0,128),terminal:terminalRecord(diver.terminal),airlock:normalizeStationLock(file.diver.airlock)},
+    diver:{...diver,points,flares,discoveries,items,life:file.diver.life??null,shoulder:file.diver.shoulder===true,target:diver.target.slice(0,128),terminal:terminalRecord(diver.terminal),airlock:normalizeStationLock(file.diver.airlock)},
     worldMinute:Number.isFinite(file.worldMinute) && file.worldMinute>=0 && file.worldMinute<1440?file.worldMinute:null,
     weather:validWeatherSnapshot(file.weather),
     survey:snapshotVimSurvey(survey),
@@ -22550,6 +23293,14 @@ function parseSaveGame(text) {
 
 function applySaveGame(state) {
   const {diver,survey,appearance}=state;
+  if(expandedWorld){
+    setDiverLife(diver.life);
+    storeDiverLife();
+    diverShoulder=diver.shoulder;
+    diverCameraDistance=0;
+    $('dive-view').setAttribute('aria-pressed',String(diverShoulder));
+    Object.assign(diverActor,{landAction:null,gait:null,islandPlayback:null,diveFlare:null,avatarPose:1,fireUntil:0,groundWork:0});
+  }
   suspendedVim=null;
   playerCoastMotion=null;
   playerAirborne=false;
