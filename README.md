@@ -100,6 +100,7 @@ Some easy first tweaks:
 - **Sunlight color:** `SUNC` right next to them
 - **Brightness and light rays:** `EXPO` and `RAYS` in `main.js`
 - **Swimming speed:** search for `26 : 7` in `main.js` (fast speed : normal speed)
+- If you enable the debug mode you can use the VIM editor to modify the character or export it changed as GLP/OBJ file
 
 ## License
 
