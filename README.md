@@ -8,7 +8,7 @@
 
 <img width="2560" height="1080" alt="2026-11-28 22_00_43-Greenshot" src="https://github.com/user-attachments/assets/99a70124-8ffd-45f8-80c9-c490040dd778" />
 <img width="2560" height="1080" alt="2026-11-28 22_08_34-Greenshot" src="https://github.com/user-attachments/assets/0fcfa68d-a79e-47c3-a5f6-56321279e5bd" />
-<img width="2560" height="1080" alt="2026-11-24 10_27_07-Greenshot" src="https://github.com/user-attachments/assets/ce7707d7-e0fc-4b7d-8b95-718e1c46243d" />
+<img width="2560" height="1080" alt="2026-11-29 12_57_09-Greenshot" src="https://github.com/user-attachments/assets/f4db9d91-54e8-4ebe-8261-ddc77a5dcb4a" />
 <img width="2560" height="1080" alt="710170152-ee1f1e53-de28-46b4-b46c-34ef48103afc" src="https://github.com/user-attachments/assets/e2d9dd97-f30d-40f8-a784-26e9ef11e1df" />
 <img width="2560" height="1080" alt="2026-11-18 18_52_06-Greenshot" src="https://github.com/user-attachments/assets/6b206345-55e7-42a1-8233-49e386cb6ff2" />
 <img width="2560" height="1080" alt="2026-11-18 18_53_50-Greenshot" src="https://github.com/user-attachments/assets/7e8ab920-5eff-46fa-8efe-d7db05358587" />
