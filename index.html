@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Beyond the Kelp Line 2.0.80
+<!-- Beyond the Kelp Line 2.0.81
 
 Original work: Abyssal Garden by Maksymilian Dendura (Noniv)
 This edition is a substantially modified and expanded fork maintained by Mirko A. Reimers (Zeittresor).
@@ -35,7 +35,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
-<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.0.80</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
+<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.0.81</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
 /* Size each control label for both languages. The hidden copy affects only layout. */
 .ui-copy {
   display:inline-grid;
@@ -641,7 +641,9 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
 #dive-actions summary {cursor:pointer;font-weight:700}
 #dive-resources {display:block;margin:.55rem 0;font-size:.79rem;color:#c7eef4}
 #dive-kit-actions,#dive-outfit {display:grid;gap:.38rem}
-#dive-chest,#dive-books {margin-top:.65rem}
+#dive-chest,#dive-books,#dive-notes {margin-top:.65rem}
+#dive-notes ul{padding-left:1.1rem;margin-bottom:0;font-size:.78rem}
+#flare-colors[hidden],#flare-colors label[hidden],#flare-throw[hidden]{display:none}
 #dive-chest-controls article,#dive-book-content section {margin-top:.55rem}
 #dive-chest-controls div {display:flex;justify-content:space-between;align-items:center;gap:.3rem;margin:.23rem 0;font-size:.72rem}
 #dive-chest-controls button,#dive-book-content button {font-size:.68rem;text-transform:none;letter-spacing:0;padding:.29rem .43rem}
@@ -650,14 +652,34 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
 #dive-kit-actions button span+small {opacity:.79;text-align:right;padding-left:.5rem}
 #dive-outfit label {display:grid;grid-template-columns:minmax(5.6rem,.62fr) 1fr;gap:.34rem;align-items:center;font-size:.78rem}
 #dive-outfit select {width:100%;background:#102f3a;color:#eafaff;border:1px solid #64afc884;border-radius:.34rem;padding:.3rem}
+#keyboard-options{margin:.7rem 0;text-align:left;border:1px solid #62a6bb84;border-radius:.42rem;background:#0d2c37}
+#keyboard-options summary{cursor:pointer;padding:.6rem .7rem;font-weight:700}
+.keyboard-content{padding:0 .7rem .65rem}
+#keyboard-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.6rem 1rem;margin:.25rem 0 .6rem}
+#keyboard-list h3{font-size:.86rem;margin:.35rem 0 .42rem;color:#a5e9ee}
+#keyboard-list section div{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:.23rem 0;font-size:.79rem}
+#keyboard-options button{font-size:.73rem;padding:.35rem .55rem;text-transform:none;letter-spacing:0}
+#keyboard-list button{min-width:3.85rem;max-width:49%;overflow-wrap:anywhere}
+#keyboard-list button[aria-pressed=true]{background:#36a9b4;color:#051b21}
+#keyboard-cancel[hidden]{display:none}
+#keyboard-status{display:block;font-size:.79rem;color:#b9eff4;margin-top:.38rem}
 </style></head><body class=l><canvas id=c></canvas><div id=m><h1>Beyond the Kelp Line</h1><div id=a><div id=l><div id=p role=progressbar aria-label="Ladefortschritt" aria-valuemin=0 aria-valuemax=100 aria-valuenow=0><i id=b></i></div><p id=s>Der Tauchgang wird vorbereitet …</p><pre id=graphics-details hidden></pre><button id=retry-load type=button hidden>Mit niedrigen Details neu starten</button></div><div id=g><div id=menu-actions><button id=d>Abtauchen</button><button id=vim-start type=button>VIM beobachten</button><button id=drift-start type=button>Bildschirmschoner</button><button id=settings-open type=button aria-expanded=false aria-controls=settings>Einstellungen</button><div id=xr-menu hidden><button id=xr-dive type=button>In VR abtauchen</button>
-<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.0.80</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p></div><div id=k><p><i><b>W</b><b>A</b><b>S</b><b>D</b></i><span class=help-description>Schwimmen</span><i><b>Q</b><b>Leertaste</b></i><span class=help-description>Ab- / Auftauchen, an Land springen</span><i><b>Umschalt</b></i><span class=help-description>Schneller</span><i><b>1</b>–<b>6</b></i><span class=help-description>Kelpbecken</span><i><b>7</b>–<b>0</b></i><span class=help-description>Nahe Gebiete</span><i><b>F2</b>–<b>F5</b></i><span class=help-description>Außenregionen</span><i><b>I</b></i><span class=help-description>Inventar</span></p><p><i><b>Esc</b></i><span id=escape-hint>Menü</span><i><b>E</b></i><span class=help-description>Tauchlampe</span><i><b>Umschalt</b><b>E</b></i><span class=help-description>Normallicht / Fernlicht</span><i><b>M</b></i><span class=help-description>Ton umschalten</span><i><b>H</b></i><span class=help-description>Leistungsdaten</span><i><b>N</b></i><span class=help-description>Karte</span><i><b>J</b></i><span class=help-description>Zur Insel schwimmen</span><i><b>F</b></i><span class=help-description>Fackel werfen</span><i><b>R</b></i><span class=help-description>Vorratskiste nutzen</span><i><b>G</b></i><span class=help-description>Interagieren oder klettern</span><i><b>Maus bewegen</b></i><span class=help-description>Umsehen</span><i class=desktop-only><b>F11</b></i><span class=desktop-only>Vollbild</span></p></div><p id=h>Gedrückt halten zum Schwimmen · ziehen zum Steuern · zweiter Finger für mehr Tempo</p></details><details id=stereo-settings><summary>VR und Stereo-3D</summary><div class=stereo-content>
+<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.0.81</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p></div><div id=k><p><i><b data-binding="KeyW">W</b><b data-binding="KeyA">A</b><b data-binding="KeyS">S</b><b data-binding="KeyD">D</b></i><span class=help-description>Schwimmen</span><i><b data-binding="KeyQ">Q</b><b data-binding="Space">Leertaste</b></i><span class=help-description>Ab- / Auftauchen, an Land springen</span><i><b data-binding="ShiftLeft">Umschalt</b></i><span class=help-description>Schneller</span><i><b data-binding="Digit1 Digit2 Digit3 Digit4 Digit5 Digit6">1–6</b></i><span class=help-description>Kelpbecken</span><i><b data-binding="Digit7 Digit8 Digit9 Digit0">7–0</b></i><span class=help-description>Nahe Gebiete</span><i><b data-binding="F2 F3 F4 F5">F2–F5</b></i><span class=help-description>Außenregionen</span><i><b data-binding="KeyI">I</b></i><span class=help-description>Inventar</span></p><p><i><b data-binding="Escape">Esc</b></i><span id=escape-hint>Menü</span><i><b data-binding="KeyE">E</b></i><span class=help-description>Tauchlampe</span><i><b data-binding=TorchHigh>Umschalt + E</b></i><span class=help-description>Normallicht / Fernlicht</span><i><b data-binding="KeyM">M</b></i><span class=help-description>Ton umschalten</span><i><b>H</b></i><span class=help-description>Leistungsdaten</span><i><b data-binding="KeyN">N</b></i><span class=help-description>Karte</span><i><b data-binding=KeyJ>J</b></i><span class=help-description>Zur Insel schwimmen</span><i><b data-binding="KeyF">F</b></i><span class=help-description>Fackel werfen</span><i><b data-binding="KeyR">R</b></i><span class=help-description>Vorratskiste nutzen</span><i><b data-binding="KeyG">G</b></i><span class=help-description>Interagieren oder klettern</span><i><b>Maus bewegen</b></i><span class=help-description>Umsehen</span><i class=desktop-only><b>F11</b></i><span class=desktop-only>Vollbild</span></p></div><p id=h>Gedrückt halten zum Schwimmen · ziehen zum Steuern · zweiter Finger für mehr Tempo</p></details><details id=stereo-settings><summary>VR und Stereo-3D</summary><div class=stereo-content>
 <label class=setting-toggle><input type=checkbox id=setting-vrMode> VR-Modus aktivieren</label>
 <p id=xr-help hidden>VR im Hauptmenü starten. Links bewegen, rechts in 30°-Schritten drehen oder auf- und abtauchen. Im Tauchgang schaltet der rechte Trigger die Lampe, der linke interagiert. Bei VIM wechselt der rechte Trigger die Ansicht und der linke pausiert. Griffdruck zentriert die Position neu.</p>
 <label class=setting-toggle><input type=checkbox id=setting-anaglyph> Rot/Cyan-Anaglyphen-3D</label>
 <label id=eye-distance-row for=setting-eyeDistance hidden><span>Augenabstand</span><input id=setting-eyeDistance type=range min=35 max=85 step=1 value=64><output id=value-eyeDistance for=setting-eyeDistance>64 mm</output></label>
 <p id=anaglyph-help hidden>Rotes Glas links, Cyan rechts. Die Einstellung gilt auf dem Monitor.</p>
 <output id=stereo-status role=status></output></div></details>
+<details id=keyboard-options>
+  <summary>Tastenbelegung</summary>
+  <div class=keyboard-content>
+    <div id=keyboard-list></div>
+    <button id=keyboard-reset type=button>Standardtasten wiederherstellen</button>
+    <button id=keyboard-cancel type=button hidden>Abbrechen</button>
+    <output id=keyboard-status role=status></output>
+  </div>
+</details>
 <details id=save-game>
   <summary>Spielstände</summary>
   <div class=save-content>
@@ -677,18 +699,22 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
     <p id=save-status role=status></p>
   </div>
 </details>
-<p id=q><span>Details</span><button>Niedrig</button><button>Mittel</button><button>Hoch</button></p><div id=audio-settings><label for=volume>Lautstärke</label><input id=volume type=range min=0 max=100 step=1 value=78><output id=volume-value for=volume>78%</output><button type=button id=toggle-mute aria-pressed=false>Ton aus</button></div><div id=audio-channels><label class=setting-toggle><input id=setting-music type=checkbox> Ambient-Musik</label><label class=setting-toggle><input id=setting-effects type=checkbox> Soundeffekte</label><label class=setting-toggle><input id=setting-strobeFlash type=checkbox> Strobe-Lichteffekte</label></div><div id=graphics-options><label for=setting-antialias><span class=option-caption>Kantenglättung</span><select id=setting-antialias><option value=auto>Automatisch</option><option value=off>Aus</option><option value=msaa>MSAA 4×</option><option value=ssaa>SSAA 4×</option><option value=fxaa>FXAA</option><option value=mlaa>MLAA</option></select></label><button id=apply-antialias type=button hidden>Kantenglättung übernehmen und neu laden</button><label for=setting-shadows><span class=option-caption>Schattenwurf</span><select id=setting-shadows><option value=off>Aus</option><option value=hard>Hart</option><option value=soft>Weich</option></select></label><label for=setting-sunColor><span class=option-caption>Sonnenfarbe</span><select id=setting-sunColor><option value=white>Weiß</option><option value=daylight>Tageslicht</option><option value=yellow>Goldgelb</option><option value=orange>Orange</option><option value=red>Rötlich</option></select></label></div><div id=settings-ranges><label class=setting-toggle><input id=setting-dayCycle type=checkbox> Tag-Nacht-Zyklus</label><label for=setting-dayLength id=day-length-row hidden><span class=option-caption>Dauer eines Spieltags</span><input id=setting-dayLength type=range min=5 max=60 value=20 step=1 disabled><output id=value-dayLength for=setting-dayLength>20 min</output></label><label for=setting-weather><span class=option-caption>Wetter</span><select id=setting-weather><option value=auto>Automatisch</option><option value=calm>Flaute</option><option value=fair>Heiter</option><option value=clear>Klarer Himmel</option><option value=cloud>Bewölkt</option><option value=rain>Regen</option><option value=gale>Starker Wind</option><option value=hurricane>Orkan</option><option value=fog>Nebel</option><option value=haze>Dunst</option></select></label><label for=setting-sunTime><span class=option-caption>Sonnenstand</span><input id=setting-sunTime type=range min=0 max=1439 value=720 step=1><output id=value-sunTime for=setting-sunTime>12:00</output></label><label for=setting-sunHeight><span class=option-caption>Sonnenhöhe mittags</span><input id=setting-sunHeight type=range min=20 max=85 value=70 step=1><output id=value-sunHeight for=setting-sunHeight>70°</output></label><label for=setting-sunStrength><span class=option-caption>Sonnenlicht</span><input id=setting-sunStrength type=range min=20 max=125 value=90 step=1><output id=value-sunStrength for=setting-sunStrength>90 %</output></label><label for=setting-sunDistance><span class=option-caption>Sonnenabstand</span><input id=setting-sunDistance type=range min=180 max=2200 value=1500 step=1><output id=value-sunDistance for=setting-sunDistance>1500 m</output></label><label for=setting-visibility><span class=option-caption>Unterwasser-Sichtweite</span><input id=setting-visibility type=range min=40 max=230 value=100 step=1><output id=value-visibility for=setting-visibility>100 %</output></label><label for=setting-waterViewDown><span class=option-caption>Wasserdurchsicht von oben</span><input id=setting-waterViewDown type=range min=0 max=100 value=82 step=1><output id=value-waterViewDown for=setting-waterViewDown>82 %</output></label><label for=setting-waterViewUp><span class=option-caption>Wasserdurchsicht von unten</span><input id=setting-waterViewUp type=range min=0 max=100 value=46 step=1><output id=value-waterViewUp for=setting-waterViewUp>46 %</output></label><label for=setting-plants><span class=option-caption>Pflanzendichte</span><input id=setting-plants type=range min=0 max=300 value=130 step=1><output id=value-plants for=setting-plants>130 %</output></label><label for=setting-fish><span class=option-caption>Fischdichte</span><input id=setting-fish type=range min=0 max=300 value=130 step=1><output id=value-fish for=setting-fish>130 %</output></label><label for=setting-gamma><span class=option-caption>Gamma</span><input id=setting-gamma type=range min=60 max=160 value=95 step=1><output id=value-gamma for=setting-gamma>95 %</output></label><label for=setting-brightness><span class=option-caption>Helligkeit</span><input id=setting-brightness type=range min=40 max=170 value=95 step=1><output id=value-brightness for=setting-brightness>95 %</output></label><label for=setting-saturation><span class=option-caption>Farbsättigung</span><input id=setting-saturation type=range min=0 max=165 value=95 step=1><output id=value-saturation for=setting-saturation>95 %</output></label><label for=setting-contrast><span class=option-caption>Kontrast</span><input id=setting-contrast type=range min=55 max=165 value=130 step=1><output id=value-contrast for=setting-contrast>130 %</output></label><label for=setting-vimCapacity><span class=option-caption>VIM-Tragelimit</span><input id=setting-vimCapacity type=range min=12 max=120 value=40 step=1><output id=value-vimCapacity for=setting-vimCapacity>40</output></label><label for=setting-swimSpeed><span class=option-caption>Tauchtempo</span><input id=setting-swimSpeed type=range min=25 max=200 value=90 step=1><output id=value-swimSpeed for=setting-swimSpeed>90 %</output></label></div><label id=drift-blend-option><input id=setting-driftBlend type=checkbox checked> Szenen im Bildschirmschoner überblenden</label><label class=setting-toggle><input id=setting-compass type=checkbox> Kompass anzeigen</label><label class="setting-toggle vim-debug-toggle"><input id=setting-debugMode type=checkbox aria-controls=debug-settings> Debug-Modus</label><div id=vim-debug-log-tools hidden>
+<p id=q><span>Details</span><button>Niedrig</button><button>Mittel</button><button>Hoch</button></p><div id=audio-settings><label for=volume>Lautstärke</label><input id=volume type=range min=0 max=100 step=1 value=78><output id=volume-value for=volume>78%</output><button type=button id=toggle-mute aria-pressed=false>Ton aus</button></div><div id=audio-channels><label class=setting-toggle><input id=setting-music type=checkbox> Ambient-Musik</label><label class=setting-toggle><input id=setting-effects type=checkbox> Soundeffekte</label><label class=setting-toggle><input id=setting-strobeFlash type=checkbox> Strobe-Lichteffekte</label></div><div id=graphics-options><label for=setting-antialias><span class=option-caption>Kantenglättung</span><select id=setting-antialias><option value=auto>Automatisch</option><option value=off>Aus</option><option value=msaa>MSAA 4×</option><option value=ssaa>SSAA 4×</option><option value=fxaa>FXAA</option><option value=mlaa>MLAA</option></select></label><button id=apply-antialias type=button hidden>Kantenglättung übernehmen und neu laden</button><label for=setting-shadows><span class=option-caption>Schattenwurf</span><select id=setting-shadows><option value=off>Aus</option><option value=hard>Hart</option><option value=soft>Weich</option></select></label><label for=setting-sunColor><span class=option-caption>Sonnenfarbe</span><select id=setting-sunColor><option value=white>Weiß</option><option value=daylight>Tageslicht</option><option value=yellow>Goldgelb</option><option value=orange>Orange</option><option value=red>Rötlich</option></select></label></div><div id=settings-ranges><label class=setting-toggle><input id=setting-dayCycle type=checkbox> Tag-Nacht-Zyklus</label><label id=short-nights-row class=setting-toggle><input id=setting-shortNights type=checkbox> Nächte halb so lang wie Tage</label><label for=setting-dayLength id=day-length-row hidden><span class=option-caption>Dauer eines Spieltags</span><input id=setting-dayLength type=range min=5 max=60 value=20 step=1 disabled><output id=value-dayLength for=setting-dayLength>20 min</output></label><label for=setting-weather><span class=option-caption>Wetter</span><select id=setting-weather><option value=auto>Automatisch</option><option value=calm>Flaute</option><option value=fair>Heiter</option><option value=clear>Klarer Himmel</option><option value=cloud>Bewölkt</option><option value=rain>Regen</option><option value=gale>Starker Wind</option><option value=hurricane>Orkan</option><option value=fog>Nebel</option><option value=haze>Dunst</option></select></label><label for=setting-sunTime><span class=option-caption>Sonnenstand</span><input id=setting-sunTime type=range min=0 max=1439 value=720 step=1><output id=value-sunTime for=setting-sunTime>12:00</output></label><label for=setting-sunHeight><span class=option-caption>Sonnenhöhe mittags</span><input id=setting-sunHeight type=range min=20 max=85 value=70 step=1><output id=value-sunHeight for=setting-sunHeight>70°</output></label><label for=setting-sunStrength><span class=option-caption>Sonnenlicht</span><input id=setting-sunStrength type=range min=20 max=125 value=90 step=1><output id=value-sunStrength for=setting-sunStrength>90 %</output></label><label for=setting-sunDistance><span class=option-caption>Sonnenabstand</span><input id=setting-sunDistance type=range min=180 max=2200 value=1500 step=1><output id=value-sunDistance for=setting-sunDistance>1500 m</output></label><label for=setting-visibility><span class=option-caption>Unterwasser-Sichtweite</span><input id=setting-visibility type=range min=40 max=230 value=100 step=1><output id=value-visibility for=setting-visibility>100 %</output></label><label for=setting-waterViewDown><span class=option-caption>Wasserdurchsicht von oben</span><input id=setting-waterViewDown type=range min=0 max=100 value=82 step=1><output id=value-waterViewDown for=setting-waterViewDown>82 %</output></label><label for=setting-waterViewUp><span class=option-caption>Wasserdurchsicht von unten</span><input id=setting-waterViewUp type=range min=0 max=100 value=46 step=1><output id=value-waterViewUp for=setting-waterViewUp>46 %</output></label><label for=setting-plants><span class=option-caption>Pflanzendichte</span><input id=setting-plants type=range min=0 max=300 value=130 step=1><output id=value-plants for=setting-plants>130 %</output></label><label for=setting-fish><span class=option-caption>Fischdichte</span><input id=setting-fish type=range min=0 max=300 value=130 step=1><output id=value-fish for=setting-fish>130 %</output></label><label for=setting-gamma><span class=option-caption>Gamma</span><input id=setting-gamma type=range min=60 max=160 value=95 step=1><output id=value-gamma for=setting-gamma>95 %</output></label><label for=setting-brightness><span class=option-caption>Helligkeit</span><input id=setting-brightness type=range min=40 max=170 value=95 step=1><output id=value-brightness for=setting-brightness>95 %</output></label><label for=setting-saturation><span class=option-caption>Farbsättigung</span><input id=setting-saturation type=range min=0 max=165 value=95 step=1><output id=value-saturation for=setting-saturation>95 %</output></label><label for=setting-contrast><span class=option-caption>Kontrast</span><input id=setting-contrast type=range min=55 max=165 value=130 step=1><output id=value-contrast for=setting-contrast>130 %</output></label><label for=setting-vimCapacity><span class=option-caption>VIM-Tragelimit</span><input id=setting-vimCapacity type=range min=12 max=120 value=40 step=1><output id=value-vimCapacity for=setting-vimCapacity>40</output></label><label for=setting-swimSpeed><span class=option-caption>Tauchtempo</span><input id=setting-swimSpeed type=range min=25 max=200 value=90 step=1><output id=value-swimSpeed for=setting-swimSpeed>90 %</output></label></div><label id=drift-blend-option><input id=setting-driftBlend type=checkbox checked> Szenen im Bildschirmschoner überblenden</label><label class=setting-toggle><input id=setting-compass type=checkbox> Kompass anzeigen</label><label class="setting-toggle vim-debug-toggle"><input id=setting-debugMode type=checkbox aria-controls=debug-settings> Debug-Modus</label><div id=vim-debug-log-tools hidden>
 <label class=setting-toggle><input type=checkbox id=vim-debug-log-enabled> Debug-Logging aktivieren</label>
 <button id=vim-debug-log-save type=button disabled>Debug-Log speichern</button>
 <output id=vim-debug-log-status role=status></output>
-</div><details id=debug-settings class=vim-debug-editor data-vim-debug-panel hidden><summary>VIM-Editor</summary><div class=vim-editor-grid><figure class=vim-editor-figure data-preview-pane=face><figcaption>Gesichtsvorschau</figcaption><div class=vim-preview-stage><canvas data-vim-preview=face aria-label="Gesichtsvorschau"></canvas></div><div class=vim-preview-tools><label><span>Drehen</span><input type=range min=-180 max=180 step=1 value=0 data-vim-preview-angle aria-label="Gesicht drehen"></label></div></figure><div class=vim-editor-form tabindex=0><details class=vim-editor-group open><summary>Kleidung, Farben und Transparenz</summary><div class="vim-editor-controls vim-garment-selects"><label><span>Kleidung anzeigen</span><select data-vim-preview-clothing><option value=shore>Landkleidung</option><option value=dive>Taucheranzug</option></select></label></div><div class="vim-editor-controls vim-garment-selects" data-vim-clothing-controls=shore hidden><div class=vim-garment-material><label><span>Oberteil</span><select data-vim-garment=top disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=top aria-label="Oberteilfarbe" disabled></label><input type=color data-vim-garment-color=top aria-label="Oberteilfarbe" value=#808080 disabled></div><label><span>Oberteil-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=top disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Unterteil</span><select data-vim-garment=bottom disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=bottom aria-label="Unterteilfarbe" disabled></label><input type=color data-vim-garment-color=bottom aria-label="Unterteilfarbe" value=#808080 disabled></div><label><span>Unterteil-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=bottom disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Schuhe</span><select data-vim-garment=shoes disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=shoes aria-label="Schuhfarbe" disabled></label><input type=color data-vim-garment-color=shoes aria-label="Schuhfarbe" value=#808080 disabled></div><label><span>Schuh-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=shoes disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Socken</span><select data-vim-garment=socks disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=socks aria-label="Sockenfarbe" disabled></label><input type=color data-vim-garment-color=socks aria-label="Sockenfarbe" value=#808080 disabled></div><label><span>Socken-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=socks disabled><output>0 %</output></label></div></div><div class=vim-editor-controls data-vim-clothing-controls=dive hidden><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=suit aria-label="Taucheranzugfarbe" disabled></label><input type=color data-vim-garment-color=suit aria-label="Taucheranzugfarbe" value=#808080 disabled></div><label><span>Taucheranzug-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=suit disabled><output>0 %</output></label></div><p class=vim-wardrobe-locked data-vim-wardrobe-locked>Weitere Kleidung findet VIM in Truhen und im Treibgut.</p><button type=button data-vim-garment-reset>Kleidung zurücksetzen</button></details><details class=vim-editor-group><summary>Körper und Alter</summary><div class=vim-editor-controls><label for=debug-settings-age><span>Alter</span><input type=range data-vim-profile=age id=debug-settings-age min=18 max=75 value=25 step=1 data-unit=years><output for=debug-settings-age>25</output></label><label for=debug-settings-height><span>Körpergröße</span><input type=range data-vim-profile=height id=debug-settings-height min=110 max=250 value=166 step=1 data-unit=cm><output for=debug-settings-height>166</output></label><label for=debug-settings-weight><span>Körperfülle</span><input type=range data-vim-profile=weight id=debug-settings-weight min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-weight>0</output></label><label for=debug-settings-muscle><span>Muskulatur</span><input type=range data-vim-profile=muscle id=debug-settings-muscle min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-muscle>0</output></label><label for=debug-settings-shoulders><span>Schulterbreite</span><input type=range data-vim-profile=shoulders id=debug-settings-shoulders min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-shoulders>0</output></label><label for=debug-settings-torso_width><span>Oberkörperbreite</span><input type=range data-vim-profile=torso_width id=debug-settings-torso_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_width>0</output></label><label for=debug-settings-torso_depth><span>Oberkörpertiefe</span><input type=range data-vim-profile=torso_depth id=debug-settings-torso_depth min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_depth>0</output></label><label for=debug-settings-torso_length><span>Rumpflänge</span><input type=range data-vim-profile=torso_length id=debug-settings-torso_length min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_length>0</output></label><label for=debug-settings-waist><span>Taille</span><input type=range data-vim-profile=waist id=debug-settings-waist min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-waist>0</output></label><label for=debug-settings-hips><span>Hüftbreite</span><input type=range data-vim-profile=hips id=debug-settings-hips min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-hips>0</output></label><label for=debug-settings-buttocks_volume><span>Gesäßform</span><input type=range data-vim-profile=buttocks_volume id=debug-settings-buttocks_volume min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-buttocks_volume>0</output></label><label for=debug-settings-pelvic_volume><span>Beckenvolumen</span><input type=range data-vim-profile=pelvic_volume id=debug-settings-pelvic_volume min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-pelvic_volume>0</output></label></div></details><details class=vim-editor-group><summary>Brustform</summary><div class=vim-editor-controls><label for=debug-settings-chestCircumference><span>Brustumfang</span><input type=range data-vim-profile=chestCircumference id=debug-settings-chestCircumference min=-150 max=150 value=0 step=1 data-unit=relative><output for=debug-settings-chestCircumference>0</output></label><label for=debug-settings-breast_volume><span>Brustgröße</span><input type=range data-vim-profile=breast_volume id=debug-settings-breast_volume min=-220 max=250 value=0 step=1 data-unit=relative><output for=debug-settings-breast_volume>0</output></label><label for=debug-settings-breastSag><span>Hängeform</span><input type=range data-vim-profile=breastSag id=debug-settings-breastSag min=0 max=150 value=0 step=1 data-unit=relative><output for=debug-settings-breastSag>0</output></label><label for=debug-settings-breast_spacing><span>Brustabstand</span><input type=range data-vim-profile=breast_spacing id=debug-settings-breast_spacing min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_spacing>0</output></label><label for=debug-settings-breast_projection><span>Brustprojektion</span><input type=range data-vim-profile=breast_projection id=debug-settings-breast_projection min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_projection>0</output></label><label for=debug-settings-breast_height><span>Brusthöhe</span><input type=range data-vim-profile=breast_height id=debug-settings-breast_height min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_height>0</output></label><label for=debug-settings-nipple_projection><span>Brustwarzenprojektion</span><input type=range data-vim-profile=nipple_projection id=debug-settings-nipple_projection min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nipple_projection>0</output></label><label for=debug-settings-nipple_size><span>Brustwarzengröße</span><input type=range data-vim-profile=nipple_size id=debug-settings-nipple_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nipple_size>0</output></label></div></details><details class=vim-editor-group><summary>Beckenform und Behaarung</summary><div class=vim-editor-controls><label for=debug-settings-pubicContour><span>Schamhügelkontur</span><input type=range data-vim-profile=pubicContour id=debug-settings-pubicContour min=-200 max=200 value=0 step=1 data-unit=relative><output for=debug-settings-pubicContour>0</output></label><label for=debug-settings-pubicCrease><span>Schmale Mittellinie</span><input type=range data-vim-profile=pubicCrease id=debug-settings-pubicCrease min=-200 max=200 value=0 step=1 data-unit=relative><output for=debug-settings-pubicCrease>0</output></label><label for=debug-settings-pubicHairDensity><span>Dichte der Schambehaarung</span><input type=range data-vim-profile=pubicHairDensity id=debug-settings-pubicHairDensity min=0 max=100 value=34 step=1 data-unit=percent><output for=debug-settings-pubicHairDensity>34</output></label></div></details><details class=vim-editor-group><summary>Arme und Beine</summary><div class=vim-editor-controls><label for=debug-settings-upper_arm><span>Oberarmlänge</span><input type=range data-vim-profile=upper_arm id=debug-settings-upper_arm min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-upper_arm>0</output></label><label for=debug-settings-lower_arm><span>Unterarmlänge</span><input type=range data-vim-profile=lower_arm id=debug-settings-lower_arm min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-lower_arm>0</output></label><label for=debug-settings-arm_size><span>Oberarmumfang</span><input type=range data-vim-profile=arm_size id=debug-settings-arm_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-arm_size>0</output></label><label for=debug-settings-upper_leg><span>Oberschenkellänge</span><input type=range data-vim-profile=upper_leg id=debug-settings-upper_leg min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-upper_leg>0</output></label><label for=debug-settings-lower_leg><span>Unterschenkellänge</span><input type=range data-vim-profile=lower_leg id=debug-settings-lower_leg min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-lower_leg>0</output></label><label for=debug-settings-thigh_size><span>Oberschenkelumfang</span><input type=range data-vim-profile=thigh_size id=debug-settings-thigh_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-thigh_size>0</output></label><label for=debug-settings-calf_size><span>Wadenumfang</span><input type=range data-vim-profile=calf_size id=debug-settings-calf_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-calf_size>0</output></label></div></details><details class=vim-editor-group><summary>Gesicht und Farben</summary><div class=vim-editor-controls><label for=debug-settings-head_width><span>Kopfbreite</span><input type=range data-vim-profile=head_width id=debug-settings-head_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_width>0</output></label><label for=debug-settings-head_depth><span>Kopftiefe</span><input type=range data-vim-profile=head_depth id=debug-settings-head_depth min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_depth>0</output></label><label for=debug-settings-head_height><span>Kopfhöhe</span><input type=range data-vim-profile=head_height id=debug-settings-head_height min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_height>0</output></label><label for=debug-settings-neck_width><span>Halsbreite</span><input type=range data-vim-profile=neck_width id=debug-settings-neck_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-neck_width>0</output></label><label for=debug-settings-nose_width><span>Nasenbreite</span><input type=range data-vim-profile=nose_width id=debug-settings-nose_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nose_width>0</output></label><label class=vim-editor-color for=debug-settings-skinColor><span>Hautton</span><input type=color data-vim-profile=skinColor id=debug-settings-skinColor value=#c88e6b></label><label class=vim-editor-hairstyle><span>Frisur</span><select data-vim-hairstyle><option value=0>Automatisch (Outfit)</option><option value=1>Lang und offen</option><option value=2>Pferdeschwanz</option><option value=3>Kinnlanger Bob</option><option value=4>Dutt</option></select></label><label class=vim-editor-color for=debug-settings-hairColor><span>Haarfarbe</span><input type=color data-vim-profile=hairColor id=debug-settings-hairColor value=#753b28></label><label class=vim-editor-color for=debug-settings-eyeColor><span>Augenfarbe</span><input type=color data-vim-profile=eyeColor id=debug-settings-eyeColor value=#637b81></label></div></details><button type=button data-vim-profile-reset>Aussehen zurücksetzen</button><div class=vim-export-row><button type=button data-vim-export>VIM-Modell mit Rig exportieren</button><output role=status></output></div><output data-vim-morph-status role=status></output></div><figure class=vim-editor-figure data-preview-pane=body><figcaption>Ganzkörpervorschau</figcaption><div class=vim-preview-stage><canvas data-vim-preview=body aria-label="Ganzkörpervorschau"></canvas></div><div class=vim-preview-tools><label><span>Drehen</span><input type=range min=-180 max=180 step=1 value=0 data-vim-preview-angle aria-label="Körper drehen"></label><label><span>Ausschnitt</span><select data-vim-preview-frame><option value=full>Ganzer Körper</option><option value=chest>Brust</option><option value=hips>Becken</option></select></label></div></figure></div><output data-vim-preview-status role=status></output><button class=debug-observe id=debug-observe type=button>VIM live bearbeiten</button></details><div id=settings-actions><button id=settings-reset type=button>Standardwerte</button><button id=settings-back type=button>Zurück</button></div></section></div></div></div><button id=xr-exit type=button hidden>VR beenden</button><button id=o aria-label=Menü>≡</button><pre id=i></pre><div id=drift-hint hidden>Esc oder Klick zum Beenden</div><div id=flare-pickup hidden>R · Je 2 Fackeln pro Farbe aus der Vorratskiste nehmen</div><aside id=inventory role=dialog aria-modal=true aria-labelledby=inventory-title><div id=inventory-card><h2 id=inventory-title>Inventar</h2><fieldset id=flare-colors><legend>Fackeln und Strobes</legend><div><label class="flare-choice flare-choice-0"><input type=radio name=flare-color value=0 checked><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Rot</span><strong id=flare-count-0>8</strong></label><label class="flare-choice flare-choice-1"><input type=radio name=flare-color value=1><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Grün</span><strong id=flare-count-1>6</strong></label><label class="flare-choice flare-choice-2"><input type=radio name=flare-color value=2><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Blau</span><strong id=flare-count-2>6</strong></label><label class="flare-choice flare-choice-strobe"><input type=radio name=flare-color value=3><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Weißer Strobe</span><strong id=flare-count-3>4</strong></label><label class="flare-choice flare-choice-strobe-orange"><input type=radio name=flare-color value=4><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Oranger Strobe</span><strong id=flare-count-4>4</strong></label></div></fieldset><button type=button id=flare-throw>Zünden und werfen</button><details id=dive-actions open>
+</div><details id=debug-settings class=vim-debug-editor data-vim-debug-panel hidden><summary>VIM-Editor</summary><div class=vim-editor-grid><figure class=vim-editor-figure data-preview-pane=face><figcaption>Gesichtsvorschau</figcaption><div class=vim-preview-stage><canvas data-vim-preview=face aria-label="Gesichtsvorschau"></canvas></div><div class=vim-preview-tools><label><span>Drehen</span><input type=range min=-180 max=180 step=1 value=0 data-vim-preview-angle aria-label="Gesicht drehen"></label></div></figure><div class=vim-editor-form tabindex=0><details class=vim-editor-group open><summary>Kleidung, Farben und Transparenz</summary><div class="vim-editor-controls vim-garment-selects"><label><span>Kleidung anzeigen</span><select data-vim-preview-clothing><option value=shore>Landkleidung</option><option value=dive>Taucheranzug</option></select></label></div><div class="vim-editor-controls vim-garment-selects" data-vim-clothing-controls=shore hidden><div class=vim-garment-material><label><span>Oberteil</span><select data-vim-garment=top disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=top aria-label="Oberteilfarbe" disabled></label><input type=color data-vim-garment-color=top aria-label="Oberteilfarbe" value=#808080 disabled></div><label><span>Oberteil-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=top disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Unterteil</span><select data-vim-garment=bottom disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=bottom aria-label="Unterteilfarbe" disabled></label><input type=color data-vim-garment-color=bottom aria-label="Unterteilfarbe" value=#808080 disabled></div><label><span>Unterteil-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=bottom disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Schuhe</span><select data-vim-garment=shoes disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=shoes aria-label="Schuhfarbe" disabled></label><input type=color data-vim-garment-color=shoes aria-label="Schuhfarbe" value=#808080 disabled></div><label><span>Schuh-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=shoes disabled><output>0 %</output></label></div><div class=vim-garment-material><label><span>Socken</span><select data-vim-garment=socks disabled></select></label><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=socks aria-label="Sockenfarbe" disabled></label><input type=color data-vim-garment-color=socks aria-label="Sockenfarbe" value=#808080 disabled></div><label><span>Socken-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=socks disabled><output>0 %</output></label></div></div><div class=vim-editor-controls data-vim-clothing-controls=dive hidden><div class=vim-garment-row><label><span>Farbton</span><input type=range min=0 max=359 value=0 step=1 data-vim-garment-hue=suit aria-label="Taucheranzugfarbe" disabled></label><input type=color data-vim-garment-color=suit aria-label="Taucheranzugfarbe" value=#808080 disabled></div><label><span>Taucheranzug-Transparenz</span><input type=range min=0 max=100 value=0 step=1 data-vim-transparency=suit disabled><output>0 %</output></label></div><p class=vim-wardrobe-locked data-vim-wardrobe-locked>Weitere Kleidung findet VIM in Truhen und im Treibgut.</p><button type=button data-vim-garment-reset>Kleidung zurücksetzen</button></details><details class=vim-editor-group><summary>Körper und Alter</summary><div class=vim-editor-controls><label for=debug-settings-age><span>Alter</span><input type=range data-vim-profile=age id=debug-settings-age min=18 max=75 value=25 step=1 data-unit=years><output for=debug-settings-age>25</output></label><label for=debug-settings-height><span>Körpergröße</span><input type=range data-vim-profile=height id=debug-settings-height min=110 max=250 value=166 step=1 data-unit=cm><output for=debug-settings-height>166</output></label><label for=debug-settings-weight><span>Körperfülle</span><input type=range data-vim-profile=weight id=debug-settings-weight min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-weight>0</output></label><label for=debug-settings-muscle><span>Muskulatur</span><input type=range data-vim-profile=muscle id=debug-settings-muscle min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-muscle>0</output></label><label for=debug-settings-shoulders><span>Schulterbreite</span><input type=range data-vim-profile=shoulders id=debug-settings-shoulders min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-shoulders>0</output></label><label for=debug-settings-torso_width><span>Oberkörperbreite</span><input type=range data-vim-profile=torso_width id=debug-settings-torso_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_width>0</output></label><label for=debug-settings-torso_depth><span>Oberkörpertiefe</span><input type=range data-vim-profile=torso_depth id=debug-settings-torso_depth min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_depth>0</output></label><label for=debug-settings-torso_length><span>Rumpflänge</span><input type=range data-vim-profile=torso_length id=debug-settings-torso_length min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-torso_length>0</output></label><label for=debug-settings-waist><span>Taille</span><input type=range data-vim-profile=waist id=debug-settings-waist min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-waist>0</output></label><label for=debug-settings-hips><span>Hüftbreite</span><input type=range data-vim-profile=hips id=debug-settings-hips min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-hips>0</output></label><label for=debug-settings-buttocks_volume><span>Gesäßform</span><input type=range data-vim-profile=buttocks_volume id=debug-settings-buttocks_volume min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-buttocks_volume>0</output></label><label for=debug-settings-pelvic_volume><span>Beckenvolumen</span><input type=range data-vim-profile=pelvic_volume id=debug-settings-pelvic_volume min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-pelvic_volume>0</output></label></div></details><details class=vim-editor-group><summary>Brustform</summary><div class=vim-editor-controls><label for=debug-settings-chestCircumference><span>Brustumfang</span><input type=range data-vim-profile=chestCircumference id=debug-settings-chestCircumference min=-150 max=150 value=0 step=1 data-unit=relative><output for=debug-settings-chestCircumference>0</output></label><label for=debug-settings-breast_volume><span>Brustgröße</span><input type=range data-vim-profile=breast_volume id=debug-settings-breast_volume min=-220 max=250 value=0 step=1 data-unit=relative><output for=debug-settings-breast_volume>0</output></label><label for=debug-settings-breastSag><span>Hängeform</span><input type=range data-vim-profile=breastSag id=debug-settings-breastSag min=0 max=150 value=0 step=1 data-unit=relative><output for=debug-settings-breastSag>0</output></label><label for=debug-settings-breast_spacing><span>Brustabstand</span><input type=range data-vim-profile=breast_spacing id=debug-settings-breast_spacing min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_spacing>0</output></label><label for=debug-settings-breast_projection><span>Brustprojektion</span><input type=range data-vim-profile=breast_projection id=debug-settings-breast_projection min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_projection>0</output></label><label for=debug-settings-breast_height><span>Brusthöhe</span><input type=range data-vim-profile=breast_height id=debug-settings-breast_height min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-breast_height>0</output></label><label for=debug-settings-nipple_projection><span>Brustwarzenprojektion</span><input type=range data-vim-profile=nipple_projection id=debug-settings-nipple_projection min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nipple_projection>0</output></label><label for=debug-settings-nipple_size><span>Brustwarzengröße</span><input type=range data-vim-profile=nipple_size id=debug-settings-nipple_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nipple_size>0</output></label></div></details><details class=vim-editor-group><summary>Beckenform und Behaarung</summary><div class=vim-editor-controls><label for=debug-settings-pubicContour><span>Schamhügelkontur</span><input type=range data-vim-profile=pubicContour id=debug-settings-pubicContour min=-200 max=200 value=0 step=1 data-unit=relative><output for=debug-settings-pubicContour>0</output></label><label for=debug-settings-pubicCrease><span>Schmale Mittellinie</span><input type=range data-vim-profile=pubicCrease id=debug-settings-pubicCrease min=-200 max=200 value=0 step=1 data-unit=relative><output for=debug-settings-pubicCrease>0</output></label><label for=debug-settings-pubicHairDensity><span>Dichte der Schambehaarung</span><input type=range data-vim-profile=pubicHairDensity id=debug-settings-pubicHairDensity min=0 max=100 value=34 step=1 data-unit=percent><output for=debug-settings-pubicHairDensity>34</output></label></div></details><details class=vim-editor-group><summary>Arme und Beine</summary><div class=vim-editor-controls><label for=debug-settings-upper_arm><span>Oberarmlänge</span><input type=range data-vim-profile=upper_arm id=debug-settings-upper_arm min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-upper_arm>0</output></label><label for=debug-settings-lower_arm><span>Unterarmlänge</span><input type=range data-vim-profile=lower_arm id=debug-settings-lower_arm min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-lower_arm>0</output></label><label for=debug-settings-arm_size><span>Oberarmumfang</span><input type=range data-vim-profile=arm_size id=debug-settings-arm_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-arm_size>0</output></label><label for=debug-settings-upper_leg><span>Oberschenkellänge</span><input type=range data-vim-profile=upper_leg id=debug-settings-upper_leg min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-upper_leg>0</output></label><label for=debug-settings-lower_leg><span>Unterschenkellänge</span><input type=range data-vim-profile=lower_leg id=debug-settings-lower_leg min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-lower_leg>0</output></label><label for=debug-settings-thigh_size><span>Oberschenkelumfang</span><input type=range data-vim-profile=thigh_size id=debug-settings-thigh_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-thigh_size>0</output></label><label for=debug-settings-calf_size><span>Wadenumfang</span><input type=range data-vim-profile=calf_size id=debug-settings-calf_size min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-calf_size>0</output></label></div></details><details class=vim-editor-group><summary>Gesicht und Farben</summary><div class=vim-editor-controls><label for=debug-settings-head_width><span>Kopfbreite</span><input type=range data-vim-profile=head_width id=debug-settings-head_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_width>0</output></label><label for=debug-settings-head_depth><span>Kopftiefe</span><input type=range data-vim-profile=head_depth id=debug-settings-head_depth min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_depth>0</output></label><label for=debug-settings-head_height><span>Kopfhöhe</span><input type=range data-vim-profile=head_height id=debug-settings-head_height min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-head_height>0</output></label><label for=debug-settings-neck_width><span>Halsbreite</span><input type=range data-vim-profile=neck_width id=debug-settings-neck_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-neck_width>0</output></label><label for=debug-settings-nose_width><span>Nasenbreite</span><input type=range data-vim-profile=nose_width id=debug-settings-nose_width min=-100 max=100 value=0 step=1 data-unit=relative><output for=debug-settings-nose_width>0</output></label><label class=vim-editor-color for=debug-settings-skinColor><span>Hautton</span><input type=color data-vim-profile=skinColor id=debug-settings-skinColor value=#c88e6b></label><label class=vim-editor-hairstyle><span>Frisur</span><select data-vim-hairstyle><option value=0>Automatisch (Outfit)</option><option value=1>Lang und offen</option><option value=2>Pferdeschwanz</option><option value=3>Kinnlanger Bob</option><option value=4>Dutt</option></select></label><label class=vim-editor-color for=debug-settings-hairColor><span>Haarfarbe</span><input type=color data-vim-profile=hairColor id=debug-settings-hairColor value=#753b28></label><label class=vim-editor-color for=debug-settings-eyeColor><span>Augenfarbe</span><input type=color data-vim-profile=eyeColor id=debug-settings-eyeColor value=#637b81></label></div></details><button type=button data-vim-profile-reset>Aussehen zurücksetzen</button><div class=vim-export-row><button type=button data-vim-export>VIM-Modell mit Rig exportieren</button><output role=status></output></div><output data-vim-morph-status role=status></output></div><figure class=vim-editor-figure data-preview-pane=body><figcaption>Ganzkörpervorschau</figcaption><div class=vim-preview-stage><canvas data-vim-preview=body aria-label="Ganzkörpervorschau"></canvas></div><div class=vim-preview-tools><label><span>Drehen</span><input type=range min=-180 max=180 step=1 value=0 data-vim-preview-angle aria-label="Körper drehen"></label><label><span>Ausschnitt</span><select data-vim-preview-frame><option value=full>Ganzer Körper</option><option value=chest>Brust</option><option value=hips>Becken</option></select></label></div></figure></div><output data-vim-preview-status role=status></output><button class=debug-observe id=debug-observe type=button>VIM live bearbeiten</button></details><div id=settings-actions><button id=settings-reset type=button>Standardwerte</button><button id=settings-back type=button>Zurück</button></div></section></div></div></div><button id=xr-exit type=button hidden>VR beenden</button><button id=o aria-label=Menü>≡</button><pre id=i></pre><div id=drift-hint hidden>Esc oder Klick zum Beenden</div><div id=flare-pickup hidden><kbd data-binding=KeyR>R</kbd> · <span>Vorräte aus der Fackelkiste nehmen</span></div><aside id=inventory role=dialog aria-modal=true aria-labelledby=inventory-title><div id=inventory-card><h2 id=inventory-title>Inventar</h2><fieldset id=flare-colors hidden><legend>Fackeln und Strobes</legend><div><label class="flare-choice flare-choice-0"><input type=radio name=flare-color value=0 checked><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Rot</span><strong id=flare-count-0>8</strong></label><label class="flare-choice flare-choice-1"><input type=radio name=flare-color value=1><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Grün</span><strong id=flare-count-1>6</strong></label><label class="flare-choice flare-choice-2"><input type=radio name=flare-color value=2><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Blau</span><strong id=flare-count-2>6</strong></label><label class="flare-choice flare-choice-strobe"><input type=radio name=flare-color value=3><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Weißer Strobe</span><strong id=flare-count-3>4</strong></label><label class="flare-choice flare-choice-strobe-orange"><input type=radio name=flare-color value=4><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Oranger Strobe</span><strong id=flare-count-4>4</strong></label></div></fieldset><button type=button id=flare-throw hidden>Zünden und werfen</button><details id=dive-actions open>
   <summary>Tauchausrüstung und Landgang</summary>
   <output id=dive-resources></output>
   <section id=dive-kit-actions aria-label="Aktionen am aktuellen Standort"></section>
-  <section id=dive-wardrobe aria-labelledby=dive-wardrobe-title>
+  <section id=dive-wardrobe hidden aria-labelledby=dive-wardrobe-title>
     <h3 id=dive-wardrobe-title>Kleidung</h3>
     <div id=dive-outfit></div>
   </section>
+  <details id=dive-notes hidden>
+    <summary>Gefundene Baupläne und Ausrüstung</summary>
+    <ul id=dive-blueprints></ul>
+  </details>
   <details id=dive-chest hidden>
     <summary>Truhenlager</summary>
     <div id=dive-chest-controls></div>
@@ -729,10 +755,10 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
 </details>
 <button type=button id=inventory-back>Weitertauchen</button></div></aside><div id=find-notice aria-live=polite hidden><strong></strong><span hidden></span></div><div id=location-hud><span id=torch hidden>Licht an</span><span id=region></span><span id=weather-status hidden></span><span id=vim-temperature hidden></span><time id=world-clock hidden></time><span id=depth></span></div><div id=dive-tools hidden>
   <button id=dive-open-kit type=button>Inventar</button>
-  <button id=dive-view type=button aria-keyshortcuts=V aria-pressed=false>Schulterkamera</button>
-  <button id=dive-interact type=button aria-keyshortcuts=G hidden><kbd>G</kbd> <span></span></button>
+  <button id=dive-view type=button data-shortcut=KeyV aria-keyshortcuts=V aria-pressed=false>Schulterkamera</button>
+  <button id=dive-interact type=button data-shortcut=KeyG aria-keyshortcuts=G hidden><kbd data-binding="KeyG">G</kbd> <span></span></button>
   <output id=dive-activity role=status hidden></output>
-</div><div id=cave-hint hidden>Sinterhöhle · E Tauchlampe</div><button id=station-action type=button hidden><kbd>G</kbd> <span></span></button><div id=station-status hidden role=status></div><progress id=station-level max=100 value=100 aria-label="Wasserstand der Schleuse" hidden></progress><button id=coast-action type=button hidden><kbd>G</kbd> <span id=coast-action-label></span></button><section id=station-terminal hidden role=dialog aria-modal=true aria-labelledby=terminal-title>
+</div><div id=cave-hint hidden><span>Sinterhöhle</span> · <kbd data-binding=KeyE>E</kbd> <span>Tauchlampe</span></div><button id=station-action type=button hidden><kbd data-binding="KeyG">G</kbd> <span></span></button><div id=station-status hidden role=status></div><progress id=station-level max=100 value=100 aria-label="Wasserstand der Schleuse" hidden></progress><button id=coast-action type=button hidden><kbd data-binding="KeyG">G</kbd> <span id=coast-action-label></span></button><section id=station-terminal hidden role=dialog aria-modal=true aria-labelledby=terminal-title>
   <div class=terminal-shell>
     <header><div><h2 id=terminal-title>Stationsterminal</h2><span id=terminal-current></span></div>
       <button id=terminal-close type=button>Terminal schließen</button>
@@ -798,41 +824,41 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
   </div>
 </section>
 <aside id=target-hud aria-label="Zielführung" hidden><span id=target-arrow aria-hidden=true>↑</span><div><strong id=target-name></strong><span id=target-range></span></div></aside>
-<div id=shore-hint hidden><kbd>W</kbd> + <kbd>Leertaste</kbd> Am Strand auftauchen</div>
+<div id=shore-hint hidden><kbd data-binding="KeyW">W</kbd> + <kbd data-binding="Space">Leertaste</kbd> Am Strand auftauchen</div>
 <button type=button id=vim-expand aria-expanded=false aria-controls=vim-panel aria-label="VIM-Menü öffnen" hidden>
   <svg viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=1.7 aria-hidden=true><path d="M4 5h16v14H4zM9 5v14m3-9h5m-5 4h5"/></svg>
 </button>
 <details id=game-help class=controls-help>
-  <summary aria-keyshortcuts=F1>Hilfe</summary>
+  <summary data-shortcut=F1 aria-keyshortcuts=F1>Hilfe</summary>
   <div class=help-notes>
     <div data-help-mode=menu>
       <h2>Bedienung im Hauptmenü</h2>
       <p>Wähle Tauchen, VIM oder die Kamerafahrt mit der Maus.</p>
       <dl><div><dt><kbd>Tab</kbd> <kbd>Enter</kbd></dt><dd>Menüelement auswählen und öffnen</dd></div>
-        <div><dt><kbd>F1</kbd></dt><dd>Hilfe öffnen oder schließen</dd></div></dl>
+        <div><dt><kbd data-binding="F1">F1</kbd></dt><dd>Hilfe öffnen oder schließen</dd></div></dl>
     </div>
     <div data-help-mode=dive hidden>
       <h2>Steuerung beim Tauchen</h2>
       <p>Ins Bild klicken, dann mit der Maus umsehen.</p>
       <dl>
-        <div><dt><kbd>W A S D</kbd></dt><dd>Schwimmen oder gehen</dd></div>
-        <div><dt><kbd>Leertaste</kbd></dt><dd>Auftauchen oder an Land springen</dd></div>
-        <div><dt><kbd>Q</kbd> <kbd>Umschalt</kbd></dt><dd>Abtauchen · schneller bewegen</dd></div>
-        <div><dt><kbd>E</kbd></dt><dd>Tauchlampe umschalten</dd></div><div><dt><kbd>Umschalt</kbd> + <kbd>E</kbd></dt><dd>Normallicht / Fernlicht</dd></div>
-        <div data-help-expanded><dt><kbd>G</kbd></dt><dd>Fund aufnehmen, Schleuse oder Aufstieg benutzen</dd></div>
-        <div data-help-expanded><dt><kbd>I</kbd> <kbd>F</kbd></dt><dd>Inventar öffnen · ausgewähltes Licht werfen</dd></div>
-        <div data-help-expanded><dt><kbd>R</kbd></dt><dd>Vorräte an der Fackelkiste auffüllen</dd></div>
-        <div data-help-expanded><dt><kbd>V</kbd></dt><dd>Ich- und Schulterkamera wechseln</dd></div>
-        <div data-help-expanded><dt><kbd>Umschalt</kbd> + <kbd>F</kbd></dt><dd>Farbige Fackel halten oder ablegen</dd></div>
-        <div><dt><kbd>N</kbd> <kbd>M</kbd></dt><dd>Karte öffnen · Ton umschalten</dd></div>
-        <div><dt><kbd>Esc</kbd> <kbd>F1</kbd></dt><dd>Hauptmenü · Hilfe</dd></div>
+        <div><dt><kbd data-binding="KeyW KeyA KeyS KeyD">W A S D</kbd></dt><dd>Schwimmen oder gehen</dd></div>
+        <div><dt><kbd data-binding="Space">Leertaste</kbd></dt><dd>Auftauchen oder an Land springen</dd></div>
+        <div><dt><kbd data-binding="KeyQ">Q</kbd> <kbd data-binding="ShiftLeft">Umschalt</kbd></dt><dd>Abtauchen · schneller bewegen</dd></div>
+        <div><dt><kbd data-binding="KeyE">E</kbd></dt><dd>Tauchlampe umschalten</dd></div><div><dt><kbd data-binding=TorchHigh>Umschalt + E</kbd></dt><dd>Normallicht / Fernlicht</dd></div>
+        <div data-help-expanded><dt><kbd data-binding="KeyG">G</kbd></dt><dd>Fund aufnehmen, Schleuse oder Aufstieg benutzen</dd></div>
+        <div data-help-expanded><dt><kbd data-binding="KeyI">I</kbd> <kbd data-binding="KeyF">F</kbd></dt><dd>Inventar öffnen · ausgewähltes Licht werfen</dd></div>
+        <div data-help-expanded><dt><kbd data-binding="KeyR">R</kbd></dt><dd>Vorräte an der Fackelkiste auffüllen</dd></div>
+        <div data-help-expanded><dt><kbd data-binding="KeyV">V</kbd></dt><dd>Ich- und Schulterkamera wechseln</dd></div>
+        <div data-help-expanded><dt><kbd data-binding=HoldFlare>Umschalt + F</kbd></dt><dd>Farbige Fackel halten oder ablegen</dd></div>
+        <div><dt><kbd data-binding="KeyN">N</kbd> <kbd data-binding="KeyM">M</kbd></dt><dd>Karte öffnen · Ton umschalten</dd></div>
+        <div><dt><kbd data-binding="Escape">Esc</kbd> <kbd data-binding="F1">F1</kbd></dt><dd>Hauptmenü · Hilfe</dd></div>
       </dl>
     </div>
     <div data-help-mode=drift hidden>
       <h2>Steuerung der Kamerafahrt</h2>
-      <dl><div><dt><kbd>Esc</kbd></dt><dd>Kamerafahrt beenden</dd></div>
-        <div><dt><kbd>M</kbd></dt><dd>Ton umschalten</dd></div>
-        <div><dt><kbd>F1</kbd></dt><dd>Hilfe öffnen oder schließen</dd></div></dl>
+      <dl><div><dt><kbd data-binding="Escape">Esc</kbd></dt><dd>Kamerafahrt beenden</dd></div>
+        <div><dt><kbd data-binding="KeyM">M</kbd></dt><dd>Ton umschalten</dd></div>
+        <div><dt><kbd data-binding="F1">F1</kbd></dt><dd>Hilfe öffnen oder schließen</dd></div></dl>
     </div>
   </div>
 </details>
@@ -852,19 +878,19 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
     <button type=button id=vim-pause>Pausieren</button>
     <button type=button id=vim-exit>Beobachtung beenden</button>
   </div>
-  <button type=button id=vim-view aria-keyshortcuts=V aria-pressed=false><kbd>V</kbd><span id=vim-view-label>VIM von außen</span></button>
+  <button type=button id=vim-view data-shortcut=KeyV aria-keyshortcuts=V aria-pressed=false><kbd data-binding="KeyV">V</kbd><span id=vim-view-label>VIM von außen</span></button>
   <button id=terminal-watch type=button hidden>VIMs Terminal ansehen</button>
   <p id=vim-orbit-hint hidden>Ziehen zum Drehen · Mausrad zum Zoomen</p>
   <details id=vim-help class=controls-help>
-    <summary aria-keyshortcuts=F1>Hilfe</summary>
+    <summary data-shortcut=F1 aria-keyshortcuts=F1>Hilfe</summary>
     <div class=help-notes>
       <dl>
-        <div><dt><kbd>V</kbd></dt><dd>Außenansicht und Ich-Perspektive wechseln</dd></div>
-        <div><dt><kbd>P</kbd></dt><dd>Beobachtung pausieren oder fortsetzen</dd></div>
-        <div><dt><kbd>M</kbd> <kbd>Esc</kbd></dt><dd>Ton umschalten · Beobachtung beenden</dd></div>
+        <div><dt><kbd data-binding="KeyV">V</kbd></dt><dd>Außenansicht und Ich-Perspektive wechseln</dd></div>
+        <div><dt><kbd data-binding="KeyP">P</kbd></dt><dd>Beobachtung pausieren oder fortsetzen</dd></div>
+        <div><dt><kbd data-binding="KeyM">M</kbd> <kbd data-binding="Escape">Esc</kbd></dt><dd>Ton umschalten · Beobachtung beenden</dd></div>
         <div><dt>Linke Maustaste ziehen</dt><dd>Außenkamera um VIM drehen</dd></div>
         <div><dt>Mausrad</dt><dd>In der Außenansicht zoomen</dd></div>
-        <div><dt><kbd>F1</kbd></dt><dd>Hilfe öffnen oder schließen</dd></div>
+        <div><dt><kbd data-binding="F1">F1</kbd></dt><dd>Hilfe öffnen oder schließen</dd></div>
       </dl>
     </div>
   </details>
@@ -926,7 +952,7 @@ body.terminal-open #game-help, body.p #game-help:not([open]) { display:none; }
 </details>
 
 </aside>
-<button id=loot-pickup type=button hidden><kbd>G</kbd><span>Fundstück aufnehmen</span><span id=loot-name></span></button><div id=loot-toast role=status hidden><span>Gefunden</span> · <strong id=loot-received></strong></div><script>
+<button id=loot-pickup type=button hidden><kbd data-binding="KeyG">G</kbd><span>Fundstück aufnehmen</span><span id=loot-name></span></button><div id=loot-toast role=status hidden><span>Gefunden</span> · <strong id=loot-received></strong></div><script>
 const desktop=false;
 (async()=>{
 
@@ -939,6 +965,56 @@ const english=new Map(Object.entries({
   "Mit kompatibler Bildausgabe neu starten": "Restart with compatibility rendering",
   "Abtauchen": "Dive",
   "Sternkatalog": "Star catalogue",
+  "Nächte halb so lang wie Tage": "Nights half as long as days",
+  "Tastenbelegung": "Keyboard bindings",
+  "Standardtasten wiederherstellen": "Restore default keys",
+  "Neue Taste drücken.": "Press the new key.",
+  "Taste bereits belegt": "Key already assigned",
+  "Tastenbelegung gespeichert.": "Keyboard binding saved.",
+  "Spiel": "Game",
+  "Zielsprünge": "Location shortcuts",
+  "Stationsterminal": "Station terminal",
+  "Vorwärts": "Forward",
+  "Rückwärts": "Backward",
+  "Nach links": "Move left",
+  "Nach rechts": "Move right",
+  "Auftauchen oder springen": "Ascend or jump",
+  "Abtauchen": "Dive",
+  "Abtauchen (Steuerung)": "Descend",
+  "Schneller bewegen": "Move faster",
+  "Umschalt rechts": "Right Shift",
+  "Strg": "Ctrl",
+  "Strg rechts": "Right Ctrl",
+  "Alt rechts": "Right Alt",
+  "Meta rechts": "Right Meta",
+  "Rücktaste": "Backspace",
+  "Fackel werfen": "Throw flare",
+  "Fackel halten / ablegen": "Hold / drop flare",
+  "Fackelvorräte auffüllen": "Refill flares",
+  "Interagieren": "Interact",
+  "Inventar öffnen / schließen": "Open / close inventory",
+  "Kameraperspektive wechseln": "Switch camera view",
+  "Karte öffnen / schließen": "Open / close map",
+  "VIM pausieren / fortsetzen": "Pause / resume VIM",
+  "Zurück / Pause / Modus beenden": "Back / pause / exit mode",
+  "Leistungsanzeige": "Performance display",
+  "Terminal · nach oben": "Terminal · up",
+  "Terminal · nach unten": "Terminal · down",
+  "Terminal · nach links": "Terminal · left",
+  "Terminal · nach rechts": "Terminal · right",
+  "Terminal · Impuls": "Terminal · fire",
+  "Bauplan für die Treibholzhütte": "Driftwood hut blueprint",
+  "Bauplan für die Werkstatthütte": "Workshop hut blueprint",
+  "Werkstatt · Westflügel": "Workshop · west wing",
+  "Werkstatt · Ostflügel": "Workshop · east wing",
+  "Werkstatt · Nordflügel": "Workshop · north wing",
+  "Bauplan": "Blueprint",
+  "Fackelkiste öffnen": "Open flare crate",
+  "Feuerzeug": "Lighter",
+  "Kompaktes Zelt": "Packed tent",
+  "Gefundene Baupläne und Ausrüstung": "Discovered blueprints and equipment",
+  "Vorräte aus der Fackelkiste nehmen": "Take supplies from the flare crate",
+  "Sinterhöhle": "Dripstone cave",
   "Truhenlager": "Chest storage", "Im Rucksack": "In the pack", "In der Truhe": "In the chest",
   "Einlagern": "Store", "Entnehmen": "Take", "Angeln und freilassen": "Catch and release",
   "Tauchausrüstung und Landgang": "Diving gear and shore activities",
@@ -7515,7 +7591,7 @@ struct PlanktonVertex {
 }
 `;
 
-const settingDefaults = Object.freeze({ plants:130, fish:130, gamma:95, brightness:95, saturation:95, contrast:130, swimSpeed:90, driftBlend:true, compass:false, music:true, effects:true, strobeFlash:false, debugMode:false, vrMode:false, anaglyph:false, eyeDistance:64, antialias:"auto", shadows:"soft", sunTime:720, sunHeight:70, sunStrength:90, sunDistance:1500, sunColor:"daylight", visibility:100, waterViewDown:82, waterViewUp:46, dayCycle:true, dayLength:20, vimCapacity:40, weather:"auto" });
+const settingDefaults = Object.freeze({ plants:130, fish:130, gamma:95, brightness:95, saturation:95, contrast:130, swimSpeed:90, driftBlend:true, compass:false, music:true, effects:true, strobeFlash:false, debugMode:false, vrMode:false, anaglyph:false, eyeDistance:64, antialias:"auto", shadows:"soft", sunTime:720, sunHeight:70, sunStrength:90, sunDistance:1500, sunColor:"daylight", visibility:100, waterViewDown:82, waterViewUp:46, dayCycle:true,shortNights:false, dayLength:20, vimCapacity:40, weather:"auto" });
 const settingBounds = { plants:[0,300], fish:[0,300], gamma:[60,160], brightness:[40,170], saturation:[0,165], contrast:[55,165], swimSpeed:[25,200], sunTime:[0,1439], sunHeight:[20,85], sunStrength:[20,125], sunDistance:[180,2200], visibility:[40,230], waterViewDown:[0,100], waterViewUp:[0,100], dayLength:[5,60], vimCapacity:[12,120], eyeDistance:[35,85] };
 const settingChoices = {
   antialias:['auto','off','msaa','ssaa','fxaa','mlaa'],
@@ -7551,7 +7627,18 @@ try {
 } catch {}
 function worldMinutes(now=performance.now()){
   if(!settings.dayCycle) return settings.sunTime;
-  return (dayClock.minute+max(0,now-dayClock.at)*1440/(settings.dayLength*60000))%1440;
+  const elapsed=max(0,now-dayClock.at)/(settings.dayLength*60000);
+  if(!settings.shortNights) return (dayClock.minute+elapsed*1440)%1440;
+  const fromSunrise=(dayClock.minute+1080)%1440;
+  const dayShare=2/3;
+  const phase=fromSunrise<=720
+    ? fromSunrise/720*dayShare
+    : dayShare+(fromSunrise-720)/720*(1-dayShare);
+  const progress=(phase+elapsed)%1;
+  const minute=progress<=dayShare
+    ? progress/dayShare*720
+    : 720+(progress-dayShare)/(1-dayShare)*720;
+  return (360+minute)%1440;
 }
 function setWorldMinutes(minute,now=performance.now()){
   dayClock.minute=minute;
@@ -7575,7 +7662,7 @@ function serializeSettings(options=settings){
 }
 function bindSettings() {
   const panel=$('settings'), open=$('settings-open'), back=$('settings-back');
-  const names=Object.keys(settingBounds), toggles=['driftBlend','compass','music','effects','strobeFlash','debugMode','dayCycle','vrMode','anaglyph'];
+  const names=Object.keys(settingBounds), toggles=['driftBlend','compass','music','effects','strobeFlash','debugMode','dayCycle','shortNights','vrMode','anaglyph'];
   const saveLive=()=>{
     keep('costaSettings',serializeSettings({...settings,antialias:startedAA}));
     if(settings.dayCycle) keep('bklWorldMinute',String(worldMinutes()));
@@ -7587,10 +7674,11 @@ function bindSettings() {
     if(!settings.vrMode) xrStatus('');
     $('day-length-row').hidden=!settings.dayCycle;
     $('setting-dayLength').disabled=!settings.dayCycle;
+    $('short-nights-row').hidden=$('setting-shortNights').disabled=!settings.dayCycle;
   };
   paintToggles();
   for(const name of toggles) $('setting-'+name).onchange=event=>{
-    const minute=name==='dayCycle'?worldMinutes():null;
+    const minute=name==='dayCycle' || name==='shortNights'?worldMinutes():null;
     setSetting(name,event.target.checked);
     if(name==='dayCycle'){
       if(settings.dayCycle) setWorldMinutes(minute);
@@ -7598,6 +7686,7 @@ function bindSettings() {
       paintToggles();
       paint('sunTime');
     }
+    if(name==='shortNights') setWorldMinutes(minute);
     if(name==='vrMode' || name==='anaglyph') paintToggles();
     if(name==='music'||name==='effects') applyAudioChannels();
     if(name==='debugMode'){
@@ -7658,6 +7747,7 @@ function bindSettings() {
     else $('setting-plants').focus();
   };
   function close() {
+    keyboardUI.stop();
     panel.hidden=true;
     $('debug-settings').open=false;
     $('g').classList.remove('settings-open');
@@ -9841,7 +9931,7 @@ function makeIslandSpeaker(site,playing){
 function drawIslandSpeaker(pass,x,z){
   if(!expandedWorld) return;
   const explorer=islandAudioActor(), playback=explorer?.islandPlayback;
-  const life=vim?.life??(menu?savedVimLife:diverLife)??savedVimLife;
+  const life=vim?.life??savedVimLife;
   const site=playback?.source??(!life?.claimed.has('speaker')
     ?{...ISLAND_SPEAKER,y:islandFooting(ISLAND_SPEAKER.x,ISLAND_SPEAKER.z)}:null);
   if(!site || !Number.isFinite(site.y) || hypot(x-site.x,z-site.z)>53) return;
@@ -10379,7 +10469,7 @@ function islandMusicTime(playback,fallback){
   return fallback;
 }
 function islandAudioActor(){
-  return vim??(diverActor.islandPlayback?diverActor:suspendedVim?.explorer);
+  return vim??suspendedVim?.explorer;
 }
 function paintIslandMusic(){
   const explorer=islandAudioActor();
@@ -12455,6 +12545,7 @@ const VIM_ACTIVITY_PROGRESS={
 };
 let savedVimBuilt,savedVimHearth=false;
 let diverLife=null;
+const diverFinds=new Set();
 const diverActor={life:null,time:0,view:{yaw:0,pitch:0},avatarPose:1,stalled:0,waterStall:0,
   seed:83297,fireUntil:0,landAction:null,flares:[]};
 let diverShoulder=false, diverCameraDistance=0, diveNoticeUntil=0;
@@ -14247,15 +14338,16 @@ function paintStationTerminal(force=false){
   }
 }
 
-function terminalKey(event,press){
+function terminalKey(event,press,control=null){
   if(!stationTerminalUI && !watchedStationTerminal) return false;
-  const {code}=event;
+  const code=control??boundAction(event,'terminal')??boundAction(event);
+  if(!press && diverTerminal.held && event.code===diverTerminal.fireKey) diverTerminal.held=0;
   if(code==='Escape' && press){
     event.preventDefault();
     closeStationTerminal();
     return true;
   }
-  if(code==='Tab' && press){
+  if(event.code==='Tab' && press){
     const focus=Array.from($('station-terminal').querySelectorAll('button,input,select,textarea,canvas[tabindex]'))
       .filter(e=>!e.closest('[hidden]'));
     if(event.shiftKey && document.activeElement===focus[0] || !event.shiftKey && document.activeElement===focus.at(-1)){
@@ -14267,13 +14359,13 @@ function terminalKey(event,press){
   const a=diverTerminal;
   if(!['snake','defense'].includes(a.app)) return true;
   const dir={ArrowUp:0,KeyW:0,ArrowRight:1,KeyD:1,ArrowDown:2,KeyS:2,ArrowLeft:3,KeyA:3}[code];
-  if(dir!==undefined || code==='Space'){
+  if(dir!==undefined || code==='TerminalFire'){
     event.preventDefault();
     if(dir!==undefined && press){
       if(a.app==='snake') terminalSnakeDirection(a,dir);
       else if(dir%2) a.cursor=clamp(a.cursor+(dir===1?1:-1),1,TERMINAL_W-2);
     }
-    if(code==='Space' && a.app==='defense') a.held=Number(press);
+    if(code==='TerminalFire' && a.app==='defense'){a.held=Number(press);a.fireKey=event.code;}
   }
   return true;
 }
@@ -14301,7 +14393,7 @@ function bindStationTerminal(){
   $('terminal-play').onclick=e=>{
     const key=e.target.closest('button')?.dataset.key;
     if(!key) return;
-    terminalKey({code:key,preventDefault(){}},true);
+    terminalKey({code:key,preventDefault(){}},true,key==='Space'?'TerminalFire':key);
     if(key==='Space'){
       const terminal=diverTerminal;
       setTimeout(()=>{terminal.held=0;},160);
@@ -15768,7 +15860,7 @@ function makeVimIslandObjects() {
     buffer:device.createBuffer({size:32,usage:BU.VERTEX|BU.COPY_DST}),
     paddle:uploadBlenderModel('vim_paddle',0,0,0,{animated:true})};
   return {
-    gear:VIM_KIT.map(place),built,raft,fire:makeVimFire(),house:makeVimHouse(),field:makeVimFieldScenery(),
+    diveFinds:makeDiveFinds(),gear:VIM_KIT.map(place),built,raft,fire:makeVimFire(),house:makeVimHouse(),field:makeVimFieldScenery(),
     recreation:makeVimRecreationProps(),
   };
 }
@@ -15778,12 +15870,18 @@ function drawVimIsland(r,x,y,z,shadow=false) {
   drawVimTent(r,x,z);
   drawIslandWorkshop(r,x,y,z,shadow);
   drawIslandSpeaker(r,x,z);
-  if(!shadow) drawVimField(r,x,y,z);
+  if(!shadow){
+    drawVimField(r,x,y,z);
+    if(!vim && !drift && !menu) for(const find of vimIslandObjects.diveFinds)
+      if(!diverFinds.has(find.id) && hypot(x-find.x,y-find.y,z-find.z)<42)
+        drawLakeMesh(r,find.mesh);
+  }
   for(const chest of vimIslandObjects.gear) if(chest.chest && hypot(x-chest.x,z-chest.z,y-chest.y)<48)
     drawLakeMesh(r,chest.mesh);
   if(life){
     for(const item of vimIslandObjects.gear){
       if(item.chest || !vimKitRemaining(life,item) || hypot(x-item.x,z-item.z,y-item.y)>=33) continue;
+      if(!vim && !drift && !diveUsableKit(item)) continue;
       if(item.float){
         if(shadow) continue;
         moveBlenderModel(item.mesh,[item.x,localSeaElevation(item.x,item.z,F[TIME])+.014,item.z],
@@ -19008,7 +19106,7 @@ function compactVimExportMesh(model){
 
 function vimExportGLB(model,texture){
   const {point,normal,joints,weights,uv,center,groups,minValue,maxValue}=model;
-  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.0.80'},scene:0,scenes:[{nodes:[0,1]}],
+  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.0.81'},scene:0,scenes:[{nodes:[0,1]}],
     nodes:[{name:'VIM',mesh:0,skin:0}],meshes:[],skins:[],accessors:[],bufferViews:[],buffers:[{}],
     materials:[],images:[],textures:[{source:0,sampler:0}],samplers:[{magFilter:9729,minFilter:9987,wrapS:33071,wrapT:33071}]};
   const chunks=[];
@@ -19161,7 +19259,7 @@ function sampleVimDebug(){
 }
 function vimDebugLogFile(){
   return new Blob([
-    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.0.80',dropped:vimDebugDropped})+'\n',
+    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.0.81',dropped:vimDebugDropped})+'\n',
     ...vimDebugLog.map(entry=>JSON.stringify(entry)+'\n'),
   ],{type:'text/plain'});
 }
@@ -19246,7 +19344,7 @@ function bindVimDebug(){
   for(const target of targets){
     const option=document.createElement('option');
     option.value=target.code;
-    const translate=()=>{option.textContent=target.key+' · '+tr(target.label);};
+    const translate=()=>{option.textContent=keyName(target.code)+' · '+tr(target.label);};
     staticTranslations.push(translate);
     translate();
     jump.append(option);
@@ -19986,11 +20084,10 @@ function solarShadowMatrix(m,L,cx,cy,cz,R,depth) {
 function aimSun(minutes,height,cx,cy,cz,coastal) {
   const L=sunDirection(minutes,height), m=UBS;
   solarShadowMatrix(m,L,cx,cy,cz,coastal?89:225,coastal?400:640);
-  for (let i = 0; i < 16; i++) { UBS[16 + i] = m[i]; UB[16 + i] = m[i]; }
-  for (let i = 0; i < 3; i++) { UB[48 + i] = UBS[48 + i] = L[i]; }
+  for (let i = 0; i < 16; i++) UBS[16 + i] = m[i];
+  for (let i = 0; i < 3; i++) UBS[48 + i] = L[i];
   UBS[32] = 0; UBS[33] = -20; UBS[34] = 0; UBS[35] = 0; UBS[58] = 1;
-  UB[SHADOW_OPTIONS+1]=Number(coastal);
-  Q.writeBuffer(uboS, 0, UBS);
+
 }
 
 // Compute the scalar field for the standalone browser build.
@@ -20175,6 +20272,7 @@ function paintTorchBadge(){
   if(localizedElements.get(torchBadge)!==label) setLocalized(torchBadge,label);
 }
 function toggleTorch(highBeam=false){
+  if(expandedWorld && !vim && !drift && !diverFinds.has('lamp')) return;
   if(highBeam){
     playerHighBeam=!playerHighBeam;
     diveLight=true;
@@ -20257,7 +20355,7 @@ Q.writeTexture({ texture: tMap }, Wd.gm, { bytesPerRow: 2048 }, [512, 512]);
 }
 const terrainIndexCount = T.ib.length;
 let shadowPlantDensity=-1, bakedSun='', pendingShadow='', shadowChangedAt=0;
-let renderedSun='', renderedShadowZone=-2, bakedShadowZone=-2, bakedHomeShadow='';
+let renderedSun='', shadowMinute=0, renderedShadowZone=-2, bakedShadowZone=-2, bakedHomeShadow='';
 let vimIslandObjects=null;
 let shadowCenter=[0,0,0];
 const coastalShadowCenters=[...Object.values(COAST),...VIM_ISLETS];
@@ -20277,20 +20375,16 @@ function changeShadowZone(zone) {
 }
 function updateSun(now=performance.now()) {
   const minutes=worldMinutes(now);
-  const shadowMinute=settings.dayCycle?round(minutes/15)*15:minutes;
-  const sunKey=shadowMinute+':'+settings.sunHeight;
-  if(renderedSun!==sunKey) {
-    renderedSun=sunKey;
-    aimSun(shadowMinute,settings.sunHeight,...shadowCenter,renderedShadowZone>=REGIONS.length);
-  }
+  shadowMinute=settings.dayCycle?round(minutes/15)*15:minutes;
+  renderedSun=shadowMinute+':'+settings.sunHeight;
   UB.set(starFrame(minutes),STAR_FRAME_UNIFORMS);
   const solar=sunDirection(minutes,settings.sunHeight);
   UB.set(solar,48);
   const direct=sstep(0,.18,solar[1])*(1-.47*sstep(225,345,abs(minutes-720)));
   const shade=mix(1,.24,max(weather.values[0]*.66,weather.values[1]));
   const color=SUN_COLORS[settings.sunColor].map(c=>c*direct*settings.sunStrength*shade/100);
-  // Shadows stay disabled while the map belongs to an older sun angle.
-  const mode=direct<.015 || settings.shadows==='off' || (bakedSun!==renderedSun || bakedShadowZone!==renderedShadowZone) ? 0 : settings.shadows==='hard' ? 1 : 2;
+  // Keep the last valid projection and depth map while a new sun angle is pending.
+  const mode=direct<.015 || settings.shadows==='off' || bakedShadowZone!==renderedShadowZone ? 0 : settings.shadows==='hard' ? 1 : 2;
   UB.set([...color,mode],68+FLARE_SLOTS*4);
   UB[66+FLARE_SLOTS*4]=sqrt(settings.sunStrength/100)*mix(.065,1,worldDaylight(minutes))*
     (1-.47*sstep(225,345,abs(minutes-720))*sstep(-.14,.07,solar[1]));
@@ -20309,6 +20403,10 @@ function bakeLakeShadows() {
   bakedSun=renderedSun;
   bakedShadowZone=renderedShadowZone;
   bakedHomeShadow=homeShadowKey();
+  const coastal=bakedShadowZone>=REGIONS.length;
+  aimSun(shadowMinute,settings.sunHeight,...shadowCenter,coastal);
+  UB.set(UBS.subarray(16,32),16);
+  UB[SHADOW_OPTIONS+1]=Number(coastal);
   UBS[60+FLARE_SLOTS*4] = shadowPlantDensity/100;
   Q.writeBuffer(uboS,0,UBS);
   const e=device.createCommandEncoder();
@@ -21041,7 +21139,7 @@ function render(eye=null,target=null,shared=null){
   m[57] = RAYS; m[58] = det; m[59] = diveLight ? (drift?.flares.length ? .32 : 1) : 0;
   const visibleFlareCount=setFlareLights(UB,F[TIME]);
   const pickup = $('flare-pickup');
-  pickup.hidden = Boolean(vim) || !refillStock && strobeCrateClaimed || !nearFlareCrate();
+  pickup.hidden = menu || Boolean(vim || drift) || !refillStock && strobeCrateClaimed || !nearFlareCrate();
   UB[64+FLARE_SLOTS*4]=settings.contrast/100;
   const shotTime=drift ? drift.time-drift.shot*DRIFT_SECONDS : 0;
   UB[65+FLARE_SLOTS*4]=!target && settings.driftBlend && drift && driftHistoryShot===drift.shot-1
@@ -21608,23 +21706,209 @@ function frame(now,xrFrame){
 }
 
 // ---------------------------------------------------------------- input
-const key = (e, v) => {
-  switch (e.code) {
+
+// Keyboard actions are stored by physical key, independently of translated labels.
+const gameplayBindings=[
+  ['KeyW','Vorwärts'],['KeyS','Rückwärts'],['KeyA','Nach links'],['KeyD','Nach rechts'],
+  ['Space','Auftauchen oder springen'],['KeyQ','Abtauchen (Steuerung)'],
+  ['ShiftLeft','Schneller bewegen',['ShiftLeft','ShiftRight']],
+  ['KeyE','Tauchlampe umschalten'],['TorchHigh','Normallicht / Fernlicht',['Shift+KeyE']],
+  ['KeyF','Fackel werfen'],['HoldFlare','Fackel halten / ablegen',['Shift+KeyF']],
+  ['KeyR','Fackelvorräte auffüllen'],['KeyG','Interagieren'],['KeyI','Inventar öffnen / schließen'],
+  ['KeyV','Kameraperspektive wechseln'],['KeyN','Karte öffnen / schließen'],
+  ['KeyP','VIM pausieren / fortsetzen'],['Escape','Zurück / Pause / Modus beenden'],
+  ['F1','Hilfe öffnen oder schließen'],['KeyM','Ton umschalten'],['KeyH','Leistungsanzeige'],
+];
+const terminalBindings=[
+  ['ArrowUp','Terminal · nach oben'],['ArrowDown','Terminal · nach unten'],
+  ['ArrowLeft','Terminal · nach links'],['ArrowRight','Terminal · nach rechts'],
+  ['TerminalFire','Terminal · Impuls',['Space']],
+];
+const jumpBindings=diveJumpDestinations().map((jump,index)=>[jump.code,jump.label,[jump.code],index<6?index+1:0]);
+const bindingGroups=[
+  ['Spiel','game',gameplayBindings],['Stationsterminal','terminal',terminalBindings],
+  ['Zielsprünge','game',jumpBindings],
+];
+const bindingDefaults=Object.fromEntries(bindingGroups.flatMap(([,scope,rows])=>
+  rows.map(([id,label,keys=[id]])=>[id,{scope,label,keys}])));
+const gameBindings=Object.fromEntries(Object.entries(bindingDefaults).map(([id,{keys}])=>[id,keys]));
+const bindingIndexes={game:new Map(),terminal:new Map()};
+const heldKeys=new Map();
+let bindingCapture=null;
+const MODIFIER_CODE=/^(?:Shift|Control|Alt|Meta)(?:Left|Right)$/;
+function physicalBinding(event){
+  const code=event.code;
+  if(!code || code==='Unidentified' || event.isComposing) return null;
+  if(MODIFIER_CODE.test(code)) return code;
+  const modifiers=[event.ctrlKey?'Ctrl':'',event.altKey?'Alt':'',event.shiftKey?'Shift':'',event.metaKey?'Meta':''].filter(Boolean);
+  return [...modifiers,code].join('+');
+}
+function boundAction(event,scope='game'){
+  const index=bindingIndexes[scope], binding=physicalBinding(event);
+  const action=index.get(binding);
+  if(action || scope!=='game' || !binding?.includes('+')) return action;
+  const movement=index.get(event.code);
+  const sprinting=[...heldKeys.values()].includes('ShiftLeft');
+  if(sprinting && movementActions.has(movement)) return movement;
+}
+const movementActions=new Set(['KeyW','KeyS','KeyA','KeyD','Space','KeyQ','ShiftLeft']);
+function bindingName(binding){
+  const friendly={ShiftLeft:'Umschalt',ShiftRight:'Umschalt rechts',ControlLeft:'Strg',ControlRight:'Strg rechts',
+    AltLeft:'Alt',AltRight:'Alt rechts',MetaLeft:'Meta',MetaRight:'Meta rechts',Space:'Leertaste',Escape:'Esc',
+    ArrowUp:'↑',ArrowDown:'↓',ArrowLeft:'←',ArrowRight:'→',Shift:'Umschalt',Ctrl:'Strg',Enter:'Enter',
+    Backspace:'Rücktaste',NumpadAdd:'Num +',NumpadSubtract:'Num −',NumpadMultiply:'Num ×',NumpadDivide:'Num ÷',
+    Minus:'−',Equal:'=',BracketLeft:'[',BracketRight:']',Semicolon:';',Quote:"'",Backquote:'`',Backslash:'\\',
+    IntlBackslash:'<>',Comma:',',Period:'.',Slash:'/'};
+  return binding.split('+').map(part=>tr(friendly[part]??part.replace(/^Key|^Digit/,'').replace(/^Numpad/,'Num '))).join(' + ');
+}
+function keyName(id){
+  return bindingName(gameBindings[id]?.[0]??id);
+}
+function editBinding(id,binding){
+  const scope=bindingDefaults[id].scope;
+  const existing=bindingIndexes[scope].get(binding);
+  if(existing && existing!==id) return existing;
+  gameBindings[id]=[binding];
+  reindexBindings();
+  return null;
+}
+function reindexBindings(){
+  for(const index of Object.values(bindingIndexes)) index.clear();
+  for(const [id,bindings] of Object.entries(gameBindings))
+    for(const key of bindings) bindingIndexes[bindingDefaults[id].scope].set(key,id);
+}
+reindexBindings();
+try{
+  const stored=JSON.parse(localStorage.bklKeyboard??'null');
+  const candidates=Object.fromEntries(Object.entries(bindingDefaults).map(([id,{keys}])=>{
+    const assigned=stored?.[id];
+    const valid=typeof assigned==='string' && /^(?:(?:Ctrl|Alt|Shift|Meta)\+)*[A-Za-z][A-Za-z0-9]{0,31}$/.test(assigned);
+    return [id,valid?[assigned]:keys];
+  }));
+  for(const scope of Object.keys(bindingIndexes)){
+    const keys=Object.entries(candidates).filter(([id])=>bindingDefaults[id].scope===scope).flatMap(([,keys])=>keys);
+    if(new Set(keys).size===keys.length)
+      for(const [id,keys] of Object.entries(candidates)) if(bindingDefaults[id].scope===scope) gameBindings[id]=keys;
+  }
+  reindexBindings();
+}catch{}
+function paintBindingHints(){
+  for(const label of document.querySelectorAll('[data-binding]'))
+    label.textContent=label.dataset.binding.split(' ').map(keyName).join(' · ');
+  for(const hint of document.querySelectorAll('[data-shortcut]')){
+    const value=gameBindings[hint.dataset.shortcut][0].replace(/Key|Digit/g,'')
+      .replace(/Shift(?:Left|Right)/g,'Shift').replace(/Control(?:Left|Right)/g,'Control').replace(/^Ctrl\+/,'Control+');
+    hint.setAttribute('aria-keyshortcuts',value);
+  }
+  for(const option of $('vim-debug-destination').options){
+    const target=jumpBindings.find(([id])=>id===option.value);
+    if(target) option.textContent=keyName(target[0])+' · '+tr(target[1]);
+  }
+}
+function bindKeyboardOptions(){
+  const panel=$('keyboard-options'), list=$('keyboard-list'), status=$('keyboard-status'), cancel=$('keyboard-cancel');
+  const buttons=new Map();
+  for(const [group,,rows] of bindingGroups){
+    const section=document.createElement('section'), heading=document.createElement('h3');
+    heading.textContent=tr(group);section.append(heading);
+    staticTranslations.push(()=>{heading.textContent=tr(group);});
+    for(const [id,label,,number] of rows){
+      const row=document.createElement('div'), caption=document.createElement('span'), button=document.createElement('button');
+      const title=()=>tr(label)+(number?' '+number:'');
+      caption.textContent=title();
+      button.type='button';
+      button.onclick=()=>{
+        release();
+        bindingCapture=id;
+        cancel.hidden=false;
+        setLocalized(status,'Neue Taste drücken.');
+        paint();
+      };
+      staticTranslations.push(()=>{caption.textContent=title();});
+      buttons.set(id,{button,title});
+      row.append(caption,button);section.append(row);
+    }
+    list.append(section);
+  }
+  function paint(){
+    for(const [id,{button,title}] of buttons){
+      const waiting=id===bindingCapture, primary=gameBindings[id].map(bindingName).join(' / ');
+      button.textContent=waiting?'…':primary;
+      button.setAttribute('aria-label',title()+' · '+primary);
+      button.setAttribute('aria-pressed',String(waiting));
+    }
+    paintBindingHints();
+  }
+  function stop(keepStatus=false){
+    bindingCapture=null;
+    cancel.hidden=true;
+    if(!keepStatus) setLocalized(status,'');
+    paint();
+  }
+  cancel.onclick=()=>stop();
+  panel.addEventListener('toggle',()=>{if(!panel.open) stop();});
+  $('keyboard-reset').onclick=()=>{
+    for(const [id,{keys}] of Object.entries(bindingDefaults)) gameBindings[id]=keys;
+    reindexBindings();
+    keep('bklKeyboard','{}');
+    stop();
+  };
+  staticTranslations.push(paint);
+  paint();
+  return {
+    stop,
+    receive(event){
+      if(!bindingCapture) return false;
+      // Tab keeps its native focus behavior so the cancel button remains reachable.
+      if(event.code==='Tab'){stop();return false;}
+      event.preventDefault();
+      if(event.repeat) return true;
+      const key=physicalBinding(event);
+      if(!key) return true;
+      if(MODIFIER_CODE.test(key)) return true;
+      return assign(key);
+    },
+    release(event){
+      if(!bindingCapture || !MODIFIER_CODE.test(event.code)) return false;
+      event.preventDefault();
+      return assign(event.code);
+    },
+  };
+  function assign(key){
+    const collision=editBinding(bindingCapture,key);
+    if(collision){
+      const entry=buttons.get(collision);
+      const copy=tr('Taste bereits belegt')+' · '+entry.title();
+      localizedElements.delete(status);
+      status.textContent=copy;
+      return true;
+    }
+    keep('bklKeyboard',JSON.stringify(Object.fromEntries(Object.keys(gameBindings)
+      .filter(id=>gameBindings[id]!==bindingDefaults[id].keys).map(id=>[id,gameBindings[id][0]]))));
+    setLocalized(status,'Tastenbelegung gespeichert.');
+    stop(true);
+    return true;
+  }
+}
+
+const key = (e,v,code) => {
+  switch (code) {
     case 'KeyW': kf = v; break; case 'KeyS': kb = v; break; case 'KeyA': kl = v; break; case 'KeyD': kr = v; break;
-    case 'Space': if(v && !e.repeat) launchPlayerJump(); ku = v; break; case 'KeyQ': kd = v; break; case 'ShiftLeft': case 'ShiftRight': ks = v; break;
+    case 'Space': if(v && !e.repeat) launchPlayerJump(); ku = v; break; case 'KeyQ': kd = v; break; case 'ShiftLeft': ks = v; break;
     default: if (v && !e.repeat) {
-      if (e.code === 'KeyH') { hud = !hud; hTot = 0; hPer = 1e9; info.textContent = ''; }
-      else if (e.code === 'KeyM') mute();
-      else if (e.code === 'KeyE') toggleTorch(e.shiftKey);
-      else if (e.code === 'KeyV' && expandedWorld) toggleDiverView();
-      else if (e.code === 'KeyF' && expandedWorld) {if(e.shiftKey) toggleDiverFlare();else throwFlare();}
-      else if (e.code === 'KeyR' && expandedWorld) refillFlares();
-      else if (e.code === 'KeyG' && expandedWorld) diveInteract();
-      else if (e.code === 'Escape') ui(true);
+      if (code === 'KeyH') { hud = !hud; hTot = 0; hPer = 1e9; info.textContent = ''; }
+      else if (code === 'KeyM') mute();
+      else if (code === 'KeyE' || code==='TorchHigh') toggleTorch(code==='TorchHigh');
+      else if (code === 'KeyV' && expandedWorld) toggleDiverView();
+      else if (code === 'KeyF' && expandedWorld) throwFlare();
+      else if (code === 'HoldFlare' && expandedWorld) toggleDiverFlare();
+      else if (code === 'KeyR' && expandedWorld) refillFlares();
+      else if (code === 'KeyG' && expandedWorld) diveInteract();
+      else if (code === 'Escape') ui(true);
       else {
-        const jump=diveJumpDestinations().find(site=>site.code===e.code);
+        const jump=diveJumpDestinations().find(site=>sitcode===code);
         if(jump){
-          if(e.code==='KeyJ') F[VX]=F[VY]=F[VZ]=0;
+          if(code==='KeyJ') F[VX]=F[VY]=F[VZ]=0;
           lookAt(...jump.pose);
           resetPlayerAirlock(F[CX],F[CY],F[CZ]);
         }
@@ -21634,18 +21918,23 @@ const key = (e, v) => {
 };
 // The pause menu handles its own Escape before forwarding gameplay input.
 addEventListener('keydown', (e) => {
-  if(xrRun && e.code==='Escape'){
+  if(keyboardUI.receive(e)) return;
+  const code=boundAction(e);
+  if(e.defaultPrevented) return;
+  const typing=e.target?.matches?.('input, select, textarea, [contenteditable=true]');
+  if(typing && e.code!=='Escape' && ['Escape','F1','KeyI','KeyN','KeyP','KeyV','KeyM','KeyH'].includes(code)) return;
+  if(xrRun && code==='Escape'){
     e.preventDefault();
     if(!e.repeat) xrRun.session.end().catch(()=>{});
     return;
   }
   if(terminalKey(e,true)) return;
   const guide=vim?$('vim-help'):gameHelp;
-  if(!dead && !inventoryOpen && !mapOpen && (e.code==='F1' || e.code==='Escape' && guide.open)){
+  if(!dead && !inventoryOpen && !mapOpen && (code==='F1' || code==='Escape' && guide.open)){
     e.preventDefault();
     if(!e.repeat){
       if(vimMenuCompact && vim) setVimCompact(false);
-      guide.open=e.code==='F1' && !guide.open;
+      guide.open=code==='F1' && !guide.open;
       guide.querySelector('summary').focus();
       if(!vim && guide.open) openGameHelp();
     }
@@ -21653,72 +21942,80 @@ addEventListener('keydown', (e) => {
   }
   if(!vim && gameHelp.open && !menu && !drift) return;
   if(vim && !dead) {
-    if(settings.debugMode && !e.altKey && !e.ctrlKey && !e.metaKey && !e.target?.matches?.('input, select, textarea')){
-      const jump=diveJumpDestinations().find(site=>site.code===e.code);
+    if(settings.debugMode && !e.target?.matches?.('input, select, textarea')){
+      const jump=diveJumpDestinations().find(site=>sitcode===code);
       if(jump) {
         e.preventDefault();
         if(!e.repeat) jumpVimDebug(jump);
         return;
       }
     }
-    if(e.code==='Escape') { e.preventDefault();if(!e.repeat) stopVim(); }
-    if(e.code==='KeyP') { e.preventDefault();if(!e.repeat) pauseVim(); }
-    if(e.code==='KeyV') { e.preventDefault();if(!e.repeat) toggleVimView(); }
-    if(e.code==='KeyM' && !e.repeat) mute();
-    if(['KeyN','KeyI','F2','F3','F4','F5'].includes(e.code)) e.preventDefault();
+    if(code==='Escape') { e.preventDefault();if(!e.repeat) stopVim(); }
+    if(code==='KeyP') { e.preventDefault();if(!e.repeat) pauseVim(); }
+    if(code==='KeyV') { e.preventDefault();if(!e.repeat) toggleVimView(); }
+    if(code==='KeyM' && !e.repeat) mute();
+    if(['KeyN','KeyI','F2','F3','F4','F5'].includes(code)) e.preventDefault();
     return;
   }
   if(drift && !dead) {
-    if(e.code==='Escape') {e.preventDefault();if(!e.repeat) stopDrift();}
-    if(e.code==='KeyM' && !e.repeat) mute();
+    if(code==='Escape') {e.preventDefault();if(!e.repeat) stopDrift();}
+    if(code==='KeyM' && !e.repeat) mute();
     return;
   }
   if(mapOpen){
-    if(e.code==='Escape' || e.code==='KeyN' && !['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)){
+    if(code==='Escape' || code==='KeyN' && !['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)){
       e.preventDefault();
       if(!e.repeat) closeWorldMap();
     }
     return;
   }
-  if(!dead && !inventoryOpen && (!menu || settingsUI.panel.hidden) && e.code==='KeyN'){
+  if(!dead && !inventoryOpen && (!menu || settingsUI.panel.hidden) && code==='KeyN'){
     e.preventDefault();
     if(!e.repeat) openWorldMap();
     return;
   }
-  if (expandedWorld && !dead && (inventoryOpen || !menu) && e.code === 'KeyI') {
+  if (expandedWorld && !dead && (inventoryOpen || !menu) && code === 'KeyI') {
     e.preventDefault();
     if (!e.repeat) inventoryOpen ? resumeFromInventory() : openInventory();
     return;
   }
-  if (inventoryOpen && e.code === 'Escape') {
+  if (inventoryOpen && code === 'Escape') {
     e.preventDefault();
     if (!e.repeat) { inventoryOpen=false; ui(true); menuOpenedAt=performance.now(); }
     return;
   }
-  if (menu && !dead && !settingsUI.panel.hidden && e.code==='Escape') {
+  if (menu && !dead && !settingsUI.panel.hidden && code==='Escape') {
     e.preventDefault();
     if(!e.repeat) settingsUI.close();
     return;
   }
-  if ((menu || dead) && e.code === 'Escape' && desktop) {
+  if ((menu || dead) && code === 'Escape' && desktop) {
     e.preventDefault();
     // The Escape that frees the pointer must not also open the quit prompt.
     if (!e.repeat && performance.now() - menuOpenedAt >= 180) window.costaDesktop?.requestQuit();
     return;
   }
-  if (menu && e.code !== 'KeyH' && e.code !== 'KeyM') return;
-  if (!menu && (e.code==='Space'|| e.code==='F5')) e.preventDefault();
+  if (!code || menu && code!=='KeyH' && code!=='KeyM') return;
+  if(e.target?.matches?.('input, select, textarea, button, [contenteditable=true]')) return;
+  if(!menu) e.preventDefault();
+  if(movementActions.has(code)) heldKeys.set(e.code,code);
   if (!menu) sound();
-  key(e, 1);
+  key(e,1,code);
 });
-addEventListener('keyup', (e) => {if(!terminalKey(e,false)) key(e,0);});
+addEventListener('keyup', (e) => {
+  if(keyboardUI.release(e)) return;
+  if(terminalKey(e,false)) return;
+  const code=heldKeys.get(e.code);
+  heldKeys.delete(e.code);
+  if(code && ![...heldKeys.values()].includes(code)) key(e,0,code);
+});
 $('station-action').onclick=()=>{
   if(!menu && !vim && !drift && !mapOpen && !inventoryOpen) usePlayerAirlock();
 };
 $('coast-action').onclick=()=>{
   if(!menu && !vim && !drift && !mapOpen && !inventoryOpen) usePlayerCoast();
 };
-const release = () => { kf = kb = kl = kr = ku = kd = ks = 0; tId = -1; tN = 0; };
+const release = () => { heldKeys.clear(); kf = kb = kl = kr = ku = kd = ks = 0; tId = -1; tN = 0; };
 const capture = () => {
   sound();
   const lock = canvas.requestPointerLock({ unadjustedMovement: true });
@@ -21747,6 +22044,7 @@ for (const n of ['touchstart', 'touchmove', 'touchend', 'touchcancel']) canvas.a
 let menu = true, inventoryOpen = false;
 const settingsUI = bindSettings();
 bindVimDebug();
+const keyboardUI=bindKeyboardOptions();
 let menuOpenedAt = -Infinity;
 if (desktop) setLocalized($('escape-hint'),'Menü / Beenden');
 const fullscreen=$('browser-fullscreen');
@@ -22100,22 +22398,30 @@ document.addEventListener('keydown',sound);
 
 const FLARE_LIFE = 75;
 const FLARE_BOX = [239.3, -33.6, -48.2];
-const flareStock = [8,6,6,START_STROBES,START_STROBES];
+const flareStock = [0,0,0,0,0];
 let strobeCrateClaimed=false;
 function strobeCount(value){
   return Number.isInteger(value)?clamp(value,0,100):START_STROBES;
 }
-try {
-  const stored=JSON.parse(localStorage.costaStrobes??'null');
-  flareStock[3]=strobeCount(stored?.stock?.[0]);
-  flareStock[4]=strobeCount(stored?.stock?.[1]);
-  strobeCrateClaimed=stored?.crate===true;
-} catch {}
 function storeDiverStrobes(){
-  keep('costaStrobes',JSON.stringify({stock:flareStock.slice(3),crate:strobeCrateClaimed}));
+  keep('bklDiverFlares',JSON.stringify({stock:flareStock,crate:strobeCrateClaimed,refill:refillStock}));
 }
 const flareChoices = Array.from(document.querySelectorAll('input[name="flare-color"]'));
 let selectedFlare = 0, refillStock = 6;
+try{
+  const stored=JSON.parse(localStorage.bklDiverFlares??'null');
+  const old=JSON.parse(localStorage.costaStrobes??'null');
+  const lootSaved=JSON.parse(localStorage.costaFoundItems??'null');
+  if(stored?.stock?.length===5){
+    stored.stock.forEach((value,color)=>{if(Number.isInteger(value)) flareStock[color]=clamp(value,0,100);});
+    strobeCrateClaimed=stored.crate===true;
+    refillStock=stored.refill===0?0:6;
+  }else if(old?.crate || lootSaved?.flarePackOpened || diverLife?.claimed.has('strobe-kit')){
+    flareStock.splice(0,5,2,2,2,Number(old?.stock?.[0])||0,Number(old?.stock?.[1])||0);
+    strobeCrateClaimed=old?.crate===true;
+    refillStock=strobeCrateClaimed?0:6;
+  }
+}catch{}
 const BUBBLES_PER_FLARE = 8;
 const flareBubbles = new Float32Array(FLARE_SLOTS * BUBBLES_PER_FLARE * 8);
 const flareBubbleBuffer = expandedWorld ? device.createBuffer({size:flareBubbles.byteLength,usage:BU.VERTEX|BU.COPY_DST}) : null;
@@ -22175,7 +22481,18 @@ const flareModel=expandedWorld?makeFlareModel():null;
 const flareCrate=expandedWorld ? uploadBlenderModel('crate',...FLARE_BOX) : null;
 
 function refreshInventory() {
-  flareStock.forEach((count,color)=>{ $('flare-count-'+color).textContent=String(count); });
+  const held=activeFlares.some(flare=>flare.held);
+  const first=flareStock.findIndex(count=>count>0);
+  const field=$('flare-colors');
+  field.hidden=first<0 && !held;
+  $('flare-throw').hidden=first<0 && !held;
+  if(first>=0 && !flareStock[selectedFlare]) selectedFlare=first;
+  flareStock.forEach((count,color)=>{
+    $('flare-count-'+color).textContent=String(count);
+    const choice=flareChoices[color];
+    choice.closest('label').hidden=count===0;
+    choice.checked=color===selectedFlare;
+  });
   $('flare-throw').disabled = !activeFlares.some(flare=>flare.held) &&
     (flareStock[selectedFlare]===0 || activeFlares.length===FLARE_SLOTS);
   if(inventoryOpen) refreshDiveKit();
@@ -22188,14 +22505,14 @@ function nearFlareCrate() {
   return hypot(F[CX]-FLARE_BOX[0], F[CY]-FLARE_BOX[1], F[CZ]-FLARE_BOX[2]) < 4.1;
 }
 function refillFlares() {
-  if ((!refillStock && strobeCrateClaimed) || !nearFlareCrate()) return;
+  if (menu&&!inventoryOpen || vim || drift || (!refillStock && strobeCrateClaimed) || !nearFlareCrate()) return;
   if(refillStock) for(let i=0;i<3;i++) flareStock[i]+=2;
   if(!strobeCrateClaimed){
     for(let i=3;i<flareStock.length;i++) flareStock[i]=min(100,flareStock[i]+2);
     strobeCrateClaimed=true;
-    storeDiverStrobes();
-  }
+    }
   refillStock = 0;
+  storeDiverStrobes();
   refreshInventory();
 }
 function diverForward(){
@@ -22221,6 +22538,7 @@ function toggleDiverFlare(){
     positionDiverFlare(flare);
     activeFlares.push(flare);
     flareStock[selectedFlare]--;
+    storeDiverStrobes();
     diverMessage('Fackel halten');
   }
   refreshInventory();
@@ -22238,7 +22556,7 @@ function throwFlare() {
       color:selectedFlare>=3?WHITE_STROBE+selectedFlare-3:selectedFlare,
     });
     flareStock[selectedFlare]--;
-    if(selectedFlare>=3) storeDiverStrobes();
+    storeDiverStrobes();
   }
   refreshInventory();
   return true;
@@ -22733,12 +23051,99 @@ const SAVE_FORMAT='beyond-the-kelp-line';
 const SAVE_FILE_LIMIT=1024*1024;
 
 // Dive-mode inputs feed the same inventory, garment, building and terrain rules as VIM.
+function diveFindDefinitions(){
+  return [
+    {id:'lamp',label:'Tauchlampe',y:-1.02,x:9.3,z:6.4,water:true},
+    {id:'hut',label:'Bauplan für die Treibholzhütte',site:VIM_HOME,x:389.3,z:-295.04},
+    {id:'fire-kit',label:'Feuerzeug',site:VIM_HOME,x:393.0,z:-295.34},
+    {id:'tent-kit',label:'Kompaktes Zelt',site:VIM_ATOLL,x:-139,z:-246},
+    {id:'shelter',label:'Bauplan für die Werkstatthütte',site:VIM_ISLETS[0],x:376.1,z:202.7},
+    ...['Werkstatt · Westflügel','Werkstatt · Ostflügel','Werkstatt · Nordflügel'].map((label,index)=>{
+      const site=[VIM_ATOLL,VIM_ISLETS[1],VIM_ISLETS[2]][index];
+      const [x,z]=site===VIM_ATOLL?[-148,-252]:[site.x+3.9,site.z-3.6];
+      return {id:'wing-'+index,label,blueprint:true,site,x,z};
+    }),
+    ...VIM_ROOMS.slice(1).map((room,index)=>{
+      const site=[...VIM_ISLETS,VIM_ATOLL][index%4], side=index<4?-1:1;
+      const [x,z]=site===VIM_ATOLL?[-141+side*5,-251+side*3]:[site.x+side*7.4,site.z-side*6.3];
+      return {id:room.id,label:room.name,blueprint:true,site,x,z};
+    }),
+  ];
+}
+function makeDiveFinds(){
+  const occupied=[];
+  return diveFindDefinitions().flatMap(def=>{
+    let {x,y,z}=def;
+    if(!def.water){
+      const candidates=[];
+      for(let radius=0;radius<=32;radius+=1.25){
+        for(let direction=0;direction<12;direction++){
+          const angle=direction*TAU/12;
+          candidates.push([x+radius*cos(angle),z+radius*sin(angle)]);
+        }
+      }
+      const point=candidates.find(([px,pz])=>{
+        if(vimLandSite(px,pz)!==def.site || blocksIslandWalk(px,pz) ||
+          occupied.some(([ox,oz])=>hypot(px-ox,pz-oz)<3.5)) return false;
+        const floor=landFooting(px,pz);
+        return floor>.9 && [[.4,0],[-.4,0],[0,.4],[0,-.4]].every(([dx,dz])=>
+          abs(landFooting(px+dx,pz+dz)-floor)<.23 && !blocksIslandWalk(px+dx,pz+dz));
+      });
+      if(!point) return [];
+      [x,z]=point;
+      y=landFooting(x,z)+.022;
+    }
+    occupied.push([x,z]);
+    const m=new LakeMesh();
+    if(def.id==='lamp'){
+      m.box(x,y,z,.16,.14,.42,RGB(.09,.23,.30),58);
+      m.box(x,y,z-.23,.22,.19,.09,RGB(.76,.94,.91),55);
+      m.box(x,y*.5,z+.152,.018,-y,.018,RGB(.26,.24,.15),58);
+      m.ball(x,0,z+.152,.16,.115,.16,RGB(.79,.46,.095),58,0,0,6,12);
+    }else if(def.id==='tent-kit'){
+      m.box(x,y+.13,z,.58,.25,.28,RGB(.13,.28,.19),58);
+      for(const side of [-1,1]) m.box(x+side*.18,y+.14,z,.061,.27,.31,RGB(.55,.48,.31),58);
+    }else if(def.id==='fire-kit'){
+      m.box(x,y+.035,z,.23,.065,.15,RGB(.62,.18,.095),58);
+      m.box(x+.092,y+.036,z,.06,.073,.154,RGB(.64,.66,.63),55);
+    }else{
+      m.box(x,y+.045,z,.48,.088,.32,RGB(.34,.28,.19),58);
+      m.box(x,y+.094,z,.43,.013,.275,RGB(.33,.66,.79),58);
+      for(let i=0;i<3;i++) m.box(x,y+.103,z-.073+i*.068,.34,.006,.015,RGB(.66,.85,.89),58);
+    }
+    const {label}=def;
+    return [{...def,x,y,z,label,mesh:m.upload()}];
+  });
+}
+function diveUsableKit(item){
+  return !['disc-foamline','disc-basalt',VIM_DISCO_ID,VIM_FOG_ID].includes(item.id);
+}
 function storeDiverLife(){
   if(!diverLife) return;
-  keep('bklDiverLife',JSON.stringify(snapshotVimLife(diverLife)));
+  keep('bklDiverLife',JSON.stringify(snapshotDiverLife()));
+}
+function snapshotDiverLife(){
+  return {...snapshotVimLife(diverLife),diveFinds:[...diverFinds]};
 }
 function setDiverLife(data){
   diverLife=normalizeVimLife(data);
+  // Preserve discoveries implicit in construction from an older save.
+  const saved=Array.isArray(data?.diveFinds)?data.diveFinds:[];
+  diverFinds.clear();
+  for(const find of diveFindDefinitions()){
+    if(saved.includes(find.id) || find.id==='hut' && diverLife.built.has('hut') ||
+      find.blueprint && diverLife.rooms.has(find.id) || find.id==='tent-kit' && diverLife.campTent)
+      diverFinds.add(find.id);
+  }
+  const workshops=Object.values(diverLife.workshop.shelters);
+  if(workshops.length) diverFinds.add('shelter');
+  for(let i=0;i<ISLAND_WINGS.length;i++) if(workshops.some(house=>house.wings & 1<<i)) diverFinds.add('wing-'+i);
+  for(const item of VIM_KIT) if(!diveUsableKit(item)) diverLife.gear.delete(item.id);
+  delete diverLife.workshop.speaker;
+  for(const stash of Object.values(diverLife.chests)){
+    delete stash.speaker;
+    for(const item of VIM_KIT) if(!diveUsableKit(item)) delete stash['kit:'+item.id];
+  }
   diverActor.life=diverLife;
   diverGathered.clear();
 }
@@ -22759,7 +23164,12 @@ function nearbyDiveKit(){
     if(distance<radius && (walking || densityDistance(mix(x,px,.48),mix(y,py,.48),mix(z,pz,.48))<-.06))
       options.push({kind,entry,label,distance});
   };
+  for(const find of vimIslandObjects.diveFinds){
+    if(diverFinds.has(find.id) || Boolean(find.water)===walking) continue;
+    offer('discovery',find,find.x,find.z,find.y+(find.water?0:.12),2.1,find.label);
+  }
   for(const item of vimIslandObjects.gear){
+    if(!diveUsableKit(item)) continue;
     const alreadyOpened=item.chest && diverLife.chests[item.chest];
     if(hypot(x-item.x,z-item.z)>=2.65 || (!alreadyOpened && !vimKitRemaining(diverLife,item)) ||
       (!item.float && Boolean(item.water)===walking)) continue;
@@ -22767,10 +23177,6 @@ function nearbyDiveKit(){
       item.chest?2.6:2.1,item.chest?'Truhe öffnen':item.label);
   }
   if(walking){
-    if(!diverLife.claimed.has('speaker') && hypot(x-ISLAND_SPEAKER.x,z-ISLAND_SPEAKER.z)<2.1){
-      const {x,z}=ISLAND_SPEAKER;
-      offer('speaker',null,x,z,landFooting(x,z)+.35,2.1,ISLAND_MUSIC_LOG[0]);
-    }
     for(const patch of VIM_MATERIAL_PATCHES) if(hypot(x-patch.x,z-patch.z)<2.4 && (diverGathered.get(patch.id)??0)<=F[TIME])
       offer('material',patch,patch.x,patch.z,landFooting(patch.x,patch.z)+.18,2.4,
         patch.kind==='wood'?'Treibholz sammeln':'Pflanzenfasern sammeln');
@@ -22788,15 +23194,15 @@ function takeDiveKit(){
   if(!target) return false;
   const {kind,entry}=target, life=diverLife;
   let acquired=false;
-  if(kind==='kit'){
+  if(kind==='discovery'){
+    diverFinds.add(entry.id);
+    acquired=true;
+  } else if(kind==='kit'){
     acquired=Boolean(entry.chest && life.chests[entry.chest]) || vimCollectKit(diverActor,entry);
     if(acquired && entry.id==='strobe-kit'){
       for(let i=0;i<5;i++) flareStock[i]=min(100,flareStock[i]+(i<3?1:2));
       storeDiverStrobes();
     }
-  } else if(kind==='speaker'){
-    acquired=Boolean(vimPackAdd(life,'speaker'));
-    if(acquired) life.claimed.add('speaker');
   } else if(kind==='harvest'){
     acquired=Boolean(vimPackAdd(life,'food:'+entry.kind,entry.kind==='fruit'?2:3));
     if(acquired) entry.regrow=VIM_SEED_TYPES[entry.kind].produce;
@@ -22809,13 +23215,13 @@ function takeDiveKit(){
     storeDiverLife();
     if(entry?.chest && !inventoryOpen && !xrRun) openInventory();
     if(inventoryOpen) refreshInventory();
-    diverMessage(entry?.chest?'Kleidung':kind==='kit'?entry.label:'Gesammelt');
+    diverMessage(entry?.chest?'Kleidung':kind==='kit'||kind==='discovery'?entry.label:'Gesammelt');
   } else diverMessage('Vorrat zu klein oder Inventar voll.');
   return true;
 }
 function diveInteract(){
   if(menu || vim || drift) return;
-  if(!usePlayerAirlock() && !usePlayerCoast() && !takeDiveKit()) takeLoot();
+  if(!usePlayerAirlock() && !usePlayerCoast() && !takeDiveKit() && !takeLoot()) refillFlares();
 }
 function nearbyDiveChest(){
   if(!diverLand()) return null;
@@ -22836,7 +23242,10 @@ function equipDiveGarment(slot,index){
 }
 function divePlanChoices(x,z){
   const plans=[], rooms=currentVimRooms(), life=diverLife;
-  const add=(kind,id,label,wood,cord,point,entry,done=false)=>plans.push({kind,id,label,wood,cord,point,entry,done});
+  const add=(kind,id,label,wood,cord,point,entry,done=false,wing=null)=>{
+    const blueprint=kind==='wing'?'wing-'+wing:kind==='repair'||kind==='shelter'?'shelter':id;
+    if(diverFinds.has(blueprint)) plans.push({kind,id,label,wood,cord,point,entry,done,wing});
+  };
   const home=vimLandSite(x,z)?.id==='home';
   if(home){
     const hut=VIM_CRAFT[0];
@@ -22853,7 +23262,11 @@ function divePlanChoices(x,z){
     const point=[plot.x,plot.z+ISLAND_HALF+2.62];
     if(!record) add('shelter',plot.id,'Werkstatthütte',4,2,point,plot);
     else if(own?.damage) add('repair',plot.id,'Werkstatthütte',2,1,point,plot);
-    else if(own && own.wings!==7) add('wing',plot.id,'Werkstatthütte',3,1,point,plot);
+    else if(own && own.wings!==7){
+      for(const [wing,label] of ['Werkstatt · Westflügel','Werkstatt · Ostflügel','Werkstatt · Nordflügel'].entries()){
+        if(!(own.wings & 1<<wing)) add('wing',plot.id,label,3,1,point,plot,false,wing);
+      }
+    }
     else if(index===0) add('shelter',plot.id,'Werkstatthütte',4,2,point,plot,true);
   }
   return plans;
@@ -22862,8 +23275,8 @@ function divePlanReady(plan){
   return diverLand() && !plan.done && !diverActor.landAction && hypot(F[CX]-plan.point[0],F[CZ]-plan.point[1])<4.1 &&
     diverLife.gear.has('tools') && diverLife.wood>=plan.wood && diverLife.cord>=plan.cord;
 }
-function applyDiveBuild(kind,id){
-  const plan=divePlanChoices(F[CX],F[CZ]).find(plan=>plan.kind===kind && plan.id===id);
+function applyDiveBuild(kind,id,wing=null){
+  const plan=divePlanChoices(F[CX],F[CZ]).find(plan=>plan.kind===kind && plan.id===id && plan.wing===wing);
   if(!plan || !divePlanReady(plan)) return false;
   const life=diverLife;
   if(weather.tsunami || localSeaElevation(...plan.point,F[TIME])>landFooting(...plan.point)-.3){
@@ -22878,7 +23291,7 @@ function applyDiveBuild(kind,id){
     const houses=life.workshop.shelters, record=houses[id];
     if(kind==='shelter') houses[id]={damage:false,wings:0,rooms:Array.from({length:4},workshopRoomDefaults)};
     else if(kind==='repair') record.damage=false;
-    else record.wings|=ISLAND_WINGS.map((_,i)=>1<<i).find(bit=>!(record.wings&bit));
+    else record.wings|=1<<plan.wing;
   }
   life.wood-=plan.wood;life.cord-=plan.cord;
   updateWorkshopVegetation();
@@ -22903,6 +23316,7 @@ function diverPlant(kind){
   diverMessage('Samen eingepflanzt');
 }
 function diverTentAction(){
+  if(!diverLand() || !diverFinds.has('tent-kit')) return;
   const tent=diverLife.campTent;
   if(tent){
     if(hypot(F[CX]-tent.x,F[CZ]-tent.z)>4 || vimTentRoof(F[CX],F[CY],F[CZ],localSeaElevation(F[CX],F[CZ],F[TIME]))) return;
@@ -22918,6 +23332,7 @@ function diverTentAction(){
   storeDiverLife();
 }
 function diverFireAction(){
+  if(!diverLand() || !diverFinds.has('fire-kit') || hypot(F[CX]-VIM_FIRE_EDGE[0],F[CZ]-VIM_FIRE_EDGE[1])>=2.2) return;
   if(diverActor.fireUntil>F[TIME]){
     diverActor.fireUntil=0;diverMessage('Feuer löschen');return;
   }
@@ -23006,18 +23421,6 @@ function stepDiveActivity(dt,move){
   F[CX]=nx;F[CY]=ny;F[CZ]=nz;
   return true;
 }
-function playDiverTrack(track){
-  if(!diverLand() || !diverLife.workshop.speaker) return;
-  const [x,,z]=F,yaw=F[YAW];
-  const source=[[-1.4,.25],[1.35,.3],[0,1.6]].map(([side,ahead])=>{
-    const px=x+side*cos(yaw)+ahead*sin(yaw),pz=z+side*sin(yaw)-ahead*cos(yaw);
-    return {x:px,z:pz,y:landFooting(px,pz)};
-  }).find(place=>islandSpeakerIsDry(place) && !blocksIslandWalk(place.x,place.z));
-  if(!source) return;
-  const duration=160;
-  diverActor.islandPlayback={source,track,start:weather.time,until:weather.time+duration};
-  resumeFromInventory();
-}
 function diverItemName(id){
   const garment=VIM_GARMENTS[id];
   if(garment) return VIM_OUTFIT_GARMENTS[garment.slot][garment.index][0];
@@ -23085,9 +23488,25 @@ function refreshDiveKit(){
   actions.replaceChildren();out.replaceChildren();
   if(!life) return;
   $('dive-resources').textContent=[
-    tr('Holz')+' '+life.wood,tr('Fasern')+' '+life.cord,tr('Fisch')+' '+life.fish,
-    tr('Werkzeug')+' '+(life.gear.has('tools')?'✓':'—'),vimPackCount(life)+' / '+settings.vimCapacity
-  ].join(' · ');
+    life.wood && tr('Holz')+' '+life.wood,life.cord && tr('Fasern')+' '+life.cord,
+    life.fish && tr('Fisch')+' '+life.fish,life.gear.has('tools') && tr('Werkzeug'),
+    vimPackCount(life)+' / '+settings.vimCapacity
+  ].filter(Boolean).join(' · ');
+  const foundList=$('dive-blueprints');
+  foundList.replaceChildren();
+  for(const find of vimIslandObjects.diveFinds) if(diverFinds.has(find.id)){
+    const li=document.createElement('li');
+    li.textContent=find.blueprint?tr('Bauplan')+' · '+tr(find.label):tr(find.label);
+    foundList.append(li);
+  }
+  $('dive-notes').hidden=!foundList.childElementCount;
+  if(diverFinds.has('lamp')){
+    const toggle=document.createElement('button');
+    toggle.type='button';
+    toggle.textContent=tr('Tauchlampe umschalten')+' · '+keyName('KeyE');
+    toggle.onclick=()=>{toggleTorch();resumeFromInventory();};
+    actions.append(toggle);
+  }
   const button=(label,fn,info='',enabled=true)=>{
     const b=document.createElement('button'),text=document.createElement('span');
     b.type='button';b.disabled=!enabled;text.textContent=tr(label);b.append(text);
@@ -23098,14 +23517,12 @@ function refreshDiveKit(){
     actions.append(b);
   };
   const held=activeFlares.some(flare=>flare.held);
-  button(held?'Fackel ablegen':'Fackel halten',()=>{if(toggleDiverFlare()) resumeFromInventory();},
-    '⇧ + F',held || selectedFlare<3 && flareStock[selectedFlare]>0 && activeFlares.length<FLARE_SLOTS);
-  const nearby=nearbyDiveKit();
-  if(nearby) button(nearby.label,takeDiveKit,'G');
+  if(held || flareStock.slice(0,3).some(count=>count>0)) button(held?'Fackel ablegen':'Fackel halten',()=>{if(toggleDiverFlare()) resumeFromInventory();},
+    keyName('HoldFlare'),held || selectedFlare<3 && flareStock[selectedFlare]>0 && activeFlares.length<FLARE_SLOTS);
   const land=diverLand(), chest=nearbyDiveChest();
   refreshDiverChest(chest);
   refreshDiverBooks();
-  $('dive-wardrobe').hidden=!land;
+  $('dive-wardrobe').hidden=!land || !(life.wardrobe || life.clothes.size>VIM_START_CLOTHES.length);
   if(!land) return;
   for(const [slot,options] of Object.entries(VIM_OUTFIT_GARMENTS)){
     const label=document.createElement('label'), title=document.createElement('span'), select=document.createElement('select');
@@ -23135,10 +23552,10 @@ function refreshDiveKit(){
       info.push(tr('Bauplatz')+' '+Math.round(distance)+' m '+tr(direction));
     }
     const verb=plan.kind==='wing'?'Anbauen':plan.kind==='repair'?'Reparieren':'Bauen';
-    button(tr(verb)+' · '+tr(plan.label),()=>applyDiveBuild(plan.kind,plan.id),info.join(' · '),ready);
+    button(tr(verb)+' · '+tr(plan.label),()=>applyDiveBuild(plan.kind,plan.id,plan.wing),info.join(' · '),ready);
   }
   const tent=life.campTent;
-  if(!tent || hypot(x-tent.x,z-tent.z)<4){
+  if(diverFinds.has('tent-kit') && (!tent || hypot(x-tent.x,z-tent.z)<4)){
     const inside=tent && vimTentRoof(x,F[CY],z,localSeaElevation(x,z,F[TIME]));
     button(tent?'Das Zelt einpacken':'Das Zelt aufbauen',diverTentAction,'',!inside);
   }
@@ -23150,26 +23567,27 @@ function refreshDiveKit(){
     button('Angel auswerfen',()=>startDiveActivity('fish',17.4),'',settings.fish>0 && vimPackRoom(life)>0);
     button('Angeln und freilassen',()=>startDiveActivity('fish',17.4,null,false),'',settings.fish>0);
   }
-  if(hypot(x-VIM_FIRE_EDGE[0],z-VIM_FIRE_EDGE[1])<2.2){
+  if(diverFinds.has('fire-kit') && hypot(x-VIM_FIRE_EDGE[0],z-VIM_FIRE_EDGE[1])<2.2 && (life.wood || diverActor.fireUntil>F[TIME])){
     const burning=diverActor.fireUntil>F[TIME];
     button(burning?'Feuer löschen':'Lagerfeuer anzünden',diverFireAction,'',burning || life.wood>0);
     if(burning && life.fish) button('Fisch rösten',()=>startDiveActivity('cookFish',17));
   }
   if(life.gear.has(VIM_VOLLEY_ID) && vimVolleySpot(x,z))
     button('Mit dem Volleyball trainieren',()=>startDiveActivity('volley',17));
-  if(life.workshop.speaker){
-    if(diverActor.islandPlayback) button('Musik aus',()=>{diverActor.islandPlayback=null;});
-    for(const [track,entry] of ISLAND_TRACKS.entries()) if(!entry.disc || life.gear.has(entry.disc))
-      button(tr('Musik abspielen')+' · '+entry.name,()=>playDiverTrack(track));
-  }
+
 }
 function paintDiveTools(){
   const visible=expandedWorld && !menu && !vim && !drift && !mapOpen && !inventoryOpen && !stationTerminalUI && !xrRun;
   $('dive-tools').hidden=!visible;
   if(!visible) return;
-  const item=nearbyDiveKit(), pickup=$('dive-interact'), output=$('dive-activity');
+  const crate=(refillStock || !strobeCrateClaimed) && nearFlareCrate();
+  const item=nearbyDiveKit()??(crate?{label:'Fackelkiste öffnen'}:null);
+  const pickup=$('dive-interact'), output=$('dive-activity');
   pickup.hidden=!item;
-  if(item && localizedElements.get(pickup.lastElementChild)!==item.label) setLocalized(pickup.lastElementChild,item.label);
+  if(item && item.entry?.blueprint && item.kind==='discovery'){
+    pickup.lastElementChild.textContent=tr('Bauplan')+' · '+tr(item.label);
+    localizedElements.delete(pickup.lastElementChild);
+  } else if(item && localizedElements.get(pickup.lastElementChild)!==item.label) setLocalized(pickup.lastElementChild,item.label);
   output.hidden=F[TIME]>diveNoticeUntil;
 }
 function toggleDiverView(){
@@ -23226,7 +23644,7 @@ function saveGameSnapshot() {
       flares:activeFlares.map(flare=>({...flare})),
       points:waypoints.map(point=>({...point})),target:mapTarget,terminal:terminalRecord(diverTerminal),
       airlock:normalizeStationLock(playerAirlock),
-      life:diverLife?snapshotVimLife(diverLife):null,shoulder:diverShoulder,
+      life:diverLife?snapshotDiverLife():null,shoulder:diverShoulder,
     },
     vim:{...(vim?snapshotLiveVim():snapshotVimSurvey(readVimSurvey())),appearance:{...vimAppearance}},
   };
@@ -23283,7 +23701,9 @@ function parseSaveGame(text) {
   });
   if(survey.pose && !validSavePose(survey.pose)) survey.pose=null;
   return {
-    diver:{...diver,points,flares,discoveries,items,life:file.diver.life??null,shoulder:file.diver.shoulder===true,target:diver.target.slice(0,128),terminal:terminalRecord(diver.terminal),airlock:normalizeStationLock(file.diver.airlock)},
+    diver:{...diver,stock:!file.diver.life?.diveFinds && !diver.flarePackOpened && !diver.strobeCrateClaimed &&
+        diver.refillStock!==0 && !diver.flares.length && !file.diver.life?.claimed?.includes?.('strobe-kit') ? [0,0,0,0,0] : diver.stock,
+      points,flares,discoveries,items,life:file.diver.life??null,shoulder:file.diver.shoulder===true,target:diver.target.slice(0,128),terminal:terminalRecord(diver.terminal),airlock:normalizeStationLock(file.diver.airlock)},
     worldMinute:Number.isFinite(file.worldMinute) && file.worldMinute>=0 && file.worldMinute<1440?file.worldMinute:null,
     weather:validWeatherSnapshot(file.weather),
     survey:snapshotVimSurvey(survey),
@@ -23299,7 +23719,7 @@ function applySaveGame(state) {
     diverShoulder=diver.shoulder;
     diverCameraDistance=0;
     $('dive-view').setAttribute('aria-pressed',String(diverShoulder));
-    Object.assign(diverActor,{landAction:null,gait:null,islandPlayback:null,diveFlare:null,avatarPose:1,fireUntil:0,groundWork:0});
+    Object.assign(diverActor,{landAction:null,gait:null,diveFlare:null,avatarPose:1,fireUntil:0,groundWork:0});
   }
   suspendedVim=null;
   playerCoastMotion=null;
@@ -23320,10 +23740,10 @@ function applySaveGame(state) {
   mapDraft=null;
   flareStock.splice(0,flareStock.length,...diver.stock);
   strobeCrateClaimed=diver.strobeCrateClaimed;
-  storeDiverStrobes();
   selectedFlare=diver.selectedFlare;
   for(const [i,choice] of flareChoices.entries()) choice.checked=i===selectedFlare;
   refillStock=diver.refillStock;
+  storeDiverStrobes();
   activeFlares.splice(0,activeFlares.length,...diver.flares);
   const [x,y,z,yaw,pitch]=diver.walking?escapeVimWardrobe(diver.pose):diver.pose;
   F[CX]=x; F[CY]=y; F[CZ]=z;
@@ -23346,7 +23766,7 @@ function applySaveGame(state) {
     if(walking || playerAirborne || localCave) resolveTerrainContact();
     else settleSwimContact(expandedWorld?SURFACE_EYE:-1.2);
   }
-  diveLight=diver.light;
+  diveLight=diver.light && (!expandedWorld || diverFinds.has('lamp'));
   torchBadge.hidden=!diveLight;
   F[VX]=F[VY]=F[VZ]=mdx=mdy=lkx=lky=l2x=l2y=0;
   release();

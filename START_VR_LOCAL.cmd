@@ -9,10 +9,10 @@ where python >nul 2>nul
 if errorlevel 1 goto missing
 set "BKL_PY=python"
 :serve
-echo Beyond the Kelp Line 2.0.78 - local VR server
+echo Beyond the Kelp Line 2.0.81 - local VR server
 echo.
 echo Open this address in Chrome or Edge^:
-echo http://127.0.0.1:8765/Beyond_the_Kelp_Line_2.0.78.html
+echo http://127.0.0.1:8765/Beyond_the_Kelp_Line_2.0.81.html
 echo.
 echo Press Ctrl+C to stop the server when you are done.
 %BKL_PY% -m http.server 8765 --bind 127.0.0.1
