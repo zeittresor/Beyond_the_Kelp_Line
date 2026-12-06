@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Beyond the Kelp Line 2.1.6
+<!-- Beyond the Kelp Line 2.1.7
 
 Original work: Abyssal Garden by Maksymilian Dendura (Noniv)
 This edition is a substantially modified and expanded fork maintained by Mirko A. Reimers (Zeittresor).
@@ -42,7 +42,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
-<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.1.6</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
+<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.1.7</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
 /* Size each control label for both languages. The hidden copy affects only layout. */
 .ui-copy {
   display:inline-grid;
@@ -791,7 +791,7 @@ body:not(.vim) #vim-book-read, #vim-book-read[hidden] { display:none; }
 <button type=button id=optics-out aria-label="Zoom out">−</button>
 <button type=button id=optics-in aria-label="Zoom in">+</button>
 <button type=button id=optics-close>Optik absetzen</button></div></div><div id=m><h1>Beyond the Kelp Line</h1><div id=a><div id=l><div id=p role=progressbar aria-label="Ladefortschritt" aria-valuemin=0 aria-valuemax=100 aria-valuenow=0><i id=b></i></div><p id=s>Der Tauchgang wird vorbereitet …</p><pre id=graphics-details hidden></pre><button id=retry-load type=button hidden>Mit niedrigen Details neu starten</button></div><div id=g><div id=menu-actions><button id=d>Abtauchen</button><button id=vim-start type=button>VIM beobachten</button><button id=drift-start type=button>Bildschirmschoner</button><button id=settings-open type=button aria-expanded=false aria-controls=settings>Einstellungen</button><div id=xr-menu hidden><button id=xr-dive type=button>In VR abtauchen</button>
-<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2 tabindex=-1>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.1.6</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div></details><details id=keyboard-options>
+<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2 tabindex=-1>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.1.7</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div></details><details id=keyboard-options>
   <summary>Tastenbelegung</summary>
   <div class=keyboard-content>
     <div id=keyboard-list></div>
@@ -2099,6 +2099,11 @@ const english=new Map(Object.entries({
   "Lampenmaterial gefunden": "Found lamp supplies",
   "Poster gefunden": "Found a poster",
   "Nachtlicht · gedimmt": "Night light · dimmed",
+  "Nachtlicht · Öllampe": "Night light · oil lamp",
+  "Nachtlicht · Kamin": "Night light · fireplace",
+  "Nachtlicht · Lagerfeuer": "Night light · campfire",
+  "Nachtlicht · Kerze": "Night light · candle",
+  "Nachtlicht · Fackel": "Night light · flare",
   "An der Staffelei gemalt": "Painted at an easel",
   "Bild aufgehängt": "Hung a painting",
   "Poster aufgehängt": "Hung a poster",
@@ -2585,6 +2590,29 @@ const VOLCANIC_VENTS=[
   {x:409,z:241,heading:.95,scale:.82},
 ];
 
+const ISLAND_REEF_SITES=[VIM_HOME,...VIM_ISLETS,VIM_ATOLL,{...COAST.volcano,id:'volcano',rx:56,rz:48}];
+
+function islandReefRelief(x,z,depth){
+  if(depth> -5 || depth< -48) return 0;
+  let relief=0, strongest=0;
+  for(const site of ISLAND_REEF_SITES){
+    const u=(x-site.x)/site.rx,v=(z-site.z)/site.rz;
+    if(abs(u)>1.94 || abs(v)>1.94) continue;
+    const radius=hypot(u,v), angle=atan2(v,u);
+    if(radius<.73 || radius>1.94 || site===VIM_ATOLL && cos(angle-.46)>.59) continue;
+    const belt=sstep(.73,1.04,radius)*sstep(1.94,1.32,radius);
+    if(belt<=strongest) continue;
+    strongest=belt;
+    const ribs=sin(15*angle+3.1*radius+1.6*sin(angle*5));
+    const crests=sstep(.03,.94,ribs);
+    const groove=sstep(-.17,-.96,ribs);
+    const breakUp=fbm(x*.105,67,z*.105,3)-.5;
+    const ledges=sin(radius*31+2.4*sin(angle*11)+breakUp*2.7);
+    relief=belt*(2.9*crests-1.6*groove+1.05*ledges+1.86*breakUp);
+  }
+  return relief*sstep(-5,-11,depth)*sstep(-48,-34,depth);
+}
+
 function outerGround(x, z) {
   const r = hypot(x, z);
   const a = atan2(z, x);
@@ -2647,7 +2675,7 @@ function outerGround(x, z) {
   }
   const pad=max(abs(x-VIM_HOUSE_PAD.x)*.91,abs(z-VIM_HOUSE_PAD.z));
   if(pad<18) ground=mix(VIM_HOUSE_PAD.y,ground,sstep(9.6,18,pad));
-  return ground;
+  return ground+islandReefRelief(x,z,ground);
 }
 
 function regionAt(x, z) {
@@ -6885,6 +6913,49 @@ function rockyReefGrowth(mesh,point,lean,scale,kind){
     },(u,v)=>RGB(...color.slice(0,3).map(n=>n*(.71+.30*u+.15*cos(v*TAU)))),14,u=>u*.58);
   }
 }
+function makeIslandReefs(){
+  const previous=_seed, reefs=[];
+  const excluded=(site,x,z,angle)=>
+    site===VIM_ATOLL && cos(angle-.46)>.59 ||
+    hypot(x,z)>seaSideRadius(atan2(z,x),radiusLimit)-3 ||
+    findSites.some(p=>hypot(x-p.x,z-p.z)<min(12,p.radius??8));
+  for(const [index,site] of ISLAND_REEF_SITES.entries()){
+    rseed(39841+index*9187);
+    const sectors=LV===2?9:13;
+    for(let sector=0;sector<sectors;sector++){
+      const angle=(sector+.5+rr(-.21,.21))*TAU/sectors, dx=cos(angle),dz=sin(angle);
+      const targets=sector%2===0?[-9,-23]:[-13,-30];
+      for(const depth of targets){
+        let core=null, best=8.5;
+        for(let r=.81;r<1.88;r+=.055){
+          const x=site.x+r*site.rx*dx,z=site.z+r*site.rz*dz,y=outerSurfaceAt(x,z);
+          const score=abs(y-depth);
+          if(score>=best || y> -4.5 || y< -38 || excluded(site,x,z,angle) ||
+            reefs.some(other=>other.site===site.id && hypot(x-other.x,y-other.y,z-other.z)<9.0)) continue;
+          core={x,y,z};best=score;
+        }
+        if(!core) continue;
+        const {x,y,z}=core, mesh=new LakeMesh(), roots=[];
+        for(let i=0;i<(LV===2?7:10);i++){
+          const bearing=i*2.39996+rr(-.23,.23),run=i===0?0:rr(.6,4.3);
+          const px=x+run*cos(bearing),pz=z+run*sin(bearing),py=outerSurfaceAt(px,pz);
+          if(abs(py-y)>5.2 || py> -4.3 || py< -39 || roots.some(root=>hypot(px-root.x,pz-root.z)<.62) ||
+            excluded(site,px,pz,atan2((pz-site.z)/site.rz,(px-site.x)/site.rx))) continue;
+          const normal=dressingNormal(px,pz), scale=rr(.95,1.55)*(py> -15?1.16:.97);
+          const kind=i%5===0?0:i%5===1?1:i%5===2?2:3;
+          if(i%5===4 && normal[1]>.84)
+            (py> -16?reedTuft:featherAlgae)(mesh,px,py-.05,pz,scale,bearing);
+          else rockyReefGrowth(mesh,[px,py,pz],normal,scale,kind);
+          roots.push({x:px,y:py,z:pz,kind,indexEnd:mesh.indices.length});
+        }
+        if(roots.length>=3) reefs.push({...core,site:site.id,roots,mesh:mesh.upload()});
+      }
+    }
+  }
+  _seed=previous;
+  return reefs;
+}
+
 function makeShelfDressing(){
   const previous=_seed, candidates=[];
   const excluded=(x,z)=>FIND_SITES.some(site=>hypot(x-site.x,z-site.z)<site.radius+4) ||
@@ -9199,7 +9270,7 @@ async function loadBlenderModels(names=Object.keys(BLENDER_ASSETS)) {
 }
 
 function uploadBlenderModel(name,x=0,y=0,z=0,placement={}) {
-  const {heading=0,scale=1,roll=0,animated=false,anchorTerrain}=placement;
+  const {heading=0,scale=1,roll=0,animated=false,anchorTerrain,omitKind}=placement;
   const c=cos(heading),s=sin(heading),cr=cos(roll),sr=sin(roll);
   const {view,vertexCount,indexCount,indexStart,stride}=blenderModels[name];
   const vertices=new Float32Array(vertexCount*12), indices=new Uint32Array(indexCount);
@@ -9225,9 +9296,16 @@ function uploadBlenderModel(name,x=0,y=0,z=0,placement={}) {
     vertices[v+9]=view.getUint8(edge+13)/255;
     vertices[v+10]=kind;
   }
-  for(let i=0;i<indexCount;i++) indices[i]=view.getUint32(indexStart+i*4,true);
+  let count=0;
+  for(let i=0;i<indexCount;i+=3){
+    const first=view.getUint32(indexStart+i*4,true);
+    if(vertices[first*12+10]===omitKind) continue;
+    indices[count++]=first;
+    indices[count++]=view.getUint32(indexStart+(i+1)*4,true);
+    indices[count++]=view.getUint32(indexStart+(i+2)*4,true);
+  }
   const mesh={vertices:buf(vertices,animated || captureItemGrounding?BU.VERTEX|BU.COPY_DST:BU.VERTEX),
-    indices:buf(indices,BU.INDEX),count:indexCount};
+    indices:buf(indices.subarray(0,count),BU.INDEX),count};
   if(captureItemGrounding) mesh.surfaceVertices=vertices;
   if(animated) {
     mesh.bind=vertices;
@@ -9311,8 +9389,19 @@ function buildIsland() {
   _seed=rngState;
   const meshes=structures.map(site=>{
     const y=site.y??islandGround(site.x,site.z)-.08;
-    return {...site,y,mesh:uploadBlenderModel(site.name,site.x,y,site.z,site)};
+    return {...site,y,mesh:uploadBlenderModel(site.name,site.x,y,site.z,
+      site.name==='camp'?{...site,omitKind:41}:site)};
   });
+  const camp=meshes[0];
+  const bed=vimCampBed(camp.y), cot=new LakeMesh();
+  cot.box(bed.x,bed.top-.14,bed.z,bed.d+.035,.096,bed.w+.065,RGB(.34,.23,.143),53);
+  cot.box(bed.x,bed.top-.051,bed.z,bed.d,.102,bed.w,RGB(.53,.49,.33),41);
+  for(const u of [-.30,.30]) for(const v of [-1.12,1.12]){
+    const [x,z]=vimLocal(bed,u,v);
+    cot.box(x,camp.y+.17,z,.105,.36,.105,RGB(.29,.194,.122),53);
+  }
+  drawVimBedPillow(cot,bed,RGB(.70,.666,.532));
+  meshes.push({name:'camp-cot',x:bed.x,y:camp.y,z:bed.z,mesh:cot.upload()});
   const vegetation=['palm','understory','fern','sandgrass'].map((name,model)=>{
     const entries=plants.filter(site=>site.name===name);
     const source=new Float32Array(entries.flatMap((site,i)=>[site.x,site.y,site.z,site.scale,site.heading,(i*.6180339887)%1,site.fadeBias,0]));
@@ -9585,7 +9674,7 @@ function blocksIslandWalk(x,z,ignoreHearth=false,throughTentCloth=false) {
   if((!ignoreHearth && vimHearthBlocks(x,z)) || vimHouseBlocked(x,z) || islandWorkshopBlocked(x,z)) return true;
   const u=x-ISLAND_CAMP.x,v=z-ISLAND_CAMP.z;
   if(abs(u)<2.48 && abs(v+1.53)<.38 || abs(u+2.14)<.39 && v>-1.81 && v<.82) return true;
-  if(u>-.65 && u<2.20 && v>-1.46 && v<-.38) return true;
+  if(u>-.95 && u<2.19 && v>-1.43 && v<-.22) return true;
   for(const px of [-2.20,2.20])
     if(hypot(u-px,v-1.51)<.40 || hypot(u-px,v+1.56)<.40) return true;
   if(hypot(x-ISLAND_RAINCATCH.x,z-ISLAND_RAINCATCH.z)<1.12 ||
@@ -13350,12 +13439,13 @@ function vimNightSource(a,x,y,z){
     Boolean(a.landAction?.kind==='dance' && activeVimDisco());
 }
 
-function placeVimCandle(a,action){
+function placeVimCandle(a,action,near=null){
   const [x,y,z,yaw]=action.anchor;
   const fx=sin(yaw),fz=-cos(yaw), rx=cos(yaw),rz=sin(yaw), height=landFooting(x,z);
   for(const [front,side] of [[.63,.35],[.61,-.35],[.47,.59],[.47,-.59]]){
     const px=x+fx*front+rx*side,pz=z+fz*front+rz*side, ground=landFooting(px,pz);
     const covered=vimIslandRoofAt(px,y,pz);
+    if(near && hypot(px-near[0],ground+.095-near[1],pz-near[2])>2.42) continue;
     if(blocksIslandWalk(px,pz) || abs(height-ground)>.24 ||
       ground<=localSeaElevation(px,pz,F[TIME])+.20 ||
       (action.requiresRoof || action.forWeather) && !covered ||
@@ -13383,9 +13473,129 @@ function vimWantsHighBeam(a,x,y,z){
   });
 }
 
+function vimSleepLightFocus(action){
+  if(action.bed){
+    const bed=action.bed;
+    const [x,z]=vimLocal(bed,0,bed.pillowV+.20);
+    return [x,bed.top+.24,z];
+  }
+  const [x,y,z,heading]=action.anchor;
+  const yaw=action.entry?.heading??heading;
+  return [x+.13*sin(yaw),landFooting(x,z)+.29,z-.13*cos(yaw)];
+}
+
+function vimSleepLightVisible(action,source,radius,clearance=.55){
+  const [x,y,z]=vimSleepLightFocus(action), {x:sx,y:sy,z:sz}=source;
+  const length=hypot(sx-x,sz-z);
+  if(hypot(length,sy-y)>=radius) return false;
+  const indoors=vimIslandRoofAt(x,y,z);
+  if(indoors!==vimIslandRoofAt(sx,sy,sz)) return false;
+  // Skip the footprints of the bed and light fixture. Check the walls between them.
+  for(let distance=action.bed?1.06:.42;distance<length-clearance;distance+=.24){
+    const fraction=distance/length, px=mix(x,sx,fraction),pz=mix(z,sz,fraction);
+    const rayHeight=mix(y,sy,fraction);
+    if(landFooting(px,pz)>rayHeight+.03) return false;
+    if(!blocksIslandWalk(px,pz,true)) continue;
+    const bed=action.bed;
+    if(bed && rayHeight>bed.top+.11){
+      const [u,v]=vimTentLocal(bed,px,pz);
+      if(abs(u)<bed.w*.5+.32 && abs(v)<bed.d*.5+.32) continue;
+    }
+    return false;
+  }
+  return true;
+}
+
+function vimSleepLightFrame(a,action){
+  if(action.sleepTorchFrame) return action.sleepTorchFrame;
+  const tent=action.tent && a.life.campTent;
+  if(tent){
+    const [x,z]=vimLocal(tent,-.72,-.44);
+    const y=max(tent.y,landFooting(x,z))+.054;
+    return action.sleepTorchFrame={position:[x,y,z],direction:[cos(tent.heading),0,sin(tent.heading)]};
+  }
+  const [x,y,z]=vimSleepLightFocus(action);
+  const heading=action.bed?.heading??action.anchor[3], side=action.bed? action.bed.w*.5+.38:.68;
+  const reference={x,z,heading};
+  const covered=action.requiresRoof || vimIslandRoofAt(x,y,z);
+  for(const [u,v] of [[side,.22],[-side,.22],[side,.62],[-side,.62],[side,-.16],[-side,-.16]]){
+    const [px,pz]=vimLocal(reference,u,v);
+    const floor=landFooting(px,pz);
+    if(!Number.isFinite(floor) || floor<=localSeaElevation(px,pz,F[TIME])+.12 ||
+      blocksIslandWalk(px,pz) || (covered && !vimIslandRoofAt(px,floor+.12,pz))) continue;
+    const angle=atan2(z-pz,x-px);
+    return action.sleepTorchFrame={position:[px,floor+.060,pz],direction:[cos(angle),0,sin(angle)]};
+  }
+  const fallback=vimFloorTorch(a,action);
+  if(fallback) return action.sleepTorchFrame=fallback;
+  // The approach point was reachable even when every bedside slot is occupied.
+  const [ax,,az]=action.anchor;
+  return action.sleepTorchFrame={position:[ax,landFooting(ax,az)+.060,az],direction:[sin(heading),0,-cos(heading)]};
+}
+
+function vimSleepLightChoice(a,action){
+  if(action.tent) return 'torch';
+  const [x,y,z]=vimSleepLightFocus(action);
+  if(workshopLampLocations(x,y,z).some(source=>vimSleepLightVisible(action,source,4.35))) return 'oil';
+  const hearth=vimIslandObjects?.house.fire, fire=vimIslandObjects?.fire;
+  for(const source of activeVimFires()){
+    if(vimSleepLightVisible(action,source,5.6,1.04)) return source===hearth?'hearth':'fire';
+  }
+  if(a.nightCandle && vimSleepLightVisible(action,a.nightCandle,2.50)) return 'candle';
+  if(a.flares.some(source=>source.grounded && source.color<WHITE_STROBE &&
+    source.age+4<flareEndAge(source) && vimSleepLightVisible(action,source,5.25))) return 'flare';
+
+  if(action.nightPrepared || a.time-action.start>=1.05) return 'torch';
+  action.nightPrepared=true;
+  const safeWeather=!weather.tsunami && weather.values[1]<.14 && weather.values[3]<.33;
+  if(a.life.wood>0){
+    const usableHearth=hearth && a.life.rooms.has('hearth') && vimSleepLightVisible(action,hearth,3.8,1.04);
+    const usableFire=fire && safeWeather && !vimIslandObjects.fireBlocked &&
+      vimSleepLightVisible(action,fire,4.8,1.04);
+    if(usableHearth || usableFire){
+      a.life.wood--;
+      if(usableHearth) a.homeFireUntil=max(a.homeFireUntil,a.time+145);
+      else a.fireUntil=max(a.fireUntil,a.time+159);
+      return usableHearth?'hearth':'fire';
+    }
+  }
+
+  const exposed=!vimIslandRoofAt(x,y,z);
+  if(exposed && safeWeather && weather.values[3]>.16 && a.life.diveFlares>=2 && a.flares.length<FLARE_SLOTS){
+    const {position,direction}=vimSleepLightFrame(a,action);
+    const [px,py,pz]=position;
+    if(hypot(px-x,pz-z)<2.1 && !blocksIslandWalk(px,pz,true)){
+      a.life.diveFlares--;
+      a.flares.push({x:px,y:py,z:pz,yaw:atan2(direction[2],direction[0]),age:0,color:0,lifetime:64,
+        grounded:true,held:false,vx:0,vy:0,vz:0,sleepLight:true});
+      return 'flare';
+    }
+  }
+  if(!a.nightCandle && !weather.tsunami){
+    placeVimCandle(a,action,[x,y,z]);
+    if(a.nightCandle) return 'candle';
+  }
+  return 'torch';
+}
+
+function stepVimSleepLight(a,action){
+  if(!action.nightLight || a.time>=(action.nextNightLight??0)){
+    action.nightLight=vimSleepLightChoice(a,action);
+    action.nextNightLight=a.time+.35;
+  }
+  if(action.candle===a.nightCandle && a.nightCandle)
+    a.nightCandle.until=action.until+2.7;
+  a.sleepLight=action.nightLight;
+  a.landNightLight=a.sleepLight==='torch' ||
+    a.sleepLight==='candle' && a.time<(a.nightCandle?.litAt??Infinity);
+  a.landTorch=a.landNightLight;
+  a.landHighBeam=false;
+}
+
 function stepVimNightLight(a,x,y,z){
   const daylight=worldDaylight(), action=a.landAction;
   a.landNightLight=false;
+  a.sleepLight=null;
   if(!walking || y<=.15 || !expandedWorld || a.raftRide){
     a.landTorch=a.landHighBeam=false;
     a.torchRest=null;
@@ -13403,7 +13613,15 @@ function stepVimNightLight(a,x,y,z){
       candle=null;
     }
   }
-  if(!dark){a.landTorch=a.landHighBeam=false;a.torchRest=null;return;}
+  if(!dark){
+    a.landTorch=a.landHighBeam=false;a.torchRest=null;
+    if(action?.nightLight){action.nightLight=null;action.nextNightLight=0;}
+    return;
+  }
+  if((action?.kind==='bedSleep' || action?.kind==='sleep') && action.anchor && !action.weatherAborted){
+    stepVimSleepLight(a,action);
+    return;
+  }
   if(a.time>=(a.nightSourceCheck??0)){
     a.nightSourceCheck=a.time+.35;
     a.nightSource=vimNightSource(a,x,y,z);
@@ -13413,13 +13631,6 @@ function stepVimNightLight(a,x,y,z){
   if(resting && !action.tent && !candle && !a.torchRest && !a.nightSource && !weather.tsunami && a.time-action.start<.85){
     placeVimCandle(a,action);
     candle=a.nightCandle;
-  }
-  if(action?.kind==='bedSleep' && action.tent && a.life.campTent && !action.weatherAborted){
-    a.landNightLight=true;
-    a.landTorch=true;
-    a.landHighBeam=false;
-    a.torchRest=null;
-    return;
   }
   const localCandle=candle && a.time>=candle.litAt && hypot(x-candle.x,z-candle.z)<2.6;
   const bedEntry=action?.kind==='bedSleep' && a.time-action.start<5.2;
@@ -13495,13 +13706,8 @@ function vimFloorTorch(a,action){
   return null;
 }
 function vimTorchFrame(a){
-  const tent=a.landNightLight && a.life.campTent;
-  if(tent){
-    const [x,z]=vimLocal(tent,-.72,-.44);
-    const y=max(tent.y,landFooting(x,z))+.054;
-    return {position:[x,y,z],direction:[cos(tent.heading),0,sin(tent.heading)]};
-  }
   const action=a.landAction;
+  if(a.landNightLight && action?.anchor) return vimSleepLightFrame(a,action);
   if(vimTorchOnFloor(action)){
     const frame=vimFloorTorch(a,action);
     if(frame) return frame;
@@ -14435,8 +14641,7 @@ function findVimTent(site,x,z){
 }
 function vimTentDoor(tent){return vimLocal(tent,0,2.09);}
 function vimTentBed(tent){
-  return tent?{x:tent.x,z:tent.z,heading:tent.heading,w:.86,d:2.33,top:tent.y+.105,
-    pillowV:-.88,pillowW:.34,pillowD:.22,pillowH:.05}:null;
+  return tent?vimBedLayout(tent.x,tent.z,tent.heading,tent.y+.105,.97,2.77,.35,.072):null;
 }
 function vimCampingMorning(){
   return settings.dayCycle && worldMinutes()>=360 && worldMinutes()<1100 && vimNightPressure()<.45;
@@ -14467,7 +14672,6 @@ function vimCampingTask(a,site,x,z,covered=false){
   if(nearby) return {...task('tentBed','Im Zelt schlafen',vimLocal(tent,0,.85),132,29,{use:'Im Zelt schlafen'}),
     overnight,requiresRoof:true};
   if(site?.id==='home'){
-    if(a.life.rooms.has('bedroom')) return null;
     const [px,pz]=[ISLAND_CAMP.x+.78,ISLAND_CAMP.z+.24];
     if(vimIslandRoofAt(px,vimGroundEye(px,pz),pz))
       return {...task('campBed','Im Bett der Basishütte schlafen',[px,pz],115,36,{use:'Im Bett der Basishütte schlafen'}),
@@ -14563,10 +14767,12 @@ function makeVimTentMesh(tent){
     panel([[-w,.36,-d],[w,.36,-d],[0,h,-d]],canvas,back);
     addCloth(back,0,h*.38,-d);
     panel([[-w,.015,-d],[-w,.015,d],[w,.015,d],[w,.015,-d]],RGB(.096,.126,.116));
-    panel([[-.43,.105,-1.165],[-.43,.105,1.165],[.43,.105,1.165],[.43,.105,-1.165]],RGB(.47,.43,.293));
+    const bed=vimTentBed(tent), halfW=bed.w*.5, halfD=bed.d*.5;
+    panel([[-halfW,.105,-halfD],[-halfW,.105,halfD],[halfW,.105,halfD],[halfW,.105,-halfD]],RGB(.47,.43,.293));
     for(const side of [-1,1])
-      panel([[side*.43,.016,-1.165],[side*.43,.105,-1.165],[side*.43,.105,1.165],[side*.43,.016,1.165]],RGB(.31,.28,.192));
-    m.patch(8,10,(u,v)=>p(mix(-.34,.34,u),.107+.048*sin(PI*u)*sin(PI*v),mix(-1.10,-.65,v)),RGB(.62,.578,.441),41);
+      panel([[side*halfW,.016,-halfD],[side*halfW,.105,-halfD],[side*halfW,.105,halfD],
+        [side*halfW,.016,halfD]],RGB(.31,.28,.192));
+    drawVimBedPillow(m,bed,RGB(.62,.578,.441));
     return {frame:m.upload(),panels};
 }
 
@@ -14799,14 +15005,14 @@ function vimShelterSleepHeading(x,z,yaw){
   }
   return null;
 }
-function vimLocalShelterTasks(a,x,z,bedroom){
+function vimLocalShelterTasks(a,x,z,hasReachableBed){
   const stay=a.weatherStay, yaw=F[YAW];
   const night=vimNightPressure(), energy=a.life.homeNeeds.energy;
   const canSleep=a.time>=(stay?.nextSleep??0);
   const readyForBed=canSleep && (energy<.44 || night>.58 && energy<.86 && stay?.phase!=='rested');
   const look=stay?.phase==='rested' || stay?.phase==='slept';
   const floorSleep=(readyForBed || canSleep && night>.72 && stay?.phase==='looked' && energy<.95) &&
-    night>.54 && !bedroom && stay?.phase!=='rested' && a.time>=(stay?.floorRetryAt??0);
+    night>.54 && !hasReachableBed && stay?.phase!=='rested' && a.time>=(stay?.floorRetryAt??0);
   const canWalk=a.time>=(stay?.walkRetryAt??0);
   const here={x,z}, last=stay?.seat;
   const angle=yaw+.47+2.39996*(stay?.visits??0), spots=[];
@@ -14867,10 +15073,16 @@ function vimShelterGlance(action,elapsed){
   return turn*(action.scanSide??1);
 }
 
-function vimWeatherTasks(a,tasks,site,x,y,z){
+function vimWeatherTasks(a,tasks,site,x,y,z,campSleep){
   const covered=[], sheltered=vimIslandRoofAt(x,y,z);
-  let bedroom=false;
+  let hasReachableBed=false;
   const roofAt=(px,pz)=>vimIslandRoofAt(px,vimGroundEye(px,pz),pz);
+  const localBed=campSleep && (campSleep.kind==='campBed' || campSleep.kind==='tentBed');
+  if(localBed && (!sheltered || (vimCoveredLine(x,z,campSleep.x,campSleep.z) &&
+    vimGroundLine(x,z,campSleep.x,campSleep.z)))){
+    covered.push({...campSleep,weight:max(130,campSleep.weight),underCover:sheltered});
+    hasReachableBed=true;
+  }
   function addRest(px,pz,weight){
     if(!roofAt(px,pz) || blocksIslandWalk(px,pz)) return;
     covered.push({...vimTask('weatherRest',VIM_ACTIVITY_PROGRESS.weatherRest,px,pz,weight,36),
@@ -14890,12 +15102,12 @@ function vimWeatherTasks(a,tasks,site,x,y,z){
         if(a.time<(a.weatherStay?.nextSleep??0) ||
           need.energy>(night>.58?.86:.70) ||
           a.weatherStay?.phase==='rested' && need.energy>.38) continue;
-        bedroom=bedroom || hypot(x-task.x,z-task.z)<.46 || vimCoveredLine(x,z,task.x,task.z) && vimGroundLine(x,z,task.x,task.z);
+        hasReachableBed=hasReachableBed || hypot(x-task.x,z-task.z)<.46 || vimCoveredLine(x,z,task.x,task.z) && vimGroundLine(x,z,task.x,task.z);
       }
       if(id==='hearth' && need.warmth>.75) continue;
       const urgent=id==='wc' && need.pressure>.84 || id==='kitchen' && need.energy<.27 ||
         id==='hearth' && need.warmth<.27 || id==='bath' && need.hygiene<.18;
-      const weight=id==='bedroom'?118:urgent?101:task.weight+34;
+      const weight=id==='bedroom'?max(118,task.weight):urgent?101:task.weight+34;
       covered.push({...task,weight,forWeather:true,requiresRoof:true,underCover:sheltered,
         seconds:id==='bedroom'?96:task.seconds});
     }
@@ -14911,8 +15123,8 @@ function vimWeatherTasks(a,tasks,site,x,y,z){
   const tent=a.life.campTent;
   if(tent && hypot(x-tent.x,z-tent.z)<32) addRest(...vimLocal(tent,0,.62),79);
   if(sheltered) return [
-    ...covered.filter(task=>task.kind==='roomUse'),
-    ...vimLocalShelterTasks(a,x,z,bedroom),
+    ...covered.filter(task=>task.kind==='roomUse' || task.kind==='campBed' || task.kind==='tentBed'),
+    ...vimLocalShelterTasks(a,x,z,hasReachableBed),
   ];
   // Keep some movement possible when arriving on an island without a shelter.
   // Prefer higher ground downwind of the crest, then wait upright.
@@ -15350,11 +15562,12 @@ function completeVimActivity(a,action) {
   }
   if(action.kind==='sail') return;
   if(action.kind==='bedSleep'){
+    a.sleepPreference=null;
+    a.nextUse.sleep=a.time+190;
     if(action.roomTask.kind==='roomUse') finishVimHomeTask(a,action.roomTask);
     else {
       a.life.homeNeeds.energy=1;
       a.life.homeNeeds.comfort=min(1,a.life.homeNeeds.comfort+.23);
-      a.nextUse.sleep=a.time+190;
       logVimSighting({label:action.tent?'Im Zelt geschlafen':'Im Bett der Basishütte geschlafen'});
       writeVimLife();
     }
@@ -15382,6 +15595,7 @@ function completeVimActivity(a,action) {
     return;
   }
   a.nextUse[action.kind]=action.kind==='fire'?a.fireUntil+42:a.time+({lookout:165,raft:205,sit:125,sleep:190,sun:220}[action.kind]);
+  if(action.kind==='sleep') a.sleepPreference=null;
   logVimSighting({label:VIM_ACTIVITY_LOG[action.kind]});
 }
 function stepVimActivity(a,dt) {
@@ -15449,9 +15663,8 @@ function stepVimActivity(a,dt) {
     const approach=sstep(0,1.12,elapsed)*(action.weatherAborted?sstep(action.until,action.weatherAbortAt,a.time):1);
     const settle=action.weatherAborted?settledFor(3.05,2):sstep(.72,3.05,elapsed);
     const bed=action.bed;
-    const size=vimAppearance.height/vimAppearanceDefaults.height;
     const [edgeX,edgeZ]=vimLocal(bed,0,.27);
-    const [restX,restZ]=vimLocal(bed,0,bed.pillowV+vimRigJoints[2][1]+.051*size);
+    const [restX,restZ]=vimBedRestPosition(bed);
     nx=mix(mix(x,edgeX,approach),restX,settle);
     nz=mix(mix(z,edgeZ,approach),restZ,settle);
     ny=mix(y,bed.top+.19,settle);
@@ -16753,7 +16966,7 @@ const VIM_ROOM_PROPS={
     vimHouseProp(1.46,1.39,.92,.77,.68,'board','table')],
   kitchen:[vimHouseProp(1.62,-1.35,.84,1.52,.93,'wood'),
     vimHouseProp(1.64,1.25,.75,1.21,.89,'metal','stove')],
-  bedroom:[vimHouseProp(-1.36,-.79,1.31,2.82,.49,'cloth','bed'),
+  bedroom:[vimHouseProp(-1.36,-.72,1.31,2.92,.49,'cloth','bed'),
     vimHouseProp(1.52,1.51,.77,.86,1.15,'wood')],
   bath:[vimHouseProp(1.58,-1.34,.85,1.17,.97,'stone','basin'),
     vimHouseProp(-1.44,-1.38,.92,1.23,.32,'stone','shower')],
@@ -16769,17 +16982,29 @@ const VIM_ROOM_PROPS={
 function vimFurniture(id) {
   return VIM_ROOM_PROPS[id]??[];
 }
-function vimCampBed(){
-  const base=islandScenery.meshes.find(site=>site.name==='camp')?.y??islandGround(ISLAND_CAMP.x,ISLAND_CAMP.z)-.08;
-  return {x:ISLAND_CAMP.x+.78,z:ISLAND_CAMP.z-.79,heading:PI/2,w:.76,d:2.25,top:base+.505,
-    pillowV:-.79,pillowW:.31,pillowD:.21,pillowH:.018};
+function vimBedLayout(x,z,heading,top,w,d,pillowW,pillowH){
+  return {x,z,heading,top,w,d,pillowV:-d*.5+.246,pillowW,pillowD:.222,pillowH};
+}
+function drawVimBedPillow(mesh,bed,color){
+  mesh.patch(8,18,(u,v)=>{
+    const angle=v*TAU, radius=cos(u*PI/2);
+    const [x,z]=vimLocal(bed,bed.pillowW*radius*cos(angle),bed.pillowV+bed.pillowD*radius*sin(angle));
+    return [x,bed.top-.004+bed.pillowH*sin(u*PI/2),z];
+  },color,41);
+}
+function vimBedRestPosition(bed){
+  const size=vimAppearance.height/vimAppearanceDefaults.height;
+  // The head joint is already scaled with the avatar. Align its crown-side contact with the pillow.
+  return vimLocal(bed,0,bed.pillowV+vimRigJoints[2][1]+.051*size);
+}
+function vimCampBed(base=islandScenery.meshes[0].y){
+  return vimBedLayout(ISLAND_CAMP.x+.61,ISLAND_CAMP.z-.825,PI/2,base+.525,.94,2.77,.358,.072);
 }
 function vimBedroomBed(){
   const room=VIM_HOME_PLANS.find(room=>room.id==='bedroom');
   const prop=vimFurniture(room.id)[0];
-  const x=room.x+prop.x, z=room.z+prop.z, top=VIM_ROOM_FLOOR+prop.h+.11;
-  return {x,z,top,heading:0,w:prop.w*.93,d:prop.d*.965,pillowV:-prop.d*.378,pillowZ:z-prop.d*.378,
-    pillowW:prop.w*.35,pillowD:.225,pillowH:.057};
+  const x=room.x+prop.x,z=room.z+prop.z,top=VIM_ROOM_FLOOR+prop.h+.11;
+  return vimBedLayout(x,z,0,top,prop.w*.93,prop.d*.965,prop.w*.35,.075);
 }
 
 function vimHouseTimber(mesh,x,y,z,w,h,d,tone='board',kind=53){
@@ -16795,8 +17020,7 @@ function vimHouseFurnish(mesh,room,prop){
     if(style==='bed'){
       const bed=vimBedroomBed();
       add(0,h+.052,0,bed.w,.116,bed.d,color,41);
-      mesh.ball(x,bed.top-.005,bed.pillowZ,bed.pillowW,.064,bed.pillowD,
-        RGB(...VIM_HOUSE_COLORS.light),41,0,0,10,18);
+      drawVimBedPillow(mesh,bed,RGB(...VIM_HOUSE_COLORS.light));
     } else if(style==='bench'){
       add(0,h+.052,0,w*.93,.116,d*.93,color,41);
       add(0,h+.163,-d*.31,w*.68,.111,d*.27,'light',41);
@@ -16986,6 +17210,13 @@ function recordHouseRoom(life,id){
   life.built.add('hut');
   life.rooms.add(id);
 }
+function vimBedroomNightPriority(a){
+  // Keep the choice stable while planning one night's sleep.
+  a.sleepPreference??=vimRandom();
+  const nearCamp=hypot(F[CX]-ISLAND_CAMP.x,F[CZ]-ISLAND_CAMP.z)<10;
+  if(a.sleepPreference<.09 && nearCamp && !vimNeedsWeatherShelter(a)) return 109;
+  return a.life.rooms.has('bedroom')?196:166;
+}
 function planVimHouseTasks(a,tasks){
   const life=a.life, rooms=currentVimRooms()??life.rooms;
   if(!rooms.has('lounge')) return;
@@ -17005,7 +17236,7 @@ function planVimHouseTasks(a,tasks){
     const night=vimNightPressure();
     const priority={
       lounge:17+23*(1-need.comfort),kitchen:life.food.berry+life.food.fruit>0?21+37*(1-need.energy):0,
-      bedroom:night>.55 && need.energy<.86?124:15+43*(1-need.energy),bath:12+40*(1-need.hygiene),wc:8+45*need.pressure,
+      bedroom:night>.55 && need.energy<.86?vimBedroomNightPriority(a):15+43*(1-need.energy),bath:12+40*(1-need.hygiene),wc:8+45*need.pressure,
       hearth:life.wood>0?12+37*(1-need.warmth):0,study:life.gear.has('paper')?22:13,
       workshop:life.wood+life.cord<10?29:15,balcony:21,
     }[room.id];
@@ -18873,7 +19104,8 @@ function availableVimTasks(x,y,z,site=vimLandSite(x,z)??VIM_HOME) {
   const covered=vimNeedsWeatherShelter(a);
   const personal=[];
   const sleep=vimCampingTask(a,site,x,z,covered);
-  if(sleep) (covered?personal:tasks).push(sleep);
+  if(sleep && (!covered || sleep.kind!=='campBed' && sleep.kind!=='tentBed'))
+    (covered?personal:tasks).push(sleep);
   planVimWardrobe(a,personal,x,y,z,site,covered);
   planVimPastimes(a,personal,site,x,y,z,covered);
   if(!covered){
@@ -18899,7 +19131,7 @@ function availableVimTasks(x,y,z,site=vimLandSite(x,z)??VIM_HOME) {
         p.id===VIM_DISCO_ID || p.id===VIM_FOG_ID?39:30,2.6,p));
     }
   }
-  if(covered) return [...vimWeatherTasks(a,tasks,site,x,y,z),...personal];
+  if(covered) return [...vimWeatherTasks(a,tasks,site,x,y,z,sleep),...personal];
   if(site.id!=='home'){
     const night=vimNightPressure();
     if(a.time>=a.nextUse.dive && !(night>.55 && life.homeNeeds.energy<.9)) tasks.push(vimTask('dive','Zurück ins Wasser',x,z,43-night*24,0));
@@ -21327,8 +21559,8 @@ function setVimAvatarPose(data,a=vim) {
     local[arm]=qMul(qAxis(0,0,1,armForward),qAxis(1,0,0,side*.68));
     local[arm+1]=qAxis(0,0,1,climbing?-.72:-.10-sitting*.67-gesture*(.34+.23*side)-pace*(.62+.12*cycle));
     local[arm+2]=qMul(qAxis(1,0,0,-side*.08),qAxis(0,1,0,side*.11));
-    local[leg]=qAxis(0,0,1,cycle*(dry&&lie===0?.46:dry?0:.27)+sitting*.94+.79*crouch-(task==='bedSleep'?.135*lie:0));
-    local[leg+1]=qAxis(0,0,1,-max(0.,cycle)*(dry&&lie===0?.60:dry?0:.52)-sitting*1.17-1.44*crouch+(task==='bedSleep'?.024*lie:0));
+    local[leg]=qAxis(0,0,1,cycle*(dry&&lie===0?.46:dry?0:.27)+sitting*.94+.79*crouch+(task==='bedSleep'?.014*lie:0));
+    local[leg+1]=qAxis(0,0,1,-max(0.,cycle)*(dry&&lie===0?.60:dry?0:.52)-sitting*1.17-1.44*crouch-(task==='bedSleep'?.032*lie:0));
     local[leg+2]=qAxis(0,0,1,dry?cycle*.12-lie*(task==='bedSleep'?.22:.30)+crouch*.53:finPitch+cycle*.17);
     if(recovery){
       local[arm]=qMul(qAxis(0,0,1,.62*tuck),qAxis(1,0,0,side*(.68+.19*tuck)));
@@ -21391,7 +21623,7 @@ function setVimAvatarPose(data,a=vim) {
       const reach=[.46*size,-.53*size,.205*size];
       const rotation=vimSwimJointFrame([.78,-.57,.27],[-.137,-.535,-.834],[.97,-.28,.05],[.06,-.46,-.89]);
       vimChain(index,neutral,reach,[-.37,-.88,.45],rotation,overrides);
-    } else if(index===6 && a.landTorch && !vimTorchOnFloor(a.landAction) &&
+    } else if(index===6 && a.landTorch && !a.landNightLight && !vimTorchOnFloor(a.landAction) &&
       !support && !choreography && !lie && !climbing && !consoleSeat){
       const sway=pace*.016*sin(elapsed*6.2), lift=a.landHighBeam?.072:0;
       const target=[(.306+sway)*size,(-.620+lift+sway*.5)*size,-.239*size];
@@ -21460,7 +21692,7 @@ function setVimAvatarPose(data,a=vim) {
         hand=vimJointAlignment([.72,-.65,side*.20],wrist.working?[.73,-.61,-side*.08]:[.80,-.47,side*.10]);
         pole=[-.40,-.53,side*.50];
       } else {
-        target=[-.158,-.729,side*.245];
+        target=task==='bedSleep'?[.018*size,-.761*size,side*.229*mix(1,size,.32)]:[-.158,-.729,side*.245];
         weight=wristRest;
         hand=vimJointAlignment([.62,-.55,side*.48],[.035,-1,side*.085]);
         pole=[-.45,.18,side*.47];
@@ -21494,7 +21726,7 @@ function setVimAvatarPose(data,a=vim) {
   const shore=vimShoreOutfit() || airborne || Boolean(ride && a.sailSteering!==undefined);
   data.set([F[CX],modelHeight,F[CZ],shore?1:0]);
   data.set(facing,4);
-  data[172]=vimUmbrellaInHand(a)?.62:a.diveFlare && (!dry || a===diverActor && !a.landAction)?.72*sstep(0,.76,a.diveFlare.age):paddle?.hands??(posture?posture.curl*seatedPose.settled:a.landAction?.propPose?.curl??(a.landAction?.propPose?(task==='volley'?.18:.66):a.landTorch && !vimTorchOnFloor(a.landAction)?-.86:0));
+  data[172]=vimUmbrellaInHand(a)?.62:a.diveFlare && (!dry || a===diverActor && !a.landAction)?.72*sstep(0,.76,a.diveFlare.age):paddle?.hands??(posture?posture.curl*seatedPose.settled:a.landAction?.propPose?.curl??(a.landAction?.propPose?(task==='volley'?.18:.66):a.landTorch && !a.landNightLight && !vimTorchOnFloor(a.landAction)?-.86:0));
   data.set(vimExpression(a,sstep(.68,.99,lie)),128);
   const outfit=a.landAction?.dress?.shown??a.life.outfit;
   if(shore) vimVisualOutfit(data,outfit);
@@ -22155,7 +22387,7 @@ function compactVimExportMesh(model){
 
 function vimExportGLB(model,texture){
   const {point,normal,joints,weights,uv,center,groups,minValue,maxValue}=model;
-  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.1.6'},scene:0,scenes:[{nodes:[0,1]}],
+  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.1.7'},scene:0,scenes:[{nodes:[0,1]}],
     nodes:[{name:'VIM',mesh:0,skin:0}],meshes:[],skins:[],accessors:[],bufferViews:[],buffers:[{}],
     materials:[],images:[],textures:[{source:0,sampler:0}],samplers:[{magFilter:9729,minFilter:9987,wrapS:33071,wrapT:33071}]};
   const chunks=[];
@@ -22308,7 +22540,7 @@ function sampleVimDebug(){
 }
 function vimDebugLogFile(){
   return new Blob([
-    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.1.6',dropped:vimDebugDropped})+'\n',
+    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.1.7',dropped:vimDebugDropped})+'\n',
     ...vimDebugLog.map(entry=>JSON.stringify(entry)+'\n'),
   ],{type:'text/plain'});
 }
@@ -23293,13 +23525,15 @@ const rockRim = makeRockRim(radiusLimit);
 const coastalSites=expandedWorld ? makeCoastalSites() : [];
 const quietReefs=expandedWorld ? makeQuietReefs() : [];
 const shelfDressing=expandedWorld ? makeShelfDressing() : [];
+const islandReefs=expandedWorld ? makeIslandReefs() : [];
+const dressedReefs=[...quietReefs,...shelfDressing,...islandReefs];
 for(const tile of outerShelf){
   const {x,z,extent,terrain,shoreFringe}=tile;
   delete tile.coverage;
   if(!shoreFringe && hypot(x-CAVE_ENTRANCE[0],z-CAVE_ENTRANCE[2])>extent+23 &&
       hypot(x-COAST.atoll.x,z-COAST.atoll.z)>extent+85 &&
       hypot(x-COAST.volcano.x,z-COAST.volcano.z)>extent+75 &&
-      [...quietReefs,...shelfDressing].every(reef=>hypot(x-reef.x,z-reef.z)>extent+17)) delete terrain.heightAt;
+      dressedReefs.every(reef=>hypot(x-reef.x,z-reef.z)>extent+17)) delete terrain.heightAt;
 }
 shelfSurfaces=null;
 const islandTiles=outerShelf.filter(tile=>tile.islandFringe).map(tile=>tile.terrain);
@@ -23325,10 +23559,13 @@ const lifeCounts = new Uint16Array(lakeLife.length);
 const torchBadge=$('torch');
 let playerHighBeam=false;
 function paintTorchBadge(){
-  torchBadge.hidden=!diveLight;
-  if(!diveLight) return;
+  const sleeping=vim?.sleepLight;
+  torchBadge.hidden=!diveLight && !sleeping;
+  if(torchBadge.hidden) return;
   const high=vim?vim.landHighBeam:!drift && playerHighBeam;
-  const label=vim?.landNightLight?'Nachtlicht · gedimmt':high?'Fernlicht · fokussiert':'Nahlicht · breiter Lichtkegel';
+  const light={torch:'Nachtlicht · gedimmt',oil:'Nachtlicht · Öllampe',hearth:'Nachtlicht · Kamin',
+    fire:'Nachtlicht · Lagerfeuer',candle:'Nachtlicht · Kerze',flare:'Nachtlicht · Fackel'}[sleeping];
+  const label=light??(high?'Fernlicht · fokussiert':'Nahlicht · breiter Lichtkegel');
   if(localizedElements.get(torchBadge)!==label) setLocalized(torchBadge,label);
 }
 function toggleTorch(highBeam=false){
@@ -24418,6 +24655,8 @@ function render(eye=null,target=null,shared=null){
         if(hypot(cx-reef.x,cy-reef.y,cz-reef.z)<70) drawReefGrowth(r,reef,reefDensity);
       for(const reef of shelfDressing)
         if(hypot(cx-reef.x,cy-reef.y,cz-reef.z)<54) drawReefGrowth(r,reef,reefDensity);
+      for(const reef of islandReefs)
+        if(hypot(cx-reef.x,cy-reef.y,cz-reef.z)<61) drawReefGrowth(r,reef,reefDensity);
     }
     for(const site of visibleSites) if(site.habitat) drawLakeMesh(r,site.habitat);
     for(const site of coastalSites) if(hypot(cx-site.x,cy-site.y,cz-site.z)<105) drawLakeMesh(r,site.mesh);
@@ -26256,7 +26495,7 @@ function setFlareLights(uniform, t) {
     const end=flareEndAge(f);
     const pulse=f.partyFade!==undefined?(color>=WHITE_STROBE?.25*strobePower(f.age,color):.94):
       color>=WHITE_STROBE?strobePower(f.age,color):.94+.06*sin(t*11+i*4);
-    const power=sstep(end,f.partyFade??end-9,f.age)*pulse;
+    const power=sstep(end,f.partyFade??end-9,f.age)*pulse*(f.sleepLight?.31:1);
     const x=f.x+.14*cos(f.yaw), z=f.z+.14*sin(f.yaw);
     // A stride of two keeps the color index separate from the flicker amplitude.
     uniform.set([x,f.y+.065,z,(color>=WHITE_STROBE?power:max(.001,power))+2*color],60+i*4);
@@ -27651,7 +27890,7 @@ function stepDiveActivity(dt,move){
   if(action.bed){
     const bed=action.bed;
     const blend=sstep(.30,2.9,elapsed)*sstep(0,2.15,remaining);
-    const [px,pz]=vimLocal(bed,0,bed.pillowV+vimRigJoints[2][1]+.051);
+    const [px,pz]=vimBedRestPosition(bed);
     nx=mix(x,px,blend);nz=mix(z,pz,blend);ny=mix(y,bed.top+.19,blend);
     diverActor.avatarPose=1+2*blend;
     action.restBlend=blend;
