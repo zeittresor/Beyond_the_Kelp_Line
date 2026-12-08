@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Beyond the Kelp Line 2.1.7
+<!-- Beyond the Kelp Line 2.1.18
 
 Original work: Abyssal Garden by Maksymilian Dendura (Noniv)
 This edition is a substantially modified and expanded fork maintained by Mirko A. Reimers (Zeittresor).
@@ -42,7 +42,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
-<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.1.7</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
+<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.1.18</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
 /* Size each control label for both languages. The hidden copy affects only layout. */
 .ui-copy {
   display:inline-grid;
@@ -791,7 +791,7 @@ body:not(.vim) #vim-book-read, #vim-book-read[hidden] { display:none; }
 <button type=button id=optics-out aria-label="Zoom out">−</button>
 <button type=button id=optics-in aria-label="Zoom in">+</button>
 <button type=button id=optics-close>Optik absetzen</button></div></div><div id=m><h1>Beyond the Kelp Line</h1><div id=a><div id=l><div id=p role=progressbar aria-label="Ladefortschritt" aria-valuemin=0 aria-valuemax=100 aria-valuenow=0><i id=b></i></div><p id=s>Der Tauchgang wird vorbereitet …</p><pre id=graphics-details hidden></pre><button id=retry-load type=button hidden>Mit niedrigen Details neu starten</button></div><div id=g><div id=menu-actions><button id=d>Abtauchen</button><button id=vim-start type=button>VIM beobachten</button><button id=drift-start type=button>Bildschirmschoner</button><button id=settings-open type=button aria-expanded=false aria-controls=settings>Einstellungen</button><div id=xr-menu hidden><button id=xr-dive type=button>In VR abtauchen</button>
-<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2 tabindex=-1>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.1.7</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div></details><details id=keyboard-options>
+<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2 tabindex=-1>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.1.18</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div></details><details id=keyboard-options>
   <summary>Tastenbelegung</summary>
   <div class=keyboard-content>
     <div id=keyboard-list></div>
@@ -820,7 +820,7 @@ body:not(.vim) #vim-book-read, #vim-book-read[hidden] { display:none; }
     <input id=save-file type=file accept=".json,application/json" hidden>
     <div id=save-review hidden>
       <strong id=save-filename></strong>
-      <p>Laden ersetzt den aktuellen Tauchfortschritt und das VIM-Gedächtnis.</p>
+      <p id=save-review-note>Laden ersetzt den aktuellen Tauchfortschritt und das VIM-Gedächtnis.</p>
       <div class=save-actions>
         <button id=save-apply type=button>Laden bestätigen</button>
         <button id=save-cancel type=button>Abbrechen</button>
@@ -1752,6 +1752,7 @@ const english=new Map(Object.entries({
   "Zielführung": "Navigation",
   "Zielführung beendet": "Navigation cleared",
   "Wegpunkt gespeichert": "Waypoint saved",
+  "Hier kann kein Wegpunkt gesetzt werden": "You cannot place a waypoint here",
   "Wegpunkt gelöscht": "Waypoint deleted",
   "Gib dem Wegpunkt einen Namen": "Name your waypoint",
   "100 Wegpunkte erreicht": "100 waypoints reached",
@@ -1995,6 +1996,8 @@ const english=new Map(Object.entries({
   "Laden ersetzt den aktuellen Tauchfortschritt und das VIM-Gedächtnis.": "Loading replaces the current diving progress and VIM’s memory.",
   "Spielstand als Datei gespeichert.": "Save game downloaded.",
   "Spielstand geladen.": "Save game loaded.",
+  "Spielstand wird gelesen …": "Reading save game …",
+  "Spielstand geladen. Wegpunkte und Navigationsziel konnten im Browser nicht gespeichert werden.": "Save game loaded. Waypoints and the navigation target could not be saved in the browser.",
   "Dieser Spielstand gehört zu einer anderen Weltgröße.": "This save game belongs to a different world size.",
   "Die Datei ist kein gültiger Spielstand.": "The file is not a valid save game.",
   "Erkundete Bereiche": "Areas explored",
@@ -6185,7 +6188,8 @@ function normalizeStationLock(value){
     phase==='open-sea' && doors[1]!==1 || phase==='open-lab' && doors[0]!==1 ||
     phase==='sealing-lab' && doors[1]>0 || phase==='idle' && doors.some(d=>d>0)) return null;
   const t=Number.isFinite(value.t)?clamp(value.t,0,STATION_PUMP_TIME):0;
-  const lock={phase,doors:doors.slice(),t,fill:phase.includes('lab')?0:1};
+  const drained=phase.includes('lab') || (phase==='idle' && value.fill===0);
+  const lock={phase,doors:doors.slice(),t,fill:drained?0:1};
   if(pumping) stationPump(lock,phase==='flood',t);
   return lock;
 }
@@ -12786,9 +12790,14 @@ function finishVimWaterEscape(a,success){
     return;
   }
   a.clearSwimPose=vimPose().slice(0,3);
-  const point=vimDirection(F[YAW],F[PIT]).map((v,k)=>a.clearSwimPose[k]+5*v);
-  a.recovery={until:a.time+5,bearing:{yaw:F[YAW],pitch:F[PIT]},target:{x:point[0],y:point[1],z:point[2]}};
   if(a.caveTrip) a.caveTrip.progress=a.time;
+  const point=vimDirection(F[YAW],F[PIT]).map((v,k)=>a.clearSwimPose[k]+5*v);
+  if(!vimEscapeLeg(a.clearSwimPose,point)){
+    a.recovery=null;
+    beginVimScan(a,true);
+    return;
+  }
+  a.recovery={until:a.time+5,bearing:{yaw:F[YAW],pitch:F[PIT]},target:{x:point[0],y:point[1],z:point[2]}};
 }
 
 function stepVimWaterEscape(a,dt){
@@ -12821,7 +12830,7 @@ function stepVimWaterEscape(a,dt){
   if(hypot(F[CX]-target[0],F[CY]-target[1],F[CZ]-target[2])<.025){
     escape.path.shift();
     escape.turnSince=a.time;
-    if(!escape.path.length) finishVimWaterEscape(a,true);
+    if(!escape.path.length) finishVimWaterEscape(a,vimEscapeOpen(vimPose().slice(0,3)));
   } else if(a.time-escape.turnSince>3.1) finishVimWaterEscape(a,false);
 }
 
@@ -13132,9 +13141,12 @@ function createVimSession(){
   [F[CX],F[CY],F[CZ],F[YAW],F[PIT]]=pose;
   vim.view={yaw:F[YAW],pitch:F[PIT],yawRate:0,pitchRate:0};
   const safe=F[CY];
-  if(safe<=-1.4 && !caveWalkableBank(F[CX],safe,F[CZ])) for(let offset=0;offset<=12;offset+=.4) {
-    const target=min(-1.5,safe+offset);
-    if(vimEnvironment(F[CX],target,F[CZ],[])>.64) { F[CY]=target; break; }
+  if(safe<=-1.4 && !caveWalkableBank(F[CX],safe,F[CZ]) &&
+     (!resumed || vimEscapeRoom(pose.slice(0,3),vim.view)<.018)){
+    for(let offset=0;offset<=12;offset+=.4) {
+      const target=min(-1.5,safe+offset);
+      if(vimEnvironment(F[CX],target,F[CZ],[])>.64) { F[CY]=target; break; }
+    }
   }
   walking=caveWalkableBank(F[CX],F[CY],F[CZ]) || F[CY]>=SURFACE_EYE-.13 && landFooting(F[CX],F[CZ])>=-.99;
   diveLight=F[CY]<-72 || caveModeAt(F[CX],F[CY],F[CZ])>0;
@@ -22387,7 +22399,7 @@ function compactVimExportMesh(model){
 
 function vimExportGLB(model,texture){
   const {point,normal,joints,weights,uv,center,groups,minValue,maxValue}=model;
-  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.1.7'},scene:0,scenes:[{nodes:[0,1]}],
+  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.1.18'},scene:0,scenes:[{nodes:[0,1]}],
     nodes:[{name:'VIM',mesh:0,skin:0}],meshes:[],skins:[],accessors:[],bufferViews:[],buffers:[{}],
     materials:[],images:[],textures:[{source:0,sampler:0}],samplers:[{magFilter:9729,minFilter:9987,wrapS:33071,wrapT:33071}]};
   const chunks=[];
@@ -22540,7 +22552,7 @@ function sampleVimDebug(){
 }
 function vimDebugLogFile(){
   return new Blob([
-    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.1.7',dropped:vimDebugDropped})+'\n',
+    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.1.18',dropped:vimDebugDropped})+'\n',
     ...vimDebugLog.map(entry=>JSON.stringify(entry)+'\n'),
   ],{type:'text/plain'});
 }
@@ -26519,29 +26531,44 @@ function setFlareLights(uniform, t) {
   return visibleFlares.length;
 }
 
-const worldMap=$('world-map'), chart=$('map-chart'), chartKey='costaMapWaypoints';
+const worldMap=$('world-map'), chart=$('map-chart');
+const legacyChartKey='costaMapWaypoints';
+const chartKey=expandedWorld?'bklExpandedMapWaypoints':'bklCoreMapWaypoints';
 const chartResolution=240;
 let mapOpen=false,mapWasInGame=false,mapTerrain=null,mapDraft=null;
 let waypoints=[],mapSelection='',mapTarget='';
 let chartExtent=0;
 const mapName=$('map-name'), mapList=$('map-points'), mapRange=$('map-range');
+function validWaypointPosition(point){
+  const {x,y,z}=point;
+  return [x,y,z].every(Number.isFinite) && hypot(x,z)<=LAKE_RADIUS+COAST_MARGIN &&
+    y>=DIVE_LIMIT && y<=savedHeightCeiling(x,z,20);
+}
+function validWaypointId(id){
+  return typeof id==='string' && /^u-[a-z0-9]{1,56}$/.test(id);
+}
 try {
-  const saved=JSON.parse(localStorage.getItem(chartKey)??'{}');
+  const saved=JSON.parse(localStorage.getItem(chartKey)??localStorage.getItem(legacyChartKey)??'{}');
   const ids=new Set();
-  if(Array.isArray(saved.points)) for(const p of saved.points.slice(0,100)){
-    if(typeof p?.id!=='string' || !p.id.startsWith('u-') || ids.has(p.id)
-      || typeof p.name!=='string' || !p.name.trim() || ![p.x,p.y,p.z].every(Number.isFinite)
-      || hypot(p.x,p.z)>LAKE_RADIUS+COAST_MARGIN || p.y < DIVE_LIMIT || p.y > 20) continue;
+  if(Array.isArray(saved.points)) for(const p of saved.points){
+    if(waypoints.length>=100) break;
+    if(!validWaypointId(p?.id) || ids.has(p.id)
+      || typeof p.name!=='string' || !p.name.trim() || !validWaypointPosition(p)
+      || (!expandedWorld && !inChartWater(p.x,p.z))) continue;
     ids.add(p.id);
     waypoints.push({...p,name:p.name.trim().slice(0,48)});
   }
-  if(typeof saved.target==='string') mapTarget=saved.target;
+  if(typeof saved.target==='string' && (!saved.target.startsWith('u-') || ids.has(saved.target))) mapTarget=saved.target;
 } catch {}
 
 function saveMap() {
   try {
     localStorage.setItem(chartKey,JSON.stringify({points:waypoints,target:mapTarget}));
-  } catch { setLocalized($('map-status'),'Speichern im Browser nicht verfügbar'); }
+    return true;
+  } catch {
+    setLocalized($('map-status'),'Speichern im Browser nicht verfügbar');
+    return false;
+  }
 }
 
 function inChartWater(x,z) {
@@ -26752,9 +26779,14 @@ function closeWorldMap() {
   if(mapWasInGame && !mob) capture();
 }
 function draftWaypoint(x,y,z) {
+  const point={x,y,z};
+  if(!validWaypointPosition(point) || !inChartWater(x,z)){
+    setLocalized($('map-status'),'Hier kann kein Wegpunkt gesetzt werden');
+    return;
+  }
   mapSelection='';
   mapList.value='';
-  mapDraft={x,y,z};
+  mapDraft=point;
   setLocalized($('map-status'),'');
   refreshMapSelection();
   mapName.focus();
@@ -28358,12 +28390,14 @@ function saveGameSnapshot() {
     vim:{...(vim?snapshotLiveVim():snapshotVimSurvey(readVimSurvey())),appearance:{...vimAppearance}},
   };
 }
+function savedHeightCeiling(x,z,normalCeiling) {
+  const lookout=cliffLookout && hypot(x-cliffLookout.top.x,z-cliffLookout.top.z)<14;
+  return lookout?max(normalCeiling,cliffLookout.top.y+WALK_EYE+1.6):normalCeiling;
+}
 function validSavePose(pose) {
   if(!Array.isArray(pose) || pose.length!==5 || !pose.every(Number.isFinite)) return false;
   const [x,y,z]=pose;
-  const lookout=cliffLookout && hypot(x-cliffLookout.top.x,z-cliffLookout.top.z)<14;
-  const ceiling=lookout?max(25,cliffLookout.top.y+WALK_EYE+1.6):25;
-  return y>=DIVE_LIMIT-.1 && y<=ceiling && hypot(x,z)<=coastlineRadius(atan2(z,x),radiusLimit)+(expandedWorld?5.1:.1);
+  return y>=DIVE_LIMIT-.1 && y<=savedHeightCeiling(x,z,25) && hypot(x,z)<=coastlineRadius(atan2(z,x),radiusLimit)+(expandedWorld?5.1:.1);
 }
 function parseSaveGame(text) {
   const file=JSON.parse(text);
@@ -28384,9 +28418,8 @@ function parseSaveGame(text) {
 
   const ids=new Set();
   const points=diver.points.map(p=>{
-    if(typeof p?.id!=='string' || !/^u-[a-z0-9]{1,56}$/.test(p.id) || ids.has(p.id) ||
-        typeof p.name!=='string' || !p.name.trim() || ![p.x,p.y,p.z].every(Number.isFinite) ||
-        hypot(p.x,p.z)>LAKE_RADIUS+COAST_MARGIN || p.y<DIVE_LIMIT || p.y>20) throw new Error('format');
+    if(!validWaypointId(p?.id) || ids.has(p.id) ||
+        typeof p.name!=='string' || !p.name.trim() || !validWaypointPosition(p)) throw new Error('format');
     ids.add(p.id);
     return {id:p.id,name:p.name.trim().slice(0,48),x:p.x,y:p.y,z:p.z};
   });
@@ -28447,7 +28480,7 @@ function applySaveGame(state) {
   foundItems.clear();
   for(const id of diver.items) foundItems.add(id);
   flarePackOpened=foundItems.has('flare-pack') && diver.flarePackOpened===true;
-  waypoints=diver.points;
+  waypoints=expandedWorld?diver.points:diver.points.filter(point=>inChartWater(point.x,point.z));
   mapTarget=mapPoint(diver.target)?.id??'';
   mapSelection='';
   mapDraft=null;
@@ -28462,7 +28495,8 @@ function applySaveGame(state) {
   const [x,y,z,yaw,pitch]=diver.walking?escapeVimWardrobe(diver.pose):diver.pose;
   F[CX]=x; F[CY]=y; F[CZ]=z;
   resetPlayerAirlock(x,y,z,diver.walking);
-  if(diver.airlock && expandedWorld && hypot(x-STATION_APPROACH.x,y-STATION_APPROACH.y,z-STATION_APPROACH.z)<31){
+  if(diver.airlock && expandedWorld && (stationViewAt(x,y,z)>0 ||
+     hypot(x-STATION_APPROACH.x,y-STATION_APPROACH.y,z-STATION_APPROACH.z)<31)){
     Object.assign(playerAirlock,diver.airlock);
   }
   F[YAW]=atan2(sin(yaw),cos(yaw)); F[PIT]=clamp(pitch,-1.55,1.55);
@@ -28499,7 +28533,7 @@ function applySaveGame(state) {
   setLocalized(bDive,'Weitertauchen');
   keep('costaDiscoveries',JSON.stringify([...seenSites]));
   saveLoot();
-  saveMap();
+  const mapSaved=saveMap();
   if(appearance){
     vimAppearance=appearance;
     keep('bklVimAppearance',JSON.stringify(vimAppearance));
@@ -28507,6 +28541,7 @@ function applySaveGame(state) {
     queueVimAppearance();
   }
   if(settings.debugMode) syncVimDebugWardrobe();
+  return mapSaved;
 }
 
 function downloadSaveGame(suffix=''){
@@ -28519,6 +28554,7 @@ function downloadSaveGame(suffix=''){
 }
 function bindSaveGame() {
   const status=$('save-status'),selector=$('save-file'),review=$('save-review'),filename=$('save-filename');
+  const note=$('save-review-note'),confirm=$('save-apply'),cancelButton=$('save-cancel');
   let pending=null,reading=0;
   const cancel=()=>{ reading++;pending=null;review.hidden=true;selector.value=''; };
   $('save-download').onclick=()=>{
@@ -28529,26 +28565,33 @@ function bindSaveGame() {
   selector.onchange=async()=>{
     const file=selector.files?.[0],request=++reading;
     if(!file) return;
+    pending=null;
+    filename.textContent=file.name;
+    setLocalized(note,'Spielstand wird gelesen …');
+    confirm.hidden=true;
+    review.hidden=false;
+    cancelButton.focus();
     try {
       if(file.size>SAVE_FILE_LIMIT) throw new Error('format');
       const text=await file.text();
       if(request!==reading) return;
       pending=parseSaveGame(text);
-      filename.textContent=file.name;
-      review.hidden=false;
-      $('save-apply').focus();
+      setLocalized(note,'Laden ersetzt den aktuellen Tauchfortschritt und das VIM-Gedächtnis.');
+      confirm.hidden=false;
+      confirm.focus();
     } catch(error) {
       if(request!==reading) return;
       cancel();
       setLocalized(status,error.message==='world'?'Dieser Spielstand gehört zu einer anderen Weltgröße.':'Die Datei ist kein gültiger Spielstand.');
     }
   };
-  $('save-cancel').onclick=()=>{ cancel();$('save-open-file').focus(); };
-  $('save-apply').onclick=()=>{
+  cancelButton.onclick=()=>{ cancel();$('save-open-file').focus(); };
+  confirm.onclick=()=>{
     if(!pending) return;
-    applySaveGame(pending);
+    const mapSaved=applySaveGame(pending);
     cancel();
-    setLocalized(status,'Spielstand geladen.');
+    setLocalized(status,mapSaved?'Spielstand geladen.'
+      :'Spielstand geladen. Wegpunkte und Navigationsziel konnten im Browser nicht gespeichert werden.');
     $('save-open-file').focus();
   };
 }
