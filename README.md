@@ -3,7 +3,7 @@
 **A dreamy underwater world you can swim through, right in your browser.**
 
 1. Download [`index.html`](index.html) or start it directly at https://beyond-the-kelp-line.zeittresor.de/
-2. Open it in **Chrome** or **Edge** or **Firefox** on a desktop computer.
+2. Open it in latest **Firefox** on a desktop computer (might work in **Chrome** but with issues currently)
 3. Wait a few seconds while the world is built, then press **Dive** (to dive for yourself), **VIM** (to observe an NPC who lives there) or **Screensaver** and enjoy.
 
 <img width="2560" height="1080" alt="2026-11-28 22_00_43-Greenshot" src="https://github.com/user-attachments/assets/99a70124-8ffd-45f8-80c9-c490040dd778" />
