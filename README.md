@@ -48,6 +48,8 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 
 **A dreamy underwater world you can swim through, right in your browser.**
 
+(First of all - most images might be captured in past sessions - i have not the time to capture new images often because i work often at this project and i change / extenend / add a lot from time to time).
+
 1. Download [`index.html`](index.html) or start it directly at https://beyond-the-kelp-line.zeittresor.de/
 2. Open it in latest **Firefox** on a desktop computer (might work in **Chrome** but with issues currently)
 3. Wait a few seconds while the world is built, then press **Dive** (to dive for yourself), **VIM** (to observe an NPC who lives there) or **Screensaver** and enjoy.
