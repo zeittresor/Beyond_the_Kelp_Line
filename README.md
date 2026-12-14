@@ -1,5 +1,51 @@
 # Abyssal Garden - Extended Beyond the Kelp Line Version
 
+## What's New in Beyond the Kelp Line (v2.1.35)
+
+A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyssal-garden), transforming the original underwater exploration demo into an interactive world with autonomous virtual life.
+
+### New Features & Experiences
+
+- 🌊 Expanded underwater world with additional regions, caves, islands, beaches and explorable coastlines
+- 🏝️ Walk on land, explore islands and return to underwater exploration
+- 🤖 **VIM (Virtual Intelligence Matrix)** – an autonomous virtual character with simulated behavior, memory, learning and exploration
+- 🧠 Visual cortex activity, behavioral tracking, research logs and exploration history
+- 👤 Advanced VIM character editor with body and face customization, hairstyles, clothing, colors and textures
+- 👗 Collect, change and customize clothing and equipment
+- 🏠 Autonomous building, resource gathering, gardening and home development
+- 🌱 Collect seeds, grow plants and harvest fruits
+- 🐟 Fish-catching and release activities
+- 🤝 Meet VIM, become friends, follow each other, exchange items and explore together
+- 🎮 Play Connect Four, Ludo, Sudoku and Solitaire
+- 🖥️ Interactive computer terminals featuring Snake, Paint, Reef Defense, Notes and ELIZA
+- 📖 Discover books, read chapters and use optional text-to-speech narration
+- 🎨 Watch VIM create paintings, sketches and other artwork
+- 📷 View and export paintings and aerial photographs
+- ⛵ Build and sail a boat with interactive rudder and sail controls
+- 🔦 Diving equipment including adjustable flashlights, colored flares, strobes and UV lighting
+- 🧭 Interactive world map, custom waypoints, compass and destination guidance
+- 🎒 Inventory system with collectibles, resources, equipment, blueprints and treasure chests
+- 🌦️ Dynamic weather, rain, thunderstorms and an optional day/night cycle
+- 🌌 Astronomical night sky with stars, planets and galaxies
+- 🔭 Binoculars and telescope for observing distant objects and celestial bodies
+- 🏆 Achievements, discoveries and exploration progress tracking
+- 💾 Save and load game progress, including VIM's memories and development
+- 🎥 Automatic cinematic camera tours and screensaver mode
+- 🕹️ First-person and third-person camera modes with adjustable viewpoints
+- 🥽 Optional WebXR virtual reality and red/cyan anaglyph 3D modes
+- 🌍 English and German interface
+- 🎹 Customizable keyboard controls and expanded graphics, audio and accessibility settings
+- 🛠️ Debug tools, VIM live editing, coordinate display and logging
+- 📦 Browser-based, with no traditional installation required
+
+### Three Ways to Experience the World
+
+- **Dive** – Explore, discover, interact, collect, build and play.
+- **VIM** – Observe an autonomous virtual character learning and living in the world.
+- **Screensaver** – Enjoy cinematic journeys through the environment.
+
+*All features are part of the evolving experimental simulation. Some activities depend on exploration progress, unlocked equipment, browser capabilities or enabled settings.*
+
 **A dreamy underwater world you can swim through, right in your browser.**
 
 1. Download [`index.html`](index.html) or start it directly at https://beyond-the-kelp-line.zeittresor.de/
