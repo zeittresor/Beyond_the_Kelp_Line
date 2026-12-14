@@ -54,6 +54,8 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 2. Open it in latest **Firefox** on a desktop computer (might work in **Chrome** but with issues currently)
 3. Wait a few seconds while the world is built, then press **Dive** (to dive for yourself), **VIM** (to observe an NPC who lives there) or **Screensaver** and enjoy.
 
+(Make sure to refresh the version - if your browser load a old version press F5 to refresh, to enter / leave full screen mode press F11).
+
 <img width="2560" height="1080" alt="2026-11-28 22_00_43-Greenshot" src="https://github.com/user-attachments/assets/99a70124-8ffd-45f8-80c9-c490040dd778" />
 <img width="2560" height="1080" alt="2026-11-28 22_08_34-Greenshot" src="https://github.com/user-attachments/assets/0fcfa68d-a79e-47c3-a5f6-56321279e5bd" />
 <img width="2560" height="1080" alt="2026-12-12 23_44_10-Greenshot" src="https://github.com/user-attachments/assets/2fd2e1e8-dfa8-41fc-997f-c9d15a41f655" />
