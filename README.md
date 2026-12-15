@@ -1,6 +1,6 @@
 # Abyssal Garden - Extended Beyond the Kelp Line Version
 
-## What's New in Beyond the Kelp Line (v2.1.35)
+## What's New in Beyond the Kelp Line (v2.1.40)
 
 A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyssal-garden), transforming the original underwater exploration demo into an interactive world with autonomous virtual life.
 
