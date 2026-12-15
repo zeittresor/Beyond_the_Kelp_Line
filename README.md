@@ -20,6 +20,7 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 - 🖥️ Interactive computer terminals featuring Snake, Paint, Reef Defense, Notes and ELIZA
 - 📖 Discover books, read chapters and use optional text-to-speech narration
 - 🎨 Watch VIM create paintings, sketches and other artwork
+- 🎸 Listen VIM making music (guitar, flute, handpan, harp) and export the songs
 - 📷 View and export paintings and aerial photographs
 - ⛵ Build and sail a boat with interactive rudder and sail controls
 - 🔦 Diving equipment including adjustable flashlights, colored flares, strobes and UV lighting
