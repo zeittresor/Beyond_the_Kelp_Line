@@ -15,6 +15,8 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 - 🏠 Autonomous building, resource gathering, gardening and home development
 - 🌱 Collect seeds, grow plants and harvest fruits
 - 🐟 Fish-catching and release activities
+- 🎉 Watch the VIM making party and dance
+- 🌌 Deep water and under water cave diving
 - 🤝 Meet VIM, become friends, follow each other, exchange items and explore together
 - 🎮 Play Connect Four, Ludo, Sudoku and Solitaire
 - 🖥️ Interactive computer terminals featuring Snake, Paint, Reef Defense, Notes and ELIZA
