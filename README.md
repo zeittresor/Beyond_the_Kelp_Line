@@ -156,6 +156,10 @@ Some easy first tweaks:
 - **Swimming speed:** search for `26 : 7` in `main.js` (fast speed : normal speed)
 - If you enable the debug mode you can use the VIM editor to modify the character or export it changed as GLP/OBJ file
 
+## Source
+
+https://github.com/zeittresor/Beyond_the_Kelp_Line
+
 ## License
 
 [MIT](LICENSE): free to use, change and share, including in your own projects.
