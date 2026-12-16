@@ -65,7 +65,9 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 <img width="2560" height="1080" alt="710170152-ee1f1e53-de28-46b4-b46c-34ef48103afc" src="https://github.com/user-attachments/assets/e2d9dd97-f30d-40f8-a784-26e9ef11e1df" />
 <img width="2560" height="1080" alt="2026-11-18 18_52_06-Greenshot" src="https://github.com/user-attachments/assets/6b206345-55e7-42a1-8233-49e386cb6ff2" />
 <img width="2560" height="1080" alt="2026-11-18 18_53_50-Greenshot" src="https://github.com/user-attachments/assets/7e8ab920-5eff-46fa-8efe-d7db05358587" />
+<img width="2560" height="1080" alt="2026-12-16 21_40_41-Greenshot" src="https://github.com/user-attachments/assets/4aac9e2f-5d6e-4100-a713-949ec75c79f0" />
 <img width="2560" height="1080" alt="2026-11-29 13_28_23-Greenshot" src="https://github.com/user-attachments/assets/6b27daf4-39a2-4f4f-a05a-7de962379cf5" />
+<img width="2560" height="1080" alt="2026-12-16 21_21_36-Greenshot" src="https://github.com/user-attachments/assets/f345ebae-1c34-4b22-804a-2c7246e471f8" />
 
 Nothing to install, and it works offline. It needs a browser with **WebGPU**. If you see *"This scene needs WebGPU"*, update your browser or switch to Chrome / Edge. Do not use this using Smartphone because it could happen that the sound is not working or something like that.
 
