@@ -59,7 +59,7 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 
 (Make sure to refresh the version - if your browser load a old version press F5 to refresh, to enter / leave full screen mode press F11).
 
-<img width="2560" height="1080" alt="2026-11-28 22_00_43-Greenshot" src="https://github.com/user-attachments/assets/99a70124-8ffd-45f8-80c9-c490040dd778" />
+<img width="2560" height="1080" alt="2026-12-16 21_32_27-Greenshot" src="https://github.com/user-attachments/assets/e5e4ffd2-e11c-48e3-942e-917f2b9aa3ee" />
 <img width="2560" height="1080" alt="2026-11-28 22_08_34-Greenshot" src="https://github.com/user-attachments/assets/0fcfa68d-a79e-47c3-a5f6-56321279e5bd" />
 <img width="2560" height="1080" alt="2026-12-12 23_44_10-Greenshot" src="https://github.com/user-attachments/assets/2fd2e1e8-dfa8-41fc-997f-c9d15a41f655" />
 <img width="2560" height="1080" alt="710170152-ee1f1e53-de28-46b4-b46c-34ef48103afc" src="https://github.com/user-attachments/assets/e2d9dd97-f30d-40f8-a784-26e9ef11e1df" />
