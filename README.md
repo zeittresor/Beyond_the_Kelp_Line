@@ -71,7 +71,8 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 <img width="2560" height="1080" alt="2026-11-29 13_28_23-Greenshot" src="https://github.com/user-attachments/assets/6b27daf4-39a2-4f4f-a05a-7de962379cf5" />
 <img width="2560" height="1080" alt="2026-12-16 21_21_36-Greenshot" src="https://github.com/user-attachments/assets/f345ebae-1c34-4b22-804a-2c7246e471f8" />
 
-Nothing to install, and it works offline. It needs a browser with **WebGPU**. If you see *"This scene needs WebGPU"*, update your browser or switch to Chrome / Edge. Do not use this using Smartphone because it could happen that the sound is not working or something like that.
+
+Nothing to install, and it works offline. It needs a browser with **WebGPU**. If you see *"This scene needs WebGPU"*, update your browser. I have tested this only using latest Firefox Browser.
 
 ## What's down there
 
