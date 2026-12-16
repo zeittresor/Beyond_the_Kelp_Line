@@ -24,6 +24,8 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 - 🎨 Watch VIM create paintings, photos, sketches and other exportable artwork 
 - 🎸 Listen VIM making music (guitar, flute, handpan, harp) and export the songs
 - 📷 View and export paintings and aerial photographs
+- 🛺 Driving land vehicles
+- 🚌 Camping and tent sleeping
 - ⛵ Build and sail a boat with interactive rudder and sail controls
 - 🔦 Diving equipment including adjustable flashlights, colored flares, strobes and UV lighting
 - 🧭 Interactive world map, custom waypoints, compass and destination guidance
