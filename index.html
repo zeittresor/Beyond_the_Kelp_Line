@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Beyond the Kelp Line 2.1.43
+<!-- Beyond the Kelp Line 2.1.44
 
 Original work: Abyssal Garden by Maksymilian Dendura (Noniv)
 This edition is a substantially modified and expanded fork maintained by Mirko A. Reimers (Zeittresor).
@@ -49,7 +49,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
-<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.1.43</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
+<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.1.44</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
 /* Size each control label for both languages. The hidden copy affects only layout. */
 .ui-copy {
   display:inline-grid;
@@ -378,6 +378,16 @@ body:not(.vim) #vim-panel, #vim-panel[hidden], .g.vim #o { display:none; }
 #vim-restart-review .save-actions { display:flex; flex-wrap:wrap; }
 #vim-restart-confirm { background:#79542b; color:#fff9e9; }
 #vim-restart-status { flex:1 0 100%; margin:0; font-size:.84em; }
+#debug-cheats:not([hidden]) { display:grid; width:100%; gap:.48em; margin-top:.75em; padding-top:.85em; border-top:1px solid #6394a566; text-align:left; }
+#debug-cheats div { display:flex; flex-wrap:wrap; gap:.45em; }
+#debug-cheat-code { flex:1 1 11em; min-width:0; padding:.46em .58em; border:1px solid #6192a5; border-radius:.35em; color:#e8faff; background:#061c26; font:inherit; }
+#debug-cheat-status:empty { display:none; }
+#debug-cheat-status { font-size:.88em; }
+#debug-chest-search:not([hidden]), .debug-instrument-action { display:flex; flex-wrap:wrap; align-items:center; gap:.45rem; }
+#debug-chest-filter, .debug-instrument-action select { max-width:100%; min-width:0; color:#e8faff; background:#0b2833; border:1px solid #6394a5; border-radius:.35em; padding:.4em; }
+#dive-chest-controls [data-depot-row][hidden] { display:none; }
+.debug-instrument-action select { flex:1 1 11em; }
+
 #vim-life { border-top:1px solid #65aebd6b; margin-top:.48rem; padding-top:.48rem; }
 #vim-life summary { cursor:pointer; font-weight:650; }
 #vim-life h3 { margin:.7rem 0 .18rem; color:#9ee8ed; font-size:.77rem; }
@@ -982,7 +992,7 @@ body:not(.vim) #vim-book-read, #vim-book-read[hidden] { display:none; }
 <button type=button id=optics-out aria-label="Zoom out">−</button>
 <button type=button id=optics-in aria-label="Zoom in">+</button>
 <button type=button id=optics-close>Optik absetzen</button></div></div><div id=m><h1>Beyond the Kelp Line</h1><div id=a><div id=l><div id=p role=progressbar aria-label="Ladefortschritt" aria-valuemin=0 aria-valuemax=100 aria-valuenow=0><i id=b></i></div><p id=s>Der Tauchgang wird vorbereitet …</p><pre id=graphics-details hidden></pre><button id=retry-load type=button hidden>Mit niedrigen Details neu starten</button></div><div id=g><div id=menu-actions><button id=d>Abtauchen</button><button id=vim-start type=button>VIM beobachten</button><button id=drift-start type=button>Bildschirmschoner</button><button id=settings-open type=button aria-expanded=false aria-controls=settings>Einstellungen</button><div id=xr-menu hidden><button id=xr-dive type=button>In VR abtauchen</button>
-<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2 tabindex=-1>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.1.43</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div></details><details id=settings-help class=controls-help><summary>Hilfe</summary><div class=help-notes><h3>Tauchen und an Land gehen</h3><p>Klicke ins Bild, um dich mit der Maus umzusehen. An einem flachen Ufer kannst du langsam an Land schwimmen. Wenn eine Aktion eingeblendet wird, gilt die dort angezeigte Taste.</p><dl><div><dt><kbd data-binding="KeyW KeyA KeyS KeyD"></kbd></dt><dd>Schwimmen oder gehen</dd></div><div><dt><kbd data-binding="Space KeyQ"></kbd></dt><dd>Auftauchen, an Land springen oder abtauchen</dd></div><div><dt><kbd data-binding="ShiftLeft"></kbd></dt><dd>Schneller bewegen, wenn die Umgebung und Ausrüstung es erlauben</dd></div><div><dt><kbd data-binding="KeyE TorchHigh"></kbd></dt><dd>Tauchlampe umschalten oder Fernlicht wählen</dd></div><div><dt><kbd data-binding="KeyG KeyI"></kbd></dt><dd>Mit der eingeblendeten Aktion interagieren oder das Inventar öffnen</dd></div><div><dt><kbd data-binding="QuadMount"></kbd></dt><dd>In den Buggy ein- oder aussteigen</dd></div><div><dt><kbd data-binding="KeyF HoldFlare KeyR"></kbd></dt><dd>Ausgewähltes Licht werfen oder halten. Bei einem entsprechenden Hinweis Vorräte auffüllen.</dd></div><div><dt><kbd data-binding="KeyV OrbitView"></kbd></dt><dd>Perspektive wechseln. In der Außenansicht beim Ziehen die Taste für den Kamerablick halten.</dd></div></dl><h3>VIM beobachten</h3><p>Die VIM entscheidet selbst, wohin sie geht. Das Forschungslogbuch zeigt ihre bisherigen Beobachtungen. Erscheint „Buch mitlesen“, öffnet der Knopf das Buch und pausiert die Spielzeit.</p><dl><div><dt><kbd data-binding="KeyV"></kbd></dt><dd>Zwischen Außenansicht, Ich-Perspektive und Filmkamera wechseln</dd></div><div><dt><kbd data-binding="KeyP"></kbd></dt><dd>Die Beobachtung pausieren oder fortsetzen</dd></div><div><dt><kbd data-binding="KeyR"></kbd></dt><dd>Der VIM aus einer Blockade helfen</dd></div><div><dt>Maus</dt><dd>Ziehen zum Umsehen. Mit dem Mausrad zoomen. In der Filmkamera wechseln Klicks den Standort.</dd></div></dl><h3>Karte, Zeit und Rückkehr</h3><p>Auf der Karte kannst du die aktuelle Position prüfen und sichtbare Ziele markieren. Unter „Tastenbelegung“ lassen sich die angezeigten Tasten ändern.</p><dl><div><dt><kbd data-binding="KeyN"></kbd></dt><dd>Karte öffnen oder schließen</dd></div><div><dt><kbd data-binding="SleepHour"></kbd></dt><dd>30 Spielminuten vorspringen</dd></div><div><dt><kbd data-binding="KeyM KeyH"></kbd></dt><dd>Ton umschalten oder beim Tauchen die Leistungsanzeige aufrufen</dd></div><div><dt><kbd data-binding="Escape"></kbd></dt><dd>Dialog schließen, zum Hauptmenü zurückkehren oder die Beobachtung beziehungsweise Kamerafahrt beenden</dd></div><div><dt><kbd data-binding="F1"></kbd></dt><dd>Hilfe öffnen. Während der VIM-Beobachtung geht es dazu in die Einstellungen. Danach lässt sich die Beobachtung im Hauptmenü fortsetzen.</dd></div></dl><h3>VIM-Editor</h3><p>In beiden Vorschauen kannst du die Figur durch Ziehen drehen. Der Zoomregler und das Mausrad ändern den Ausschnitt jeder Vorschau einzeln.</p></div></details><details id=keyboard-options>
+<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2 tabindex=-1>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.1.44</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div></details><details id=settings-help class=controls-help><summary>Hilfe</summary><div class=help-notes><h3>Tauchen und an Land gehen</h3><p>Klicke ins Bild, um dich mit der Maus umzusehen. An einem flachen Ufer kannst du langsam an Land schwimmen. Wenn eine Aktion eingeblendet wird, gilt die dort angezeigte Taste.</p><dl><div><dt><kbd data-binding="KeyW KeyA KeyS KeyD"></kbd></dt><dd>Schwimmen oder gehen</dd></div><div><dt><kbd data-binding="Space KeyQ"></kbd></dt><dd>Auftauchen, an Land springen oder abtauchen</dd></div><div><dt><kbd data-binding="ShiftLeft"></kbd></dt><dd>Schneller bewegen, wenn die Umgebung und Ausrüstung es erlauben</dd></div><div><dt><kbd data-binding="KeyE TorchHigh"></kbd></dt><dd>Tauchlampe umschalten oder Fernlicht wählen</dd></div><div><dt><kbd data-binding="KeyG KeyI"></kbd></dt><dd>Mit der eingeblendeten Aktion interagieren oder das Inventar öffnen</dd></div><div><dt><kbd data-binding="QuadMount"></kbd></dt><dd>In den Buggy ein- oder aussteigen</dd></div><div><dt><kbd data-binding="KeyF HoldFlare KeyR"></kbd></dt><dd>Ausgewähltes Licht werfen oder halten. Bei einem entsprechenden Hinweis Vorräte auffüllen.</dd></div><div><dt><kbd data-binding="KeyV OrbitView"></kbd></dt><dd>Perspektive wechseln. In der Außenansicht beim Ziehen die Taste für den Kamerablick halten.</dd></div></dl><h3>VIM beobachten</h3><p>Die VIM entscheidet selbst, wohin sie geht. Das Forschungslogbuch zeigt ihre bisherigen Beobachtungen. Erscheint „Buch mitlesen“, öffnet der Knopf das Buch und pausiert die Spielzeit.</p><dl><div><dt><kbd data-binding="KeyV"></kbd></dt><dd>Zwischen Außenansicht, Ich-Perspektive und Filmkamera wechseln</dd></div><div><dt><kbd data-binding="KeyP"></kbd></dt><dd>Die Beobachtung pausieren oder fortsetzen</dd></div><div><dt><kbd data-binding="KeyR"></kbd></dt><dd>Der VIM aus einer Blockade helfen</dd></div><div><dt>Maus</dt><dd>Ziehen zum Umsehen. Mit dem Mausrad zoomen. In der Filmkamera wechseln Klicks den Standort.</dd></div></dl><h3>Karte, Zeit und Rückkehr</h3><p>Auf der Karte kannst du die aktuelle Position prüfen und sichtbare Ziele markieren. Unter „Tastenbelegung“ lassen sich die angezeigten Tasten ändern.</p><dl><div><dt><kbd data-binding="KeyN"></kbd></dt><dd>Karte öffnen oder schließen</dd></div><div><dt><kbd data-binding="SleepHour"></kbd></dt><dd>30 Spielminuten vorspringen</dd></div><div><dt><kbd data-binding="KeyM KeyH"></kbd></dt><dd>Ton umschalten oder beim Tauchen die Leistungsanzeige aufrufen</dd></div><div><dt><kbd data-binding="Escape"></kbd></dt><dd>Dialog schließen, zum Hauptmenü zurückkehren oder die Beobachtung beziehungsweise Kamerafahrt beenden</dd></div><div><dt><kbd data-binding="F1"></kbd></dt><dd>Hilfe öffnen. Während der VIM-Beobachtung geht es dazu in die Einstellungen. Danach lässt sich die Beobachtung im Hauptmenü fortsetzen.</dd></div></dl><h3>VIM-Editor</h3><p>In beiden Vorschauen kannst du die Figur durch Ziehen drehen. Der Zoomregler und das Mausrad ändern den Ausschnitt jeder Vorschau einzeln.</p></div></details><details id=keyboard-options>
   <summary>Tastenbelegung</summary>
   <div class=keyboard-content>
     <div id=keyboard-list></div>
@@ -1093,6 +1103,12 @@ body:not(.vim) #vim-book-read, #vim-book-read[hidden] { display:none; }
     </div>
   </div>
   <p id=vim-restart-status role=status></p>
+  <form id=debug-cheats hidden>
+    <label for=debug-cheat-code>Debug-Cheat-Code</label>
+    <div><input id=debug-cheat-code type=text maxlength=48 spellcheck=false autocomplete=off autocapitalize=none>
+      <button type=submit>Ausführen</button></div>
+    <output id=debug-cheat-status role=status></output>
+  </form>
 </div></section></div></div></div><output id=vim-drone-toast role=status hidden></output><button id=xr-exit type=button hidden>VR beenden</button><button id=o aria-label=Menü>≡</button><pre id=i></pre><div id=drift-hint hidden>Esc oder Klick zum Beenden</div><div id=flare-pickup hidden><kbd data-binding=KeyR>R</kbd> · <span>Vorräte aus der Fackelkiste nehmen</span></div><aside id=inventory role=dialog aria-modal=true aria-labelledby=inventory-title><div id=inventory-card><h2 id=inventory-title>Inventar</h2><fieldset id=flare-colors hidden><legend>Fackeln und Strobes</legend><div><label class="flare-choice flare-choice-0"><input type=radio name=flare-color value=0 checked><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Rot</span><strong id=flare-count-0>8</strong></label><label class="flare-choice flare-choice-1"><input type=radio name=flare-color value=1><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Grün</span><strong id=flare-count-1>6</strong></label><label class="flare-choice flare-choice-2"><input type=radio name=flare-color value=2><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="m4 15 8-8 5 5-8 8H4Zm6-6 5 5m2-10 1-2m3 5 2-1m-4 5h3"/></svg><span>Blau</span><strong id=flare-count-2>6</strong></label><label class="flare-choice flare-choice-strobe"><input type=radio name=flare-color value=3><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Weißer Strobe</span><strong id=flare-count-3>4</strong></label><label class="flare-choice flare-choice-strobe-orange"><input type=radio name=flare-color value=4><svg class=flare-icon viewBox="0 0 24 24" aria-hidden=true fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round><path d="M11 3 5 13h6l-1 8 8-11h-6l2-7Z"/></svg><span>Oranger Strobe</span><strong id=flare-count-4>4</strong></label><label class="flare-choice flare-choice-uv"><input type=radio name=flare-color value=5><span>Schwarzlicht-Flare</span><strong id=flare-count-5>0</strong></label></div></fieldset><button type=button id=flare-throw hidden>Zünden und werfen</button><details id=dive-actions open>
   <summary>Tauchausrüstung und Landgang</summary>
   <output id=dive-resources></output>
@@ -1107,6 +1123,7 @@ body:not(.vim) #vim-book-read, #vim-book-read[hidden] { display:none; }
   </details>
   <details id=dive-chest hidden>
     <summary>Truhenlager</summary>
+    <label id=debug-chest-search hidden>Truhe filtern <input id=debug-chest-filter type=search maxlength=80></label>
     <div id=dive-chest-controls></div>
   </details>
   <details id=dive-books hidden>
@@ -2726,6 +2743,21 @@ for(const [key,value] of Object.entries({"UV-Textur importieren": "Import UV tex
 for(const [key,value] of Object.entries({"Spieltisch": "Game table", "Zum Spieltisch": "Go to the game table", "4 gewinnt": "Four in a Row", "Mensch ärgere dich nicht": "Ludo", "Vier gewinnt · Spielschachtel": "Four in a Row · Game box", "Mensch ärgere dich nicht · Spielschachtel": "Ludo · Game box", "Sudoku-Heft": "Sudoku booklet", "VIM spielt.": "VIM is playing.", "Mit VIM am Tisch": "At the table with VIM", "VIM beobachten": "Watch VIM", "Allein spielen": "Play solo", "Wähle ein Spiel, zu dem du VIM einladen möchtest.": "Choose a game to invite VIM to play.", "Ihr nehmt gegenüber am Tisch Platz.": "You take seats across from one another.", "VIM findet gerade keinen freien Weg zum Tisch.": "VIM cannot find a clear route to the table.", "VIM hat die Partie beendet.": "VIM has finished playing.", "Der Weg zum Spieltisch ist blockiert.": "The route to the table is blocked.", "Partie verlassen": "Leave game", "Neues Spiel": "New game", "Partie ansehen": "Watch game", "VIM ist am Zug.": "It is VIM’s turn.", "Du hast gewonnen.": "You won.", "VIM hat gewonnen.": "VIM won.", "Unentschieden.": "Draw.", "Wähle eine Spalte.": "Choose a column.", "Spalte": "Column", "Zeile": "Row", "Wähle eine markierte Figur.": "Choose a highlighted piece.", "Du darfst würfeln.": "Roll the die.", "Dein Wurf": "Your roll", "VIMs Wurf": "VIM’s roll", "Deine Figur": "Your piece", "VIMs Figur": "VIM’s piece", "Würfel": "Die", "Würfeln": "Roll", "Wähle ein freies Feld und gib eine Zahl ein.": "Select a cell and enter a number.", "Sudoku gelöst.": "Sudoku solved.", "VIM hat die Aufgabe gelöst.": "VIM solved the puzzle.", "Solitaire gewonnen.": "Solitaire won.", "VIM hat Solitaire gewonnen.": "VIM won at Solitaire.", "Wähle eine offene Karte oder ziehe vom Stapel.": "Select a face-up card or draw from the stock.", "Wähle eine Zielfläche.": "Choose a destination.", "Kartenstapel": "Stock", "Ablage": "Waste", "Zielstapel": "Foundation", "Leere Spalte": "Empty column", "Verdeckte Karte": "Face-down card", "Sudoku spielen": "Play Sudoku", "Ein Sudoku gespielt": "Played Sudoku", "Nacktbaden und unbekleidetes Sonnenbaden erlauben (VIM)": "Allow skinny-dipping and sunbathing without swimwear (VIM)", "Im flachen Wasser baden": "Bathe in shallow water", "Im flachen Wasser gebadet": "Bathed in shallow water"})) english.set(key,value);
 english.set('Bikini im Strandbeutel','Bikini in a beach bag');
 for(const [key,value] of Object.entries({"Feuerstelle": "Fire ring", "Hier ist es zu nass für ein Lagerfeuer.": "It is too wet to light a campfire here.", "Du brauchst ein Feuerzeug.": "You need a lighter.", "Du brauchst trockenes Holz.": "You need dry wood.", "Lagerfeuer brennt.": "The campfire is lit.", "Lagerfeuer gelöscht.": "The campfire is out."})) english.set(key,value);
+for(const [key,value] of Object.entries({
+  'Debug-Cheat-Code':'Debug cheat code','Ausführen':'Run',
+  'Debug-Modus ist ausgeschaltet.':'Debug mode is off.',
+  'Klarer, warmer Nachmittag eingestellt.':'Set to a clear, warm afternoon.',
+  'Unbekannter Cheat-Code.':'Unknown cheat code.',
+  'Dieser Cheat braucht die erweiterte Welt.':'This cheat requires the expanded world.',
+  'Die Truhe auf der Hauptinsel ist aufgefüllt.':'The main island chest has been restocked.',
+  'Bitte vor dem Umsetzen von beiden Buggys absteigen.':'Dismount both buggies before moving them.',
+  'Auf der Hauptinsel sind keine zwei freien Stellplätze verfügbar.':'No two clear parking spots are available on the main island.',
+  'Zwei Buggys stehen auf der Hauptinsel nahe der Basishütte.':'Two buggies are parked by the main island base.',
+  'Buggy-Ausflug':'Buggy outing','Steig in deinen Buggy, ich fahre voraus.':'Get in your buggy and I’ll lead.',
+  'VIM folgt dir mit dem Buggy':'VIM is following in her buggy',
+  'Originaltempo':'Original tempo','Abendfassung':'Evening version','Küstenrhythmus':'Coastal rhythm',
+  'Arrangement':'Arrangement','Saite':'String','Bund':'Fret','Truhe filtern':'Filter chest'
+})) english.set(key,value);
 let language='en';
 try { if(localStorage.costaLanguage==='de') language='de'; } catch {}
 const tr=key=>language==='en' ? english.get(key) ?? key : key;
@@ -2792,7 +2824,7 @@ languageButton.onclick=()=>{
 applyLanguage();
 
 const keep = (k, v) => { try { localStorage[k] = v; } catch {} };
-const BKL_GAME_VERSION='2.1.43';
+const BKL_GAME_VERSION='2.1.44';
 const GAME_FAULT_LIMIT=8, GAME_FAULT_KEY='bklRecentFaults';
 function faultText(value,maxLength){
   return String(value??'').slice(0,2000)
@@ -3201,6 +3233,14 @@ const ISLAND_LANDING = [397,-1.30,-341.2,397,-.65,-303];
 const ISLAND_CAMP = {x:389,z:-297};
 const ISLAND_SIGNAL = {x:415,z:-284};
 const ISLAND_RAINCATCH = {x:382,z:-309};
+const loot=[
+  {id:'logbook',name:'Logbuch der Schiffbrüchigen',x:ISLAND_CAMP.x-.28,z:ISLAND_CAMP.z-.71,
+    radius:3.35,target:'Regenfänger und Feldnotizen'},
+  {id:'notes',name:'Strömungsnotizen',x:ISLAND_RAINCATCH.x+.84,z:ISLAND_RAINCATCH.z+.83,
+    radius:3.1,target:'Wrackfeld in der Mondquallenbucht'},
+  {id:'flare-pack',name:'Versiegeltes Fackelpaket',x:-115,z:-287,radius:4},
+];
+
 const COAST_TOUR_POSES = [
   [402,10.6,-332,392,5.9,-298],
   [430,-27,235,425,-25,229],
@@ -10229,6 +10269,150 @@ addEventListener('pagehide',()=>{
 function serializeSettings(options=settings){
   return JSON.stringify({...options,strobeFlashOptIn:options.strobeFlash===true});
 }
+const DEBUG_FLARE_NAMES=['Rot','Grün','Blau','Weißer Strobe','Oranger Strobe','Schwarzlicht-Flare'];
+function debugStockSpecials(){
+  return new Map([
+    ...diveFindDefinitions().map(p=>['find:'+p.id,p.label]),
+    ...loot.map(p=>['loot:'+p.id,p.name]),
+    ...GUITAR_SHEETS.map(p=>['score:'+p.id,p.label]),
+    ...DEBUG_FLARE_NAMES.map((name,i)=>['flare:'+i,name])
+  ]);
+}
+function debugStockStandard(life,player){
+  const values=Object.fromEntries(Object.keys(VIM_GARMENTS).map(id=>[id,1]));
+  for(const entry of VIM_KIT)
+    if(vimPortableKit(entry.id) && (!player || diveUsableKit(entry,life))) values['kit:'+entry.id]=1;
+  for(const id of Object.keys(VIM_PACK_STACKS)){
+    if(player && ['diveFlares','strobes','orangeStrobes','uvFlares'].includes(id)) continue;
+    values[id]=VIM_PACK_STACKS[id][1];
+  }
+  if(!player) values.speaker=1;
+  return values;
+}
+function fillDebugDepot(life,player){
+  life.debugDepot=true;
+  const stash=life.chests.home??={};
+  life.gear.add('wardrobe');life.claimed.add('wardrobe');life.wardrobe=life.rainHomeKit=true;
+  for(const [id,count] of Object.entries(debugStockStandard(life,player))){
+    if(!Object.hasOwn(VIM_PACK_STACKS,id)){
+      if(vimPackStack(life,id)) continue;
+      for(const [site,box] of Object.entries(life.chests)) if(site!=='home') delete box[id];
+    }
+    stash[id]=Math.max(stash[id]??0,count);
+  }
+  for(const [id] of debugStockSpecials()){
+    const key=id.slice(id.indexOf(':')+1);
+    if(id.startsWith('score:')){if(!life.gear.has(key)) stash[id]=1;}
+    else if(player && id.startsWith('find:')){if(!diverFinds.has(key)) stash[id]=1;}
+    else if(player && id.startsWith('loot:')){if(!foundItems.has(key)) stash[id]=1;}
+    else if(player && id.startsWith('flare:')) stash[id]=Math.max(stash[id]??0,24);
+  }
+}
+function debugChestClaim(life,id,player){
+  const box=life.debugDepot && life.chests.home;
+  if(!box?.[id]) return false;
+  const key=id.slice(id.indexOf(':')+1);
+  if(id.startsWith('score:') && GUITAR_SHEETS.some(p=>p.id===key)){
+    life.gear.add(key);life.claimed.add(key);
+  } else if(player && id.startsWith('find:') && diveFindDefinitions().some(p=>p.id===key)) diverFinds.add(key);
+  else if(player && id.startsWith('loot:') && loot.some(p=>p.id===key)){
+    foundItems.add(key);saveLoot();refreshCollectedItems();
+  } else if(player && id.startsWith('flare:') && /^[0-5]$/.test(key)){
+    const index=Number(key), pulled=min(box[id],100-flareStock[index]);
+    if(pulled<=0) return false;
+    flareStock[index]+=pulled;box[id]-=pulled;storeDiverStrobes();
+    if(!box[id]) delete box[id];
+    return true;
+  } else return false;
+  delete box[id];
+  return true;
+}
+const debugVimGear=()=>[...Object.values(VIM_INSTRUMENTS),VIM_SELFIE_DRONE,VIM_UMBRELLA_ID,'tools','rod'];
+function debugVimWantsSupplies(life){
+  const box=life.debugDepot && life.chests.home;
+  return box && (GUITAR_SHEETS.some(p=>box['score:'+p.id]) ||
+    vimAcquisitionRoom(life)>=3 && debugVimGear().some(id=>box['kit:'+id]));
+}
+function debugTakeVimSupplies(a){
+  const {life}=a;
+  if(!debugVimWantsSupplies(life)) return 0;
+  let count=0;
+  for(const note of GUITAR_SHEETS) if(debugChestClaim(life,'score:'+note.id,false)) count++;
+  for(const item of debugVimGear()){
+    if(vimAcquisitionRoom(life)<3) break;
+    const moved=vimMovePack(a,'home',{put:[],take:[['kit:'+item,1]]});
+    if(moved){life.claimed.add(item);count+=moved;}
+  }
+  return count;
+}
+function debugVimSurvey(){
+  const initial=readVimSurvey();
+  const actor=vim??suspendedVim?.explorer??null;
+  if(actor) initial.life=actor.life;
+  else if(diveMeeting) initial.life=diveMeeting.life;
+  return initial;
+}
+function writeDebugVimSurvey(survey){
+  if(vim) saveVimSurvey();
+  else storeVimSurvey(snapshotVimSurvey(survey));
+  if(diveMeeting) diveMeeting.life=survey.life;
+}
+function debugDaydream(){
+  const minute=14*60+20, values=WEATHER_VALUES.clear, now=weather.time;
+  settings.sunTime=minute;
+  setWorldMinutes(minute);
+  settings.weather='auto';
+  Object.assign(weather,{current:'clear',mode:'auto',previous:[...values],values:[...values],
+    transition:now-50,next:now+340,tsunami:null,nextTsunami:max(weather.nextTsunami,now+700)});
+  skyEvents.bolt=skyEvents.meteor=skyEvents.nextBolt=skyEvents.nextMeteor=null;
+  for(const a of [vim,suspendedVim?.explorer,diveMeeting]){
+    if(!a) continue;
+    a.rainWear=a.shelterWeather=a.emergencyPoncho=a.umbrellaOpen=false;
+    a.rainClearAt=0;a.weatherRefuge=a.weatherStay=null;
+    a.nextThink=a.time;
+  }
+  keep('bklWorldMinute',String(minute));
+  keep('bklWeather',JSON.stringify(weatherSnapshot()));
+}
+function debugBuggyPads(){
+  const points=[];
+  for(const [cx,cz] of [[400,-309],[405,-314],[402,-323],[395,-305],[387,-307]]){
+    for(const [u,v] of [[0,0],[2.5,0],[-2.5,0],[0,2.5],[0,-2.5],[2.5,2.5],[-2.5,-2.5]]){
+      const x=cx+u,z=cz+v,yaw=PI/2, fit=quadFootprint(x,z,yaw);
+      if(vimLandSite(x,z)?.id!=='home' || !fit || fit.afloat>.02 ||
+        fit.ground<fit.water+.55 || abs(fit.pitch)>.23 || abs(fit.roll)>.23 ||
+        points.some(p=>hypot(x-p.x,z-p.z)<3.15) || hypot(F[CX]-x,F[CZ]-z)<1.50) continue;
+      if(!quadSafePassage(x,z,x+2.55,z) && !quadSafePassage(x,z,x-2.55,z)) continue;
+      points.push({x,z,yaw});
+      if(points.length>=2) return points;
+    }
+  }
+  return null;
+}
+function applyDebugCheat(code){
+  if(!settings.debugMode) return 'Debug-Modus ist ausgeschaltet.';
+  if(code==='daydream'){debugDaydream();return 'Klarer, warmer Nachmittag eingestellt.';}
+  if(code!=='ohgodohgodohgod' && code!=='bugbuggy') return 'Unbekannter Cheat-Code.';
+  if(!expandedWorld || !diverLife) return 'Dieser Cheat braucht die erweiterte Welt.';
+  const survey=debugVimSurvey();
+  if(code==='ohgodohgodohgod'){
+    fillDebugDepot(diverLife,true);fillDebugDepot(survey.life,false);
+    survey.seenGear.add('wardrobe');
+    const actor=vim??suspendedVim?.explorer;
+    if(actor){actor.seenGear.add('wardrobe');actor.nextPack=actor.time;}
+    writeDebugVimSurvey(survey);storeDiverLife();
+    return 'Die Truhe auf der Hauptinsel ist aufgefüllt.';
+  }
+  if(diverQuadding || vim?.quadRide || suspendedVim?.explorer.quadRide || diveMeeting?.debugRide)
+    return 'Bitte vor dem Umsetzen von beiden Buggys absteigen.';
+  const pads=debugBuggyPads();
+  if(!pads) return 'Auf der Hauptinsel sind keine zwei freien Stellplätze verfügbar.';
+  diverLife.quad=quadPosition(pads[0]);survey.life.quad=quadPosition(pads[1]);
+  diverLife.debugPair=survey.life.debugPair=true;
+  writeDebugVimSurvey(survey);storeDiverLife();
+  return 'Zwei Buggys stehen auf der Hauptinsel nahe der Basishütte.';
+}
+
 function bindSettings() {
   const panel=$('settings'), open=$('settings-open'), back=$('settings-back');
   const restart=$('vim-restart'), restartReview=$('vim-restart-review'), restartStatus=$('vim-restart-status');
@@ -10311,6 +10495,16 @@ function bindSettings() {
   for(const name of choices) $('setting-'+name).onchange=event=>{
     setSetting(name,event.target.value);
     saveChoices();
+  };
+  $('debug-cheats').onsubmit=event=>{
+    event.preventDefault();
+    if(!settings.debugMode) return;
+    const input=$('debug-cheat-code'), code=input.value.trim().toLowerCase();
+    if(!code){input.focus();return;}
+    const message=applyDebugCheat(code);
+    setLocalized($('debug-cheat-status'),message);
+    if(message==='Klarer, warmer Nachmittag eingestellt.'){paint('sunTime');paintChoices();saveLive();}
+    if(['Klarer, warmer Nachmittag eingestellt.','Die Truhe auf der Hauptinsel ist aufgefüllt.','Zwei Buggys stehen auf der Hauptinsel nahe der Basishütte.'].includes(message)) input.value='';
   };
   $('apply-antialias').onclick=()=>{
     if(settings.dayCycle) keep('bklWorldMinute',String(worldMinutes()));
@@ -15641,6 +15835,7 @@ function snapshotVimSurvey(survey,pose=survey.pose) {
 }
 function storeVimSurvey(survey) {
   vimSurveyCache=survey;
+  debugParkedQuad=survey.life?.debugPair?quadPosition(survey.life.quad):false;
   keep(vimStorageKey(),JSON.stringify(survey));
 }
 function resetVimSurvey(){
@@ -16447,17 +16642,165 @@ let diveMeeting=null, meetingRecord=null, meetingAvatar=null, meetingSpawnAfter=
 const meetingDialog=()=>$('vim-meeting-dialog');
 const meetingDistance=(a,b)=>hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]);
 
+let debugParkedQuad, secondQuadVisual=null;
+const quadGap=(a,b)=>hypot(a.x-b.x,a.z-b.z);
+function meetingBuggyReady(a){
+  return meetingRecord?.friends && diverLife?.debugPair && a.life.debugPair;
+}
+function attachMeetingBuggy(a){
+  const q=a.life.quad;
+  a.crossing=null;a.path=[];a.gait=null;a.debugRide={saveAt:a.time+8,retry:0};
+  syncMeetingBuggyPose(a,q);
+}
+function syncMeetingBuggyPose(a,q){
+  atMeetingPose(a,()=>{
+    placeQuadRider(a,q);
+    a.point=vimPose().slice(0,3);a.land=walking;
+    a.velocity=[F[VX],F[VY],F[VZ]];
+  });
+  a.yaw=q.yaw;a.pitch=0;a.view.yaw=q.yaw;a.view.pitch=0;
+}
+function saveMeetingBuggy(a){
+  if(suspendedVim?.explorer) suspendedVim.explorer.life=a.life;
+  const survey=readVimSurvey();
+  survey.life=a.life;
+  storeVimSurvey(snapshotVimSurvey(survey));
+  storeDiverLife();
+}
+function parkMeetingBuggy(a){
+  let parked=false;
+  atMeetingPose(a,()=>{
+    parked=leaveQuad(a,a.life.quad);
+    if(parked){a.point=vimPose().slice(0,3);a.land=walking;a.velocity=[0,0,0];}
+  });
+  if(!parked) return false;
+  a.debugRide=null;a.buggyGuide=null;a.nextPlan=a.time+.35;
+  if(a.mode==='guide'){a.mode='roam';a.destination=null;a.home=a.point.slice();a.pauseAfterGuide=a.time+7;}
+  saveMeetingBuggy(a);
+  return true;
+}
+function startDebugBuggyGuide(a){
+  if(!meetingBuggyReady(a) || a.debugRide || !a.land) return false;
+  const q=a.life.quad, other=diverLife.quad;
+  if(quadGap(q,other)>15 || hypot(q.x-a.point[0],q.z-a.point[2])>2.65 || !quadExitPoint(q)?.land) return false;
+  const marked=meetingPlayerDestination(a), origin=[q.x,q.z];
+  const options=[];
+  if(marked && hypot(marked.point[0]-q.x,marked.point[2]-q.z)<110)
+    options.push({point:[marked.point[0],marked.point[2]],label:marked.label});
+  const site=vimLandSite(...origin);
+  if(site){
+    const toward=atan2(site.z-q.z,site.x-q.x);
+    for(const offset of [1.12,-1.12,0,2.4,-2.4,PI]) for(const d of [23,15,9]){
+      const aim=toward+offset;
+      options.push({point:[q.x+cos(aim)*d,q.z+sin(aim)*d],label:'Buggy-Ausflug'});
+    }
+  }
+  for(const entry of options){
+    const [x,z]=entry.point, point=meetingLandPoint(x,z);
+    if(!point || !quadFootprint(x,z,q.yaw)) continue;
+    const points=quadDriveToGate(q,entry.point);
+    if(!points.length) continue;
+    a.mode='guide';a.destination={label:entry.label,point};a.sharedDestination=null;
+    a.buggyGuide=points.slice();attachMeetingBuggy(a);
+    return true;
+  }
+  return false;
+}
+function stepDebugMeetingBuggy(a,dt,speaking){
+  if(!meetingBuggyReady(a) && !a.debugRide) return false;
+  const q=a.life.quad, leader=diverLife.quad, following=a.mode==='follow' && diverQuadding && meetingBuggyReady(a);
+  if(!a.debugRide){
+    if(speaking || !following) return false;
+    const gap=hypot(a.point[0]-q.x,a.point[2]-q.z);
+    const fit=quadSupport(q);
+    const landing=gap<47?quadExitPoint(q):null;
+    if(gap<=2.65 && landing?.land===a.land && abs(a.point[1]-(fit.ground+1.10))<1.6 &&
+      meetingDistance(a.point,landing.point)<3.6 && meetingLine(a,a.point,landing.point)){
+      a.vehicleTrail=[];attachMeetingBuggy(a);
+    }else if(gap<47 && landing?.land===a.land && !a.crossing && a.time>=(a.nextBuggyApproach??0)){
+      a.nextBuggyApproach=a.time+.85;
+      const path=meetingRoute(a,landing.point);
+      if(path.length){a.path=path;a.nextPlan=a.time+.95;}
+    }
+    if(!a.debugRide) return false;
+  }
+  const trip=a.debugRide, gap=quadGap(q,leader), guide=a.mode==='guide' && a.buggyGuide;
+  let goal=null, pace=0;
+  if(!speaking && following){
+    const trail=a.vehicleTrail??=[];
+    if(!trail.length || hypot(leader.x-trail.at(-1)[0],leader.z-trail.at(-1)[1])>2.65){
+      trail.push([leader.x,leader.z]);if(trail.length>32) trail.shift();
+    }
+    a.vehicleTrail=trail;
+    if(a.time>=(trip.nextDirect??0)){
+      trip.nextDirect=a.time+.42;
+      const afloat=quadSupport(q).afloat>.69 && quadSupport(leader).afloat>.69;
+      trip.direct=gap<=1.5 || afloat && gap<155 && quadSafePassage(q.x,q.z,leader.x,leader.z,true) ||
+        gap<42 && quadSafePassage(q.x,q.z,leader.x,leader.z);
+      trip.openWater=afloat;
+    }
+    if(trip.direct){goal=[leader.x,leader.z];trip.route=null;}
+    else if(a.time>=(trip.nextPath??0)){
+      trip.nextPath=a.time+.75;
+      const nearby=trail.filter(p=>hypot(q.x-p[0],q.z-p[1])<min(42,gap+8))
+        .sort((l,r)=>hypot(leader.x-l[0],leader.z-l[1])-hypot(leader.x-r[0],leader.z-r[1]));
+      const origin=[q.x,q.z], target=[leader.x,leader.z];
+      trip.route=nearby.find(p=>hypot(q.x-p[0],q.z-p[1])>2.1 &&
+        (trip.openWater && quadSafePassage(...origin,...p,true) || quadSafePassage(...origin,...p)))??
+        (trip.openWater && gap<85?quadWaterRoute(origin,target)[0]:null)??
+        (gap<42?quadDriveToGate(q,target)[0]:null)??null;
+      if(!trip.route){
+        // Ease along a safe nearby heading until the next breadcrumb is reachable.
+        const yaw=atan2(leader.x-q.x,q.z-leader.z), probes=[0,.55,-.55,1.08,-1.08,1.53,-1.53];
+        for(const offset of probes){
+          const angle=yaw+offset, point=[q.x+2.15*sin(angle),q.z-2.15*cos(angle)];
+          if(quadSafePassage(...origin,...point)){trip.route=point;break;}
+        }
+      }
+    }
+    goal??=trip.route;
+    pace=gap>4.4?clamp(abs(leader.speed)*.94+(gap-5.8)*.70,0,quadSupport(q).afloat>.45?6.6:9.2):0;
+  }else if(!speaking && guide){
+    while(guide.length && hypot(q.x-guide[0][0],q.z-guide[0][1])<1.7) guide.shift();
+    goal=guide[0];
+    pace=goal && gap<23 && (diverQuadding || hypot(F[CX]-q.x,F[CZ]-q.z)<6)?(diverQuadding?4.7:1.55):0;
+  }
+  let steer=0, throttle=abs(q.speed)>.32?-Math.sign(q.speed)*.50:0;
+  if(goal && pace>.35){
+    const delta=turnDelta(atan2(goal[0]-q.x,q.z-goal[1]),q.yaw);
+    const reverse=abs(delta)>1.87 && (gap<10 || trip.retry>a.time);
+    steer=clamp((reverse?turnDelta(delta,PI):delta)*1.6,-1,1)*(reverse?-1:1);
+    const target=min(reverse?1.9:pace,abs(delta)<.63?pace:3.1)*(reverse?-1:1);
+    throttle=clamp((target-q.speed)*.51+Math.sign(target)*.29,-1,1);
+  }
+  const traveled=moveQuad(q,dt,throttle,steer);
+  if(goal && pace>1 && abs(traveled)<dt*.10){
+    trip.stuck=(trip.stuck??0)+dt;
+    if(trip.stuck>1.3){trip.nextPath=0;trip.retry=a.time+2.2;trip.stuck=0;}
+  }else trip.stuck=0;
+  syncMeetingBuggyPose(a,q);
+  if(!speaking && !following && (!guide || !guide.length) && abs(q.speed)<.42){
+    if(a.time>=(trip.nextExit??0)){
+      trip.nextExit=a.time+.95;
+      if(parkMeetingBuggy(a)) return true;
+    }
+  }
+  if(a.time>=trip.saveAt){trip.saveAt=a.time+8;saveMeetingBuggy(a);}
+  return true;
+}
+
 function readMeeting(data){
   const pose=validSavePose(data?.pose)?data.pose.slice():null;
   const shared=Array.isArray(data?.shared)?data.shared.filter(p=>p && typeof p.label==='string' &&
     p.label.length<=140 && validSavePose(p.point)).slice(-12):[];
-  return {friends:data?.friends===true,pose,land:data?.land===true,shared};
+  return {friends:data?.friends===true,pose,land:data?.land===true,follow:data?.follow===true,shared};
 }
 function snapshotMeeting(){
   if(!meetingRecord) return null;
   if(!diveMeeting) return meetingRecord;
-  const {point,yaw,pitch,land}=diveMeeting;
-  return {...meetingRecord,pose:[...point,yaw,pitch],land};
+  const {point,yaw,pitch,land,mode,debugRide,life}=diveMeeting;
+  const exit=debugRide?quadExitPoint(life.quad):null;
+  return {...meetingRecord,pose:[...(exit?.point??point),yaw,pitch],land:exit?.land??land,follow:mode==='follow'};
 }
 function meetingEnabled(){
   return expandedWorld && settings.vimMeetings && !vim && !drift && Boolean(diverLife);
@@ -16507,7 +16850,7 @@ function createDiveMeeting(){
   const survey=readVimSurvey();
   const life=suspendedVim?.explorer.life??survey.life;
   const a={land:walking,life,time:0,seed:Date.now()>>>0,avatarPose:1,stalled:0,waterStall:0,
-    mode:'roam',path:[],shown:new Set(),nextPlan:0,pitch:0,yaw:0,velocity:[0,0,0]};
+    mode:meetingRecord.friends && meetingRecord.follow?'follow':'roam',path:[],shown:new Set(),nextPlan:0,pitch:0,yaw:0,velocity:[0,0,0]};
   if(meetingRecord.pose){
     const [x,y,z,yaw,pitch]=meetingRecord.pose;
     a.land=meetingRecord.land;
@@ -16739,6 +17082,7 @@ function meetingStep(a,dt){
   const leaderLand=meetingRecordLeader(a);
   a.shoreReject=a.shoreReject?.filter(p=>p.until>a.time).slice(-8);
   const speaking=meetingDialog().open;
+  if(stepDebugMeetingBuggy(a,dt,speaking)) return;
   if(a.crossing && !a.path.length && !speaking){
     stepMeetingCrossing(a,dt);
     return;
@@ -16850,6 +17194,7 @@ function updateDiveMeeting(dt){
   hint.hidden=Boolean(xrRun) || a.mode==='roam' && distance>44 && F[TIME]>(a.noticeUntil??0);
   if(hint.hidden) return;
   const label=F[TIME]<(a.noticeUntil??0)?a.notice:
+    a.debugRide && a.mode==='follow'?tr('VIM folgt dir mit dem Buggy'):
     a.crossing?tr('VIM folgt dir'):
     a.mode==='guide'?tr('VIM führt dich zu')+' '+tr(a.destination.label):
     a.mode==='follow'?tr(a.land===(a.previousLeader?.land??walking)?'VIM folgt dir':'VIM sucht einen Übergang am Ufer'):'VIM';
@@ -16874,7 +17219,7 @@ function poseMeetingAvatar(dt){
     meetingAvatar={dive,shore,pipeline,clothingPipeline,lensPipeline,data,buffer,group:makeGroup(buffer)};
   }
   atMeetingPose(a,()=>{
-    if(a.land && dt>0) updateVimGait(a,dt,a.velocity[0]*dt,a.velocity[2]*dt);
+    if(a.land && dt>0 && !a.debugRide) updateVimGait(a,dt,a.velocity[0]*dt,a.velocity[2]*dt);
     writeVimPigments(meetingAvatar.data,vimAppearance);
     setVimAvatarPose(meetingAvatar.data,a);
   });
@@ -17028,10 +17373,11 @@ function bindVimMeeting(){
   action('follow',a=>{
     if(!meetingRecord.friends) return;
     a.mode='follow';a.path=[];a.destination=a.sharedDestination=null;a.nextPlan=a.time;
-    sayMeeting(tr('Ich folge dir.'));meetingNotice(tr('Ich folge dir.'));
+    sayMeeting(tr('Ich folge dir.'));meetingNotice(tr('Ich folge dir.'));storeDiverLife();
   });
   action('lead',a=>{
     if(!meetingRecord.friends) return;
+    if(startDebugBuggyGuide(a)){sayMeeting(tr('Steig in deinen Buggy, ich fahre voraus.'));return;}
     const destination=meetingGuides(a);
     if(!destination){sayMeeting(tr('Hier kenne ich gerade keinen erreichbaren Fundort.'));return;}
     a.mode='guide';a.destination=destination;a.sharedDestination=null;a.path=destination.path;
@@ -17046,7 +17392,7 @@ function bindVimMeeting(){
   });
   action('alone',a=>{
     a.mode='roam';a.home=a.point.slice();a.path=[];a.destination=a.sharedDestination=null;a.nextPlan=a.time+3;
-    sayMeeting(tr('Bis später. Danke für die Gesellschaft.'));
+    sayMeeting(tr('Bis später. Danke für die Gesellschaft.'));storeDiverLife();
   });
   action('trade',()=>{
     const traded=meetingTrade($('vim-meeting-give').value,$('vim-meeting-take').value);
@@ -19019,7 +19365,7 @@ const GUITAR_JOURNAL=['Gitarre aus der Strandtruhe genommen','Ein Stück auf der
 function readVimGuitar(data){
   const seeds=value=>Array.isArray(value)?[...new Set(value.filter(seed=>Number.isInteger(seed)&&seed>0&&seed<=0xffffffff))].slice(0,VIM_MUSIC_GALLERY_LIMIT):[];
   return {
-    songs:seeds(data?.songs),panTunes:seeds(data?.panTunes),fluteTunes:seeds(data?.fluteTunes),harpTunes:seeds(data?.harpTunes),
+    performances:readVimPerformances(data?.performances),songs:seeds(data?.songs),panTunes:seeds(data?.panTunes),fluteTunes:seeds(data?.fluteTunes),harpTunes:seeds(data?.harpTunes),
     played:Number.isInteger(data?.played)?clamp(data.played,0,99999):0,
   };
 }
@@ -19142,6 +19488,55 @@ function vimNotebookPages(life){
     ...GUITAR_SHEETS.filter(entry=>life.gear.has(entry.id)).map(entry=>({song:entry.score,label:vimGuitarSongTitle(guitarSong(entry.score)),lines:[],notes:[],additions:[]}))];
 }
 
+const VIM_PERFORMANCE_STYLES=['Originaltempo','Abendfassung','Küstenrhythmus'];
+function vimPerformanceKey(p){return [p.kind,typeof p.song==='number'?'s'+p.song.toString(36):p.song,p.variant,Number(p.cross),p.style].join('-');}
+function readVimPerformances(data){
+  if(!Array.isArray(data)) return [];
+  const known=new Map();
+  for(const p of data.slice(0,3072)){
+    if(!p || !['guitar','handpan','flute','harp'].includes(p.kind) ||
+      !Number.isInteger(p.variant) || p.variant<0 || p.variant>3 ||
+      !Number.isInteger(p.style) || p.style<0 || p.style>=3) continue;
+    const seeded=Number.isInteger(p.song) && p.song>0 && p.song<=0xffffffff;
+    if(!seeded && (typeof p.song!=='string' || !Object.hasOwn(GUITAR_SONGS,p.song))) continue;
+    const cross=p.kind==='handpan' && p.cross===true;
+    if(p.kind==='handpan' && !cross && !seeded) continue;
+    const entry={kind:p.kind,song:p.song,variant:p.kind==='handpan'&&!cross?0:p.variant,cross,style:p.style};
+    known.set(vimPerformanceKey(entry),entry);
+  }
+  return [...known.values()];
+}
+function vimPerformanceTitle(p,song=p.kind==='handpan'&&!p.cross?null:guitarSong(p.song)){
+  const name=song?vimGuitarSongTitle(song):tr('Handpan-Studie');
+  const label=p.kind==='handpan'&&!p.cross?[]:[tr('Arrangement')+' '+(p.variant+1)];
+  return [name+(typeof p.song==='number'?' · '+p.song.toString(36).toUpperCase():''),
+    tr({guitar:'Gitarre',handpan:'Handpan',flute:'Flöte',harp:'Harfe'}[p.kind]),...label,tr(VIM_PERFORMANCE_STYLES[p.style])].join(' · ');
+}
+function vimPerformanceScore(p){
+  const base=vimMusicalScore(p.kind,p.song,p.variant,p.cross);
+  if(!p.style) return base;
+  const bpm=round(base.bpm*(p.style===1?.92:1.04)), beat=60/bpm, stretch=base.bpm/bpm;
+  const events=base.events.map((note,i)=>{
+    const pulse=note.t*base.bpm/60, off=abs(pulse-floor(pulse)-.50)<.13;
+    return {...note,t:note.t*stretch+(p.style===2 && off?beat*.097:0),
+      level:clamp(note.level*(p.style===1?(note.type==='melody'?.94:.80):1+.095*sin(i*1.63)),.05,1),
+      ...(Number.isFinite(note.duration)?{duration:note.duration*stretch}:{})};
+  }).sort((a,b)=>a.t-b.t);
+  return {...base,bpm,seconds:base.seconds*stretch,events};
+}
+function registerVimPerformance(a,action){
+  const p=action.entry?.performance;
+  if(!p || action.performanceSaved) return false;
+  action.performanceSaved=true;
+  const list=a.life.guitar.performances??=[];
+  if(list.some(before=>vimPerformanceKey(before)===vimPerformanceKey(p))) return false;
+  list.push(p);
+  if(list.length>3072) list.shift();
+  if(a===vim) saveVimSurvey();
+  if($('vim-art-gallery').open) refreshVimMusicGallery();
+  return true;
+}
+
 const VIM_MUSIC_GALLERY_LIMIT=64;
 function vimMusicGalleryRows(life){
   const rows=[
@@ -19150,9 +19545,17 @@ function vimMusicGalleryRows(life){
     ...life.guitar.fluteTunes.map(seed=>({seed,kind:'flute',song:composeVimGuitar(seed)})),
     ...life.guitar.harpTunes.map(seed=>({seed,kind:'harp',song:composeVimGuitar(seed)})),
   ];
-  return rows.map(({seed,kind,song})=>({id:kind+'-'+seed.toString(36),kind,
+  const performed=[...(life.guitar.performances??[])].reverse();
+  const variants=new Set(performed.filter(p=>typeof p.song==='number' && p.style===0 &&
+    (p.kind==='handpan' && !p.cross || p.variant===p.song%4)).map(p=>p.kind+'-'+p.song.toString(36)));
+  const archive=performed.map(p=>{
+    const song=p.kind==='handpan'&&!p.cross?null:guitarSong(p.song);
+    return {id:vimPerformanceKey(p),kind:p.kind,title:vimPerformanceTitle(p,song),
+      score:()=>vimPerformanceScore(p),song:p.kind==='guitar'?song:null,performance:p};
+  });
+  return [...archive,...rows.map(({seed,kind,song})=>({id:kind+'-'+seed.toString(36),kind,
     title:(song?vimGuitarSongTitle(song):tr('Handpan-Studie'))+' · '+seed.toString(36).toUpperCase(),
-    score:()=>vimMusicalScore(kind,seed,seed%4),song:kind==='guitar'?song:null}));
+    score:()=>vimMusicalScore(kind,seed,seed%4),song:kind==='guitar'?song:null})).filter(entry=>!variants.has(entry.id))];
 }
 function buildInstrumentImpulse(ac){
   const len=round(ac.sampleRate*1.76), noise=wildlifeAudioRandom(276613), impulse=ac.createBuffer(2,len,ac.sampleRate);
@@ -19347,12 +19750,13 @@ function clearVimMusicPreview(){
 }
 function downloadVimMusic(blob,entry,ext){
   const url=URL.createObjectURL(blob), a=document.createElement('a');
-  a.href=url;a.download='VIM-'+entry.id+'.'+ext;a.click();
+  const title=entry.title.normalize('NFKD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').slice(0,104);
+  a.href=url;a.download='VIM-'+(title?title+'-':'')+entry.id+'.'+ext;a.click();
   setTimeout(()=>URL.revokeObjectURL(url),4000);
 }
 function refreshVimMusicGallery(){
   const gallery=$('vim-music-gallery'), select=$('vim-music-choice'), current=select.value;
-  vimMusicEntries=vimMusicGalleryRows(vim?.life??suspendedVim?.life??readVimSurvey().life);
+  vimMusicEntries=vimMusicGalleryRows(vim?.life??suspendedVim?.explorer.life??readVimSurvey().life);
   gallery.hidden=!vimMusicEntries.length;
   select.replaceChildren(...vimMusicEntries.map(entry=>{
     const option=document.createElement('option');
@@ -19404,6 +19808,13 @@ function bindVimMusicGallery(){
   });
   $('vim-music-tab').addEventListener('click',()=>{
     const entry=current();if(!entry?.song) return;
+    if(entry.performance){
+      const score=entry.score();
+      const lines=score.events.filter(event=>event.tab && event.tab.fret>=0).map(event=>
+        [event.t.toFixed(3),event.tab.string+1,event.tab.fret,event.midi].join('\t'));
+      const text=[entry.title,'BPM: '+score.bpm,'s\t'+tr('Saite')+'\t'+tr('Bund')+'\tMIDI',...lines,''].join('\n');
+      downloadVimMusic(new Blob([text],{type:'text/plain;charset=utf-8'}),entry,'txt');return;
+    }
     const card=document.createElement('article');
     renderVimGuitarPage(card,{song:entry.song});
     const text=entry.title+'\n'+[...card.querySelectorAll('p,pre')].map(e=>e.textContent).join('\n\n')+'\n';
@@ -19480,10 +19891,12 @@ function planVimInstruments(a,tasks,site,x,y,z,covered){
     song=composing?randomSeed():chooseTrackedSong(kind,available,a.lastTune?.[kind],vimRandom);
   }
   if(own.includes(song)) composing=false;
-  const score=vimMusicalScore(kind,song,typeof song==='number'?song%4:variant,cross);
+  const mood=vimRandom(), style=mood<.70?0:mood<.86?1:2;
+  const performance={kind,song,variant:kind==='handpan'&&!cross?0:typeof song==='number'?song%4:variant,cross,style};
+  const score=vimPerformanceScore(performance);
   const weight=sheltered?111:54+(a.lastInstrument?9:15)+12*(1-a.life.homeNeeds.comfort);
   tasks.push({...vimTask(kind,VIM_PASTIME_LABELS[kind],seat.x,seat.z,weight,score.seconds+8.05,
-    {id,seat,song,composing,score,cross}),forWeather:covered,requiresRoof:roof,localWeather:true});
+    {id,seat,song,composing,score,cross,performance}),forWeather:covered,requiresRoof:roof,localWeather:true});
 }
 function finishVimInstrument(a,action){
   a.lastInstrument=action.kind;
@@ -19511,6 +19924,7 @@ function instrumentMotion(a,action,t,settled){
   while(cursor+1<events.length && events[cursor+1].t<=musicTime) cursor++;
   action.lastBeat=cursor;
   const event=events[cursor];
+  if(event && a===vim && !action.weatherAborted) registerVimPerformance(a,action);
   const gesture=event&&!action.weatherAborted?sstep(.245,.023,musicTime-event.t):0;
   if(action.kind==='guitar'){
     const want=Number.isFinite(event?.tab?.fret)?clamp(event.tab.fret,0,17):1;
@@ -19751,15 +20165,15 @@ function stopVimInstrument(now){
   instrumentPlayback=null;
 }
 function advanceVimInstrument(now,listener){
-  const action=vim?.landAction, kind=action?.kind;
-  const active=isVimInstrument(kind) && !action.weatherAborted && walking && !vim.paused && !menu &&
+  const actor=vim??diverActor, action=actor.landAction, kind=action?.kind;
+  const active=isVimInstrument(kind) && !action.weatherAborted && walking && !actor.paused && !menu &&
     !mapOpen && !inventoryOpen && settings.music && audioMix.party>0;
   if(!active){stopVimInstrument(now);return 0;}
   const distance=hypot(...action.anchor.slice(0,3).map((v,i)=>v-listener[i]));
   const sea=localSeaElevation(listener[0],listener[2],F[TIME]);
   const level=active?sstep(38,2,distance)*mix(.38,1,sstep(-.85,.17,listener[1]-sea)):0;
   if(level<.005){stopVimInstrument(now);return 0;}
-  const elapsed=vim.time-action.start-(action.turnForSeat??0)-2.03, events=action.entry.score.events;
+  const elapsed=(vim?actor.time:F[TIME])-action.start-(action.turnForSeat??0)-2.03, events=action.entry.score.events;
   if(elapsed<-.23 || elapsed>action.entry.score.seconds+3.45){stopVimInstrument(now);return 0;}
   if(instrumentPlayback?.action!==action){
     stopVimInstrument(now);
@@ -20574,7 +20988,8 @@ function vimPastimeReadout(a){
   output.hidden=!VIM_PASTIMES.has(action?.kind);
   if(output.hidden) return;
   const card=action.kind==='solitaire', phone=action.kind==='phone';
-  const value=isVimInstrument(action.kind) && (action.kind!=='handpan'||action.entry.cross)?vimGuitarSongTitle(guitarSong(action.entry.song)):
+  const value=action.entry?.performance?vimPerformanceTitle(action.entry.performance):
+    isVimInstrument(action.kind) && (action.kind!=='handpan'||action.entry.cross)?vimGuitarSongTitle(guitarSong(action.entry.song)):
     action.kind==='handpan'?tr('Freies Handpan-Spiel'):card?action.game.foundation.reduce((sum,n)=>sum+n,0)+' / 52':
     phone?String(action.game.score):action.kind==='sudoku'?action.game.cells.filter(Boolean).length+' / 81':vimBookEdition(action.entry.id)?vimBookTitle(action.entry.id):tr(VIM_BOOK_PAGES[action.entry.id][action.page]);
   if(output.textContent!==value) output.textContent=value;
@@ -25462,8 +25877,11 @@ function vimReadInventory(data,life){
   for(const site of Object.keys(VIM_CLOTHES_IN_CHESTS).map(id=>({id}))){
     const stored=data?.chests?.[site.id];
     if(!stored || typeof stored!=='object' || Array.isArray(stored)) continue;
-    const stash={};
+    const stash={}, extras=life.debugDepot && site.id==='home'?debugStockSpecials():null;
     for(const [id,n] of Object.entries(stored)){
+      if(extras?.has(id) && Number.isInteger(n) && n>0){
+        stash[id]=id.startsWith('flare:')?min(100,n):1;continue;
+      }
       if(!valid(id) || !Number.isInteger(n) || n<=0) continue;
       if(Object.hasOwn(VIM_PACK_STACKS,id)) stash[id]=min(2000,n);
       else if(!held.has(id)){stash[id]=1;held.add(id);}
@@ -25656,7 +26074,7 @@ function vimPackPlan(a,site,climate,outfit){
   for(const id of wornNext) if(!available[id]) want(id,1);
   if(!needsRoom){
     for(const [id,n] of stock){
-      if(VIM_GARMENTS[id] || take.some(([name])=>name===id)) continue;
+      if(VIM_GARMENTS[id] || /^(find|loot|flare|score):/.test(id) || take.some(([name])=>name===id)) continue;
       const score=vimItemKeepScore(id,climate,site,life);
       if(score<12 && id!=='cord' && id!=='wood') continue;
       const amount=VIM_PACK_STACKS[id]?.[2]??1;
@@ -25885,7 +26303,7 @@ function planVimWardrobe(a,tasks,x,y,z,site,covered=false){
   const chestCover=stash && vimIslandRoofAt(local.x,vimGroundEye(local.x,local.z),local.z);
   if(stash && (a.time>=(a.nextPack??0) || full) && (!covered || chestCover)){
     const plan=vimPackPlan(a,site.id,climate,appropriate?stashOutfit:null);
-    if(plan.put.length || plan.take.length){
+    if(plan.put.length || plan.take.length || site.id==='home' && debugVimWantsSupplies(life)){
       const front=vimLocal(local,0,.97);
       tasks.push(vimTask('pack','Vorrat an der Truhe sortieren',...front,full?89:appropriate?72:49,5.8,
         {...local,outfit:appropriate?stashOutfit:null,climate}));
@@ -25907,7 +26325,8 @@ function finishVimPack(a,task){
   }
   if(!vimPackHasSite(a.life,chest)) return;
   const plan=vimPackPlan(a,chest,climate,outfit);
-  const moved=vimMovePack(a,chest,plan);
+  let moved=vimMovePack(a,chest,plan);
+  if(chest==='home') moved+=debugTakeVimSupplies(a);
   if(outfit && vimOutfitDiff(a,outfit) && Object.entries(outfit).every(([slot,i])=>vimOwnedOption(a.life,slot,i)))
     a.pendingOutfit=outfit;
   a.nextPack=a.time+32;
@@ -26140,7 +26559,7 @@ function normalizeVimLife(data) {
     const index=data?.lastRainOutfit?.[slot];
     return Number.isInteger(index) && VIM_OUTFIT_GARMENTS[slot][index]?.[5]==='rain'?[[slot,index]]:[];
   }));
-  return vimReadInventory(data,{gear,wardrobe,outfit:normalizeVimOutfit(data?.outfit),lastRainOutfit,
+  return vimReadInventory(data,{gear,wardrobe,debugDepot:data?.debugDepot===true,debugPair:data?.debugPair===true,outfit:normalizeVimOutfit(data?.outfit),lastRainOutfit,
     wardrobeTaste:Number.isInteger(data?.wardrobeTaste)?data.wardrobeTaste>>>0:null,
     recoveryWear:data?.recoveryWear===true,
     guitar:readVimGuitar(data?.guitar),
@@ -30827,6 +31246,7 @@ function diveJumpDestinations(){
 function syncVimDebugVisibility(){
   if(!settings.debugMode) vimDebugLogging=false;
   syncVimDebugLog();
+  $('debug-cheats').hidden=!settings.debugMode;
   for(const panel of document.querySelectorAll('[data-vim-debug-panel]')){
     panel.hidden=!settings.debugMode;
     if(panel.hidden) panel.open=false;
@@ -31172,7 +31592,7 @@ function compactVimExportMesh(model){
 
 function vimExportGLB(model,texture){
   const {point,normal,joints,weights,uv,center,groups,minValue,maxValue}=model;
-  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.1.43'},scene:0,scenes:[{nodes:[0,1]}],
+  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.1.44'},scene:0,scenes:[{nodes:[0,1]}],
     nodes:[{name:'VIM',mesh:0,skin:0}],meshes:[],skins:[],accessors:[],bufferViews:[],buffers:[{}],
     materials:[],images:[],textures:[{source:0,sampler:0}],samplers:[{magFilter:9729,minFilter:9987,wrapS:33071,wrapT:33071}]};
   const chunks=[];
@@ -31600,7 +32020,7 @@ function sampleVimDebug(){
 }
 function vimDebugLogFile(){
   return new Blob([
-    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.1.43',dropped:vimDebugDropped})+'\n',
+    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.1.44',dropped:vimDebugDropped})+'\n',
     ...vimDebugLog.map(entry=>JSON.stringify(entry)+'\n'),
   ],{type:'text/plain'});
 }
@@ -36719,13 +37139,6 @@ function updateTargetHUD(x,y,z,yaw) {
 }
 
 const lootStorageKey='costaFoundItems';
-const loot=[
-  {id:'logbook',name:'Logbuch der Schiffbrüchigen',x:ISLAND_CAMP.x-.28,z:ISLAND_CAMP.z-.71,
-    radius:3.35,target:'Regenfänger und Feldnotizen'},
-  {id:'notes',name:'Strömungsnotizen',x:ISLAND_RAINCATCH.x+.84,z:ISLAND_RAINCATCH.z+.83,
-    radius:3.1,target:'Wrackfeld in der Mondquallenbucht'},
-  {id:'flare-pack',name:'Versiegeltes Fackelpaket',x:-115,z:-287,radius:4},
-];
 for(const item of loot) item.y=outerGround(item.x,item.z)+(item.target?1:.6);
 const foundItems=new Set();
 let flarePackOpened=false;
@@ -37368,11 +37781,12 @@ function stepVimQuad(a,dt){
   easeVimView(a.view,quad.yaw,.02,dt);
   return true;
 }
-function makeQuadVisual(){
+function makeQuadVisual(second=false){
   const body=new LakeMesh(), wheel=new LakeMesh(), hut=new LakeMesh();
   const metal=RGB(.205,.224,.208), rubber=RGB(.052,.060,.057), seat=RGB(.10,.12,.105);
   const olive=RGB(.21,.261,.151), trim=RGB(.12,.176,.105), headlight=RGB(.75,.79,.64);
-  const palette=[RGB(.18,.235,.133),RGB(.31,.345,.195),RGB(.342,.273,.167),RGB(.10,.133,.079)];
+  const palette=second?[RGB(.18,.29,.29),RGB(.37,.45,.36),RGB(.44,.35,.19),RGB(.11,.16,.15)]:
+    [RGB(.18,.235,.133),RGB(.31,.345,.195),RGB(.342,.273,.167),RGB(.10,.133,.079)];
   const mottled=(p,seed)=>{
     const [x,y,z]=p;
     const a=sin(21*x+seed+2.9*sin(z*13+2.8*y))+sin(19*z+8.8*y+seed*.8)+.39*cos(47*x-31*z+seed);
@@ -37459,20 +37873,31 @@ function drawQuadHut(pass){
 
 function drawIslandQuad(pass,x,y,z){
   if(hypot(x-QUAD_HUT.x,z-QUAD_HUT.z,y)<175) drawQuadHut(pass);
-  const quad=(vim?.life??diverLife)?.quad;
-  if(!quad || hypot(x-quad.x,z-quad.z,y)>122) return;
-  quadVisual??=makeQuadVisual();
+  const primary=(vim?.life??diverLife)?.quad;
+  const paired=diverLife?.debugPair;
+  if(primary && hypot(x-primary.x,z-primary.z,y)<=122)
+    drawQuadActor(pass,primary,vim && paired?(secondQuadVisual??=makeQuadVisual(true)):(quadVisual??=makeQuadVisual()));
+  if(!paired) return;
+  if(!vim && !diveMeeting && debugParkedQuad===undefined){
+    const life=readVimSurvey().life;
+    debugParkedQuad=life.debugPair?life.quad:false;
+  }
+  const secondary=vim?diverLife.quad:diveMeeting?.life.debugPair?diveMeeting.life.quad:debugParkedQuad;
+  if(secondary && primary!==secondary && hypot(x-secondary.x,z-secondary.z,y)<=122)
+    drawQuadActor(pass,secondary,vim?(quadVisual??=makeQuadVisual()):(secondQuadVisual??=makeQuadVisual(true)));
+}
+function drawQuadActor(pass,quad,visual){
   const fit=quadSupport(quad);
   const yaw=qAxis(0,1,0,PI/2-quad.yaw);
   const chassis=qMul(yaw,qMul(qAxis(0,0,1,fit?.pitch??0),qAxis(1,0,0,fit?.roll??0)));
   const origin=[quad.x,fit?.ground??landFooting(quad.x,quad.z),quad.z];
-  moveBlenderModel(quadVisual.body,origin,chassis);
-  drawLakeMesh(pass,quadVisual.body);
+  moveBlenderModel(visual.body,origin,chassis);
+  drawLakeMesh(pass,visual.body);
   for(const [key,u,v] of [[0,.77,.50],[1,.77,-.50],[2,-.75,.50],[3,-.75,-.50]]){
-    quadVisual.wheels??=Array.from({length:4},()=>({
-      ...quadVisual.wheel,posed:quadVisual.wheel.bind.slice(),vertices:buf(quadVisual.wheel.bind,BU.VERTEX|BU.COPY_DST)
+    visual.wheels??=Array.from({length:4},()=>({
+      ...visual.wheel,posed:visual.wheel.bind.slice(),vertices:buf(visual.wheel.bind,BU.VERTEX|BU.COPY_DST)
     }));
-    const mesh=quadVisual.wheels[key];
+    const mesh=visual.wheels[key];
     const [wx,wy,wz]=rotateVimJoint(chassis,[u,.326,v]);
     const rotation=qMul(qMul(yaw,qAxis(0,1,0,u>0?-quad.turn:0)),qAxis(0,0,1,-quad.wheel));
     const px=quad.x+wx,pz=quad.z+wz;
@@ -37811,7 +38236,9 @@ function makeDiveFinds(){
     return [{...def,x,y:itemGroundAt(x,z),z,label,mesh}];
   });
 }
-function diveUsableKit(item){
+function diveUsableKit(item,life=diverLife){
+  if(!item) return false;
+  if(life?.debugDepot && (item.score || Object.values(VIM_INSTRUMENTS).includes(item.id))) return true;
   return !item.score && !['disc-foamline','disc-basalt',...Object.values(VIM_INSTRUMENTS),VIM_DISCO_ID,VIM_FOG_ID,VIM_UMBRELLA_ID,VIM_SELFIE_DRONE].includes(item.id);
 }
 function storeDiverLife(){
@@ -37950,7 +38377,10 @@ function takeDiveKit(){
     storeDiverLife();
     if(kind==='harvest') trackDiveActivity('harvest');
     updateAchievements();
-    if(entry?.chest && !inventoryOpen && !xrRun) openInventory();
+    if(entry?.chest && !xrRun){
+      if(!inventoryOpen) openInventory();
+      selectInventoryPage('pack');$('dive-chest').open=true;
+    }
     if(inventoryOpen) refreshInventory();
     diverMessage(entry?.chest?'Kleidung':kind==='kit'||kind==='discovery'?entry.label:'Gesammelt');
   } else diverMessage('Vorrat zu klein oder Inventar voll.');
@@ -38228,6 +38658,7 @@ function startDiveActivity(kind,seconds,bed=null,keepCatch=true,entry=null){
   if(diverActor.landAction || !diverLand()) return false;
   diverActor.time=F[TIME];
   const action={kind,seconds,start:F[TIME],until:F[TIME]+seconds,anchor:vimPose(),bed,entry};
+  if(isVimInstrument(kind)) action.lastBeat=-1;
   if(bed) action.restLook={yaw:0,pitch:.10};
   if(VIM_RECREATION.has(kind) && !beginVimIslandRecreation(diverActor,action,Math.random)) return false;
   if(kind==='cookFish') action.cookingFire=nearbyDiveCookingFire();
@@ -38260,7 +38691,7 @@ function finishDiveActivity(action,cancelled=false){
   } else if(action.kind==='volley'){
     trackDiveActivity('volley');
     diverLife.homeNeeds.comfort=min(1,diverLife.homeNeeds.comfort+.24);
-  } else {
+  } else if(!isVimInstrument(action.kind)) {
     diverLife.homeNeeds.energy=1;
     diverMessage('Du hast dich ausgeruht.');
   }
@@ -38289,6 +38720,10 @@ function stepDiveActivity(dt,move){
     diverActor.avatarPose=1+2*blend;
     action.restBlend=blend;
     F[YAW]=yaw+turnDelta(PI+bed.heading,yaw)*blend;
+  } else if(isVimInstrument(action.kind)){
+    const blend=sstep(0,1.66,elapsed)*sstep(0,1.3,remaining);
+    action.propPose=instrumentMotion(diverActor,action,elapsed,blend);
+    diverActor.avatarPose=1+blend;ny=y-.70*blend;
   } else if(VIM_RECREATION.has(action.kind)){
     action.propPose=vimActivityMotion(diverActor,action,elapsed);
     ny=y-action.propPose.dip;
@@ -38318,6 +38753,15 @@ function refreshDiverChest(chest){
   content.replaceChildren();
   if(!chest) return;
   const worn=new Set(vimWorn(diverLife)), stash=diverLife.chests[chest.chest];
+  const specials=diverLife.debugDepot && chest.chest==='home'?debugStockSpecials():null;
+  const search=$('debug-chest-filter');
+  $('debug-chest-search').hidden=!specials;
+  const filter=()=>{
+    const query=search.value.trim().toLocaleLowerCase(language);
+    for(const row of content.querySelectorAll('[data-depot-row]'))
+      row.hidden=Boolean(query) && !row.textContent.toLocaleLowerCase(language).includes(query);
+  };
+  search.oninput=filter;
   // Player flares use the separate throw/hold inventory, not the autonomous VIM reserves.
   const usable=([id])=>!['diveFlares','strobes','orangeStrobes'].includes(id);
   const fill=(label,entries,deposit)=>{
@@ -38325,20 +38769,28 @@ function refreshDiverChest(chest){
     title.textContent=tr(label);section.append(title);
     for(const [id,count] of entries.filter(usable)){
       const item=document.createElement('div'), name=document.createElement('span'), button=document.createElement('button');
-      name.textContent=tr(diverItemName(id))+' × '+count;
+      const special=!deposit && specials?.has(id);
+      name.textContent=tr(special?specials.get(id):diverItemName(id))+' × '+count;
       button.type='button';button.textContent=tr(deposit?'Einlagern':'Entnehmen');
-      button.disabled=deposit?worn.has(id):!vimPackRoom(diverLife);
+      button.disabled=deposit?worn.has(id):special?id.startsWith('flare:') && flareStock[Number(id.slice(6))]>=100:!vimPackRoom(diverLife);
       button.onclick=()=>{
-        const moved=vimMovePack(diverActor,chest.chest,{put:deposit?[[id,count]]:[],take:deposit?[]:[[id,count]]});
-        if(moved) storeDiverLife();
+        const moved=special?debugChestClaim(diverLife,id,true):
+          vimMovePack(diverActor,chest.chest,{put:deposit?[[id,count]]:[],take:deposit?[]:[[id,count]]});
+        if(moved){
+          if(!deposit && id.startsWith('kit:')) diverLife.claimed.add(id.slice(4));
+          storeDiverLife();
+          if(special) updateAchievements();
+        }
         refreshInventory();
       };
+      if(specials && !deposit) item.dataset.depotRow='';
       item.append(name,button);section.append(item);
     }
     content.append(section);
   };
   fill('Im Rucksack',vimPackEntries(diverLife),true);
   fill('In der Truhe',Object.entries(stash),false);
+  filter();
 }
 function refreshDiverBooks(){
   const panel=$('dive-books'), content=$('dive-book-content');
@@ -38399,6 +38851,23 @@ function refreshDiveKit(){
     b.onclick=()=>{fn();if(inventoryOpen) refreshInventory();};
     destination.append(b);
   };
+  if(life.debugDepot && diverLand() && !diverQuadding){
+    for(const [kind,id] of Object.entries(VIM_INSTRUMENTS)){
+      if(!life.gear.has(id)) continue;
+      const select=document.createElement('select'), group=document.createElement('div'), play=document.createElement('button');
+      select.setAttribute('aria-label',tr('Musikstück')+' · '+tr(VIM_PASTIME_LABELS[kind]));
+      for(const song of vimGuitarOptions(life).filter(value=>typeof value==='string')){
+        const option=document.createElement('option');
+        option.value=song;option.textContent=vimGuitarSongTitle(guitarSong(song));select.append(option);
+      }
+      play.type='button';play.textContent=tr(VIM_PASTIME_LABELS[kind]);play.disabled=Boolean(diverActor.landAction);
+      play.onclick=()=>{
+        const song=select.value, score=vimMusicalScore(kind,song,0,kind==='handpan');
+        startDiveActivity(kind,score.seconds+5.4,null,true,{id,song,score});
+      };
+      group.className='debug-instrument-action';group.append(select,play);actions.append(group);
+    }
+  }
   if(diverLand() && !diverQuadding) for(const kind of ['solitaire','sudoku']){
     if(life.gear.has(TABLE_GAME_ITEMS[kind])) button(kind==='sudoku'?'Sudoku spielen':'Solitaire spielen',()=>openSoloBoard(kind));
   }
@@ -38780,6 +39249,9 @@ function saveGameSnapshot() {
   const pose=vim?.saved??drift?.saved??vimPose();
   const anchor=coastSaveAnchor(playerCoastMotion);
   const buggy=diverQuadding?quadExitPoint(diverLife.quad):null;
+  const companion=!vim && diveMeeting?.life.debugPair?diveMeeting.life:null;
+  const survey=!vim?readVimSurvey():null;
+  if(companion) survey.life=companion;
   return {
     format:SAVE_FORMAT,version:1,gameVersion:BKL_GAME_VERSION,world:expandedWorld?'expanded':'core',
     ...(saveFaults.length?{diagnostics:{recentErrors:saveFaults.map(fault=>({...fault}))}}:{}),
@@ -38796,7 +39268,7 @@ function saveGameSnapshot() {
       progress:snapshotDiveProgress(),
       life:diverLife?snapshotDiverLife():null,shoulder:diverExternal,sailing:diverSailing,
     },
-    vim:{...(vim?snapshotLiveVim():snapshotVimSurvey(readVimSurvey())),appearance:{...vimAppearance}},
+    vim:{...(vim?snapshotLiveVim():snapshotVimSurvey(survey)),appearance:{...vimAppearance}},
   };
 }
 function relocateLookoutWaypoint(point) {
