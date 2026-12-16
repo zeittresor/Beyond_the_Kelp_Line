@@ -63,7 +63,7 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 <img width="2560" height="1080" alt="2026-11-28 22_08_34-Greenshot" src="https://github.com/user-attachments/assets/0fcfa68d-a79e-47c3-a5f6-56321279e5bd" />
 <img width="2560" height="1080" alt="2026-12-12 23_44_10-Greenshot" src="https://github.com/user-attachments/assets/2fd2e1e8-dfa8-41fc-997f-c9d15a41f655" />
 <img width="2560" height="1080" alt="710170152-ee1f1e53-de28-46b4-b46c-34ef48103afc" src="https://github.com/user-attachments/assets/e2d9dd97-f30d-40f8-a784-26e9ef11e1df" />
-<img width="2560" height="1080" alt="2026-11-18 18_52_06-Greenshot" src="https://github.com/user-attachments/assets/6b206345-55e7-42a1-8233-49e386cb6ff2" />
+<img width="2560" height="1080" alt="2026-12-16 21_03_59-Greenshot" src="https://github.com/user-attachments/assets/9a83c503-c89c-42ec-ae31-979151483928" />
 <img width="2560" height="1080" alt="2026-11-18 18_53_50-Greenshot" src="https://github.com/user-attachments/assets/7e8ab920-5eff-46fa-8efe-d7db05358587" />
 <img width="2560" height="1080" alt="2026-12-16 21_40_41-Greenshot" src="https://github.com/user-attachments/assets/4aac9e2f-5d6e-4100-a713-949ec75c79f0" />
 <img width="2560" height="1080" alt="2026-11-29 13_28_23-Greenshot" src="https://github.com/user-attachments/assets/6b27daf4-39a2-4f4f-a05a-7de962379cf5" />
