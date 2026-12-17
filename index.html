@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Beyond the Kelp Line 2.1.44
+<!-- Beyond the Kelp Line 2.1.45
 
 Original work: Abyssal Garden by Maksymilian Dendura (Noniv)
 This edition is a substantially modified and expanded fork maintained by Mirko A. Reimers (Zeittresor).
@@ -49,7 +49,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
-<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.1.44</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
+<html lang=en><head><meta charset=utf-8><title>Beyond the Kelp Line 2.1.45</title><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content=#03131c><style>html{background:#03131c}body{position:fixed;top:0;left:0;width:100%;height:100%;margin:0;overflow:hidden;background:radial-gradient(#0b3a4d,#03131c 70%);font:700 clamp(13px,.7vw + .9vh,36px)/1.4 system-ui,sans-serif;color:#e8fbff;-webkit-user-select:none;user-select:none}@media(orientation:portrait)and (pointer:coarse){body{width:100dvh;height:100dvw;transform-origin:0 0;transform:rotate(90deg) translateY(-100%)}}#c{position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:filter 1s,transform 1s,opacity 2s}body:not(.g) #c{filter:blur(1vmax) brightness(.5);transform:scale(1.06)}.l #c{opacity:0}#m{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:min(2.2em,6vmin);padding:1em 1em 4.5em;text-align:center;background:radial-gradient(#03131c00 30%,#03131ccc);transition:opacity .5s,visibility .5s}.g #m,.m #l,.l #g{opacity:0;visibility:hidden}h1{margin:0;font:900 4.4em/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#0000;background:linear-gradient(#fff 25%,#7ff3ff 60%,#14a9c4);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 .06em .2em #000c)}p{margin:0}#a{display:grid;width:27em;max-width:100%}#a>*{grid-area:1/1;transition:opacity .8s,visibility .8s}#s,#q,#k,#h{font-size:.8em;letter-spacing:.12em;text-transform:uppercase}#p{height:.5em;margin:.4em 0 1em;overflow:hidden;border-radius:1em;background:#03131c;box-shadow:0 0 0 2px #7ff3ff80,0 0 1.5em #14a9c4}#b{display:block;height:100%;background:linear-gradient(90deg,#14a9c4,#9ff6ff);transform:scaleX(0);transform-origin:0;transition:transform .24s ease}#graphics-details{max-height:12em;overflow:auto;white-space:pre-wrap;text-align:left;user-select:text;font-size:.72em}#retry-load{display:none;margin:.85em auto 0}.e #retry-load:not([hidden]){display:flex}.e #p{visibility:hidden}.e #s{font-size:1.1em;letter-spacing:0;text-transform:none}button,a:not(.credit-link){display:flex;align-items:center;justify-content:center;gap:.6em;padding:.8em 1.4em;border:0;border-radius:.5em;background:#fff;box-shadow:inset 0 -.2em #0003,0 .3em 1em #0009;font:800 1em/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#03222d;cursor:pointer;transition:transform .12s,filter .12s}button:hover,a:not(.credit-link):hover{transform:translateY(-.12em);filter:brightness(1.15)}button:active,a:not(.credit-link):active{transform:translateY(.1em);filter:brightness(.9)}:focus-visible{outline:3px solid #fff;outline-offset:3px}#g{display:grid;gap:min(1.2em,3.5vmin)}#d{padding:.9em;background:linear-gradient(#9ff6ff,#19c3d6);font-size:1.3em;box-shadow:inset 0 -.2em #0003,0 0 2em #19c3d6b3}svg{width:1.5em;height:1.5em;fill:currentColor}#q,#k,#h{padding:1em 1.6em;border-radius:.7em;background:#03131cb3}#q{display:flex;align-items:center;gap:.4em;padding:.4em}#q>span{flex:1;color:#7ff3ff}#q button{flex:1.2;padding:.7em 0;background:none;box-shadow:none;color:#e8fbff}#q button:hover{background:#7ff3ff33}#q .on{background:linear-gradient(#9ff6ff,#19c3d6);box-shadow:inset 0 -.2em #0003;color:#03222d;pointer-events:none}#k{display:flex;justify-content:center;gap:2em;text-align:left}#k p{display:grid;grid-template-columns:auto auto;align-content:start;align-items:center;gap:.55em .9em}#k p+p{padding-left:2em;border-left:2px solid #7ff3ff40}#k i{display:flex;justify-self:end;align-items:center;gap:.25em;font-style:normal}#k b{min-width:1.1em;padding:.2em .5em;border-radius:.35em;background:#e8fbff;box-shadow:inset 0 -.15em #0004;color:#03222d;text-align:center}#h{display:none}@media(pointer:coarse),(max-height:30em){#k{display:none}}@media(pointer:coarse){#h{display:block}}#menu-actions,#settings-actions{display:flex;justify-content:center;gap:.75em;flex-wrap:wrap}#settings-open,#settings-reset,#drift-start{background:#164756;color:#e8fbff}#g.settings-open>:not(#settings),#settings[hidden]{display:none}#settings{max-height:min(72vh,43em);overflow:auto;box-sizing:border-box;background:#082430f0;color:#e8fbff;border:1px solid #77d4df7b;border-radius:.8em;padding:.95em;display:grid;gap:.7em}#settings h2{margin:0;font-size:1.25em}#settings-ranges{display:grid;gap:.4em;text-align:left}#settings-ranges label{display:grid;grid-template-columns:9em minmax(4em,1fr) 4em;gap:.55em;align-items:center;font-size:.78em}#settings-ranges input{width:100%;margin:0;accent-color:#78d6d7}#graphics-options{display:grid;gap:.48em;margin:.55em 0}#graphics-options label{display:grid;grid-template-columns:9em minmax(7em,1fr);align-items:center;gap:.55em;text-align:left;font-size:.78em}#graphics-options button{font-size:.68em;padding:.55em .65em;justify-self:center}#settings-ranges output{text-align:right;font-variant-numeric:tabular-nums}#drift-blend-option{display:flex;align-items:center;gap:.55em;width:fit-content;margin:.85em auto;cursor:pointer}#drift-blend-option input{accent-color:#51d3e6}#settings-actions button{padding:.65em .8em;font-size:.76em}@media(max-width:600px){#settings-ranges label{grid-template-columns:7.5em minmax(3em,1fr) 3.3em}}#o{position:absolute;top:.6em;right:.6em;display:none;padding:.3em .6em;background:#03222dd9;box-shadow:inset 0 0 0 2px #7ff3ff,0 .3em 1em #0009;font-size:1.3em;color:#e8fbff;opacity:.8}.g #o{display:flex}.p #o{display:none}#i{position:absolute;top:1em;left:1.2em;margin:0;font:.8em/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-shadow:0 1px 4px #000;pointer-events:none}.desktop-only{display:none!important}.desktop .desktop-only{display:revert!important}.desktop #m{padding:1em}.desktop #a{width:34em}.desktop h1{font-size:clamp(2.5rem,8vw,6rem);letter-spacing:.09em}.desktop #c,.desktop body:not(.g) #c{filter:none;transform:none;transition:none}.desktop #m{background:radial-gradient(#03131c55,#03131ce6)}.desktop #g{gap:.7em}.desktop #d{justify-self:center;width:min(100%,15em)}.desktop #q,.desktop #k,#audio-settings{background:#061a25e6;border:1px solid #7deafa40;box-shadow:0 .3em 1.2em #00101866}#audio-settings{display:grid;align-items:center;grid-template-columns:auto minmax(3em,1fr) 3.2em auto;gap:.75em;padding:.5em .7em .5em 1em;border-radius:.7em;text-align:left;font-size:.8em}#find-notice{position:absolute;top:9%;left:50%;transform:translate(-50%);color:#e0f5f5;text-shadow:0 2px 8px #05151b;letter-spacing:.07em;font-size:1.12em;pointer-events:none}body:not(.g) #find-notice,.inventory-open #find-notice{display:none}#location-hud{display:flex;gap:.9em;align-items:center;position:absolute;right:2rem;bottom:1.5rem;opacity:0;pointer-events:none;color:#c6f2f1;font:650 .8em system-ui,sans-serif;letter-spacing:.06em;text-shadow:0 2px 5px #001119;transition:opacity .3s}#inventory{position:absolute;inset:0;z-index:2;place-items:center;background:#03131cb5;padding:1rem;display:none}.inventory-open #inventory{display:grid}.inventory-open #o,.inventory-open #flare-pickup{display:none}#inventory-card{display:grid;gap:.95em;width:min(29em,90vw);box-sizing:border-box;padding:1.45em;border:1px solid #7ed9e47a;border-radius:.8em;background:#09252f;box-shadow:0 .5em 2em #0009}#drift-hint{position:absolute;bottom:1.5em;left:50%;transform:translate(-50%);pointer-events:none;font-size:.8em}body:not(.drifting) #drift-hint,.drifting #i,.g.drifting #o,.g.drifting #location-hud,.g.drifting #find-notice,.g.drifting #flare-pickup{display:none}.drifting #c{cursor:none}#inventory-title{margin:0;font-size:1.35em}#flare-throw{background:#fac4af;color:#34150e}#flare-throw:disabled{opacity:.5;cursor:default;transform:none;filter:none}#inventory-back{background:#175567;color:#effcff}#flare-pickup{position:absolute;bottom:3.5rem;left:50%;transform:translate(-50%);display:none;padding:.55rem .8rem;text-align:center;width:max-content;max-width:90%;background:#082730ed;border:1px solid #87dbe081;border-radius:.45rem;font-size:.82em}.g:not(.inventory-open) #flare-pickup:not([hidden]){display:block}.g #location-hud{display:flex;gap:.9em;align-items:center;opacity:.85}#volume{width:100%;margin:0;accent-color:#6aeaf1;cursor:pointer}#volume-value{text-align:right;font-variant-numeric:tabular-nums}#toggle-mute{padding:.55em .8em;background:#164652;color:#e8fbff;letter-spacing:.03em}@media(max-height:620px){.desktop h1{font-size:clamp(2.5rem,7vw,3.5rem)}.desktop #m{gap:.9em}}
 /* Size each control label for both languages. The hidden copy affects only layout. */
 .ui-copy {
   display:inline-grid;
@@ -992,7 +992,7 @@ body:not(.vim) #vim-book-read, #vim-book-read[hidden] { display:none; }
 <button type=button id=optics-out aria-label="Zoom out">−</button>
 <button type=button id=optics-in aria-label="Zoom in">+</button>
 <button type=button id=optics-close>Optik absetzen</button></div></div><div id=m><h1>Beyond the Kelp Line</h1><div id=a><div id=l><div id=p role=progressbar aria-label="Ladefortschritt" aria-valuemin=0 aria-valuemax=100 aria-valuenow=0><i id=b></i></div><p id=s>Der Tauchgang wird vorbereitet …</p><pre id=graphics-details hidden></pre><button id=retry-load type=button hidden>Mit niedrigen Details neu starten</button></div><div id=g><div id=menu-actions><button id=d>Abtauchen</button><button id=vim-start type=button>VIM beobachten</button><button id=drift-start type=button>Bildschirmschoner</button><button id=settings-open type=button aria-expanded=false aria-controls=settings>Einstellungen</button><div id=xr-menu hidden><button id=xr-dive type=button>In VR abtauchen</button>
-<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2 tabindex=-1>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.1.44</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div></details><details id=settings-help class=controls-help><summary>Hilfe</summary><div class=help-notes><h3>Tauchen und an Land gehen</h3><p>Klicke ins Bild, um dich mit der Maus umzusehen. An einem flachen Ufer kannst du langsam an Land schwimmen. Wenn eine Aktion eingeblendet wird, gilt die dort angezeigte Taste.</p><dl><div><dt><kbd data-binding="KeyW KeyA KeyS KeyD"></kbd></dt><dd>Schwimmen oder gehen</dd></div><div><dt><kbd data-binding="Space KeyQ"></kbd></dt><dd>Auftauchen, an Land springen oder abtauchen</dd></div><div><dt><kbd data-binding="ShiftLeft"></kbd></dt><dd>Schneller bewegen, wenn die Umgebung und Ausrüstung es erlauben</dd></div><div><dt><kbd data-binding="KeyE TorchHigh"></kbd></dt><dd>Tauchlampe umschalten oder Fernlicht wählen</dd></div><div><dt><kbd data-binding="KeyG KeyI"></kbd></dt><dd>Mit der eingeblendeten Aktion interagieren oder das Inventar öffnen</dd></div><div><dt><kbd data-binding="QuadMount"></kbd></dt><dd>In den Buggy ein- oder aussteigen</dd></div><div><dt><kbd data-binding="KeyF HoldFlare KeyR"></kbd></dt><dd>Ausgewähltes Licht werfen oder halten. Bei einem entsprechenden Hinweis Vorräte auffüllen.</dd></div><div><dt><kbd data-binding="KeyV OrbitView"></kbd></dt><dd>Perspektive wechseln. In der Außenansicht beim Ziehen die Taste für den Kamerablick halten.</dd></div></dl><h3>VIM beobachten</h3><p>Die VIM entscheidet selbst, wohin sie geht. Das Forschungslogbuch zeigt ihre bisherigen Beobachtungen. Erscheint „Buch mitlesen“, öffnet der Knopf das Buch und pausiert die Spielzeit.</p><dl><div><dt><kbd data-binding="KeyV"></kbd></dt><dd>Zwischen Außenansicht, Ich-Perspektive und Filmkamera wechseln</dd></div><div><dt><kbd data-binding="KeyP"></kbd></dt><dd>Die Beobachtung pausieren oder fortsetzen</dd></div><div><dt><kbd data-binding="KeyR"></kbd></dt><dd>Der VIM aus einer Blockade helfen</dd></div><div><dt>Maus</dt><dd>Ziehen zum Umsehen. Mit dem Mausrad zoomen. In der Filmkamera wechseln Klicks den Standort.</dd></div></dl><h3>Karte, Zeit und Rückkehr</h3><p>Auf der Karte kannst du die aktuelle Position prüfen und sichtbare Ziele markieren. Unter „Tastenbelegung“ lassen sich die angezeigten Tasten ändern.</p><dl><div><dt><kbd data-binding="KeyN"></kbd></dt><dd>Karte öffnen oder schließen</dd></div><div><dt><kbd data-binding="SleepHour"></kbd></dt><dd>30 Spielminuten vorspringen</dd></div><div><dt><kbd data-binding="KeyM KeyH"></kbd></dt><dd>Ton umschalten oder beim Tauchen die Leistungsanzeige aufrufen</dd></div><div><dt><kbd data-binding="Escape"></kbd></dt><dd>Dialog schließen, zum Hauptmenü zurückkehren oder die Beobachtung beziehungsweise Kamerafahrt beenden</dd></div><div><dt><kbd data-binding="F1"></kbd></dt><dd>Hilfe öffnen. Während der VIM-Beobachtung geht es dazu in die Einstellungen. Danach lässt sich die Beobachtung im Hauptmenü fortsetzen.</dd></div></dl><h3>VIM-Editor</h3><p>In beiden Vorschauen kannst du die Figur durch Ziehen drehen. Der Zoomregler und das Mausrad ändern den Ausschnitt jeder Vorschau einzeln.</p></div></details><details id=keyboard-options>
+<button id=xr-vim type=button>VIM in VR folgen</button><output id=xr-main-status role=status></output></div><div id=menu-utilities><button id=map-open type=button>Karte</button><button id=language-toggle type=button lang=de>Sprache: Deutsch</button><button id=browser-fullscreen type=button hidden>Vollbild</button></div></div><section id=settings hidden aria-label=Einstellungen><h2 tabindex=-1>Einstellungen</h2><details id=settings-info><summary>Info</summary><div class=info-credits><p class=info-version>Beyond the Kelp Line 2.1.45</p><p><span>Beyond the Kelp Line · Fork und Erweiterungen von Mirko A. Reimers</span> (<a class=credit-link href="https://github.com/zeittresor" target="_blank" rel="noopener noreferrer">Zeittresor</a>)</p><p><span>Abyssal Garden · Original von Maksymilian Dendura</span> (<a class=credit-link href="https://github.com/Noniv" target="_blank" rel="noopener noreferrer">Noniv</a>)</p><p><span>VIM · Inspiriert von Michael A. Colicos</span> (<a class=credit-link href="http://qflux.org/index.html" target="_blank" rel="noopener noreferrer">Quantum Flux</a>)</p><p>Sternkatalog (<a class=credit-link href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer">HYG v4.1 · David Nash</a>) · <a class=credit-link href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p></div></details><details id=settings-help class=controls-help><summary>Hilfe</summary><div class=help-notes><h3>Tauchen und an Land gehen</h3><p>Klicke ins Bild, um dich mit der Maus umzusehen. An einem flachen Ufer kannst du langsam an Land schwimmen. Wenn eine Aktion eingeblendet wird, gilt die dort angezeigte Taste.</p><dl><div><dt><kbd data-binding="KeyW KeyA KeyS KeyD"></kbd></dt><dd>Schwimmen oder gehen</dd></div><div><dt><kbd data-binding="Space KeyQ"></kbd></dt><dd>Auftauchen, an Land springen oder abtauchen</dd></div><div><dt><kbd data-binding="ShiftLeft"></kbd></dt><dd>Schneller bewegen, wenn die Umgebung und Ausrüstung es erlauben</dd></div><div><dt><kbd data-binding="KeyE TorchHigh"></kbd></dt><dd>Tauchlampe umschalten oder Fernlicht wählen</dd></div><div><dt><kbd data-binding="KeyG KeyI"></kbd></dt><dd>Mit der eingeblendeten Aktion interagieren oder das Inventar öffnen</dd></div><div><dt><kbd data-binding="QuadMount"></kbd></dt><dd>In den Buggy ein- oder aussteigen</dd></div><div><dt><kbd data-binding="KeyF HoldFlare KeyR"></kbd></dt><dd>Ausgewähltes Licht werfen oder halten. Bei einem entsprechenden Hinweis Vorräte auffüllen.</dd></div><div><dt><kbd data-binding="KeyV OrbitView"></kbd></dt><dd>Perspektive wechseln. In der Außenansicht beim Ziehen die Taste für den Kamerablick halten.</dd></div></dl><h3>VIM beobachten</h3><p>Die VIM entscheidet selbst, wohin sie geht. Das Forschungslogbuch zeigt ihre bisherigen Beobachtungen. Erscheint „Buch mitlesen“, öffnet der Knopf das Buch und pausiert die Spielzeit.</p><dl><div><dt><kbd data-binding="KeyV"></kbd></dt><dd>Zwischen Außenansicht, Ich-Perspektive und Filmkamera wechseln</dd></div><div><dt><kbd data-binding="KeyP"></kbd></dt><dd>Die Beobachtung pausieren oder fortsetzen</dd></div><div><dt><kbd data-binding="KeyR"></kbd></dt><dd>Der VIM aus einer Blockade helfen</dd></div><div><dt>Maus</dt><dd>Ziehen zum Umsehen. Mit dem Mausrad zoomen. In der Filmkamera wechseln Klicks den Standort.</dd></div></dl><h3>Karte, Zeit und Rückkehr</h3><p>Auf der Karte kannst du die aktuelle Position prüfen und sichtbare Ziele markieren. Unter „Tastenbelegung“ lassen sich die angezeigten Tasten ändern.</p><dl><div><dt><kbd data-binding="KeyN"></kbd></dt><dd>Karte öffnen oder schließen</dd></div><div><dt><kbd data-binding="SleepHour"></kbd></dt><dd>30 Spielminuten vorspringen</dd></div><div><dt><kbd data-binding="KeyM KeyH"></kbd></dt><dd>Ton umschalten oder beim Tauchen die Leistungsanzeige aufrufen</dd></div><div><dt><kbd data-binding="Escape"></kbd></dt><dd>Dialog schließen, zum Hauptmenü zurückkehren oder die Beobachtung beziehungsweise Kamerafahrt beenden</dd></div><div><dt><kbd data-binding="F1"></kbd></dt><dd>Hilfe öffnen. Während der VIM-Beobachtung geht es dazu in die Einstellungen. Danach lässt sich die Beobachtung im Hauptmenü fortsetzen.</dd></div></dl><h3>VIM-Editor</h3><p>In beiden Vorschauen kannst du die Figur durch Ziehen drehen. Der Zoomregler und das Mausrad ändern den Ausschnitt jeder Vorschau einzeln.</p></div></details><details id=keyboard-options>
   <summary>Tastenbelegung</summary>
   <div class=keyboard-content>
     <div id=keyboard-list></div>
@@ -2824,7 +2824,7 @@ languageButton.onclick=()=>{
 applyLanguage();
 
 const keep = (k, v) => { try { localStorage[k] = v; } catch {} };
-const BKL_GAME_VERSION='2.1.44';
+const BKL_GAME_VERSION='2.1.45';
 const GAME_FAULT_LIMIT=8, GAME_FAULT_KEY='bklRecentFaults';
 function faultText(value,maxLength){
   return String(value??'').slice(0,2000)
@@ -3386,8 +3386,11 @@ function depthReefLife(mesh,point,lean,scale){
 const ATOLL_SAND={x:-142.3,z:-255.4};
 function atollSandBlend(x,z){
   const along=z-ATOLL_SAND.z, side=x-ATOLL_SAND.x-.041*along;
-  if(along< -7 || along>32 || abs(side)>14) return 0;
-  return sstep(-7,-.85,along)*sstep(32,21,along)*sstep(13,6.1,abs(side));
+  if(along< -10 || along>32 || abs(side)>32) return 0;
+  const main=sstep(-10,-.85,along)*sstep(18,9.5,abs(side));
+  const west=sstep(-6,-.3,along)*sstep(11,5.3,abs(side+20));
+  const bridge=sstep(-4,0,along)*sstep(13,8,abs(side+11));
+  return max(main,west,bridge)*sstep(32,21,along);
 }
 function atollSandGround(x,z,ground){
   const blend=atollSandBlend(x,z);
@@ -3685,7 +3688,7 @@ function makeOuterShelf() {
       const glint=(...args)=>{ if(!(nth++ % (THIN*3))) points.push(...args); };
       function rock(x,y,z,scale,id,material) {
         const heading=rr(0,TAU), seed=rnd();
-        if(hypot(x-CENOTE_ATOLL.x,z-CENOTE_ATOLL.z)<8.8 || atollSandBlend(x,z)>.43 && y> -4.6 ||
+        if(hypot(x-CENOTE_ATOLL.x,z-CENOTE_ATOLL.z)<8.8 || atollSandBlend(x,z)>.21 && y> -5.2 ||
           y>-.72 && (hypot(x-COAST.island.x,z-COAST.island.z)<62 || quadTrackClear(x,z))) return;
         const rotation=qAxis(0,1,0,heading);
         if(y>-.30 && (id>=4 || scale<.38)) dryShelfDecor.push({x,y,z,r:(id>=4?.74:1.04)*scale,h:1.85*scale});
@@ -8474,14 +8477,21 @@ function makeQuietReefs(){
     hypot(x-REGIONS[0].x,z-REGIONS[0].z)<68 ||
     hypot(x-CAVE_ENTRANCE[0],z-CAVE_ENTRANCE[2])<79 ||
     hypot(x-COAST.volcano.x,z-COAST.volcano.z)<47;
-  for(const [index,[cx,cz]] of QUIET_REEF_SEEDS.entries()){
+  const seeds=QUIET_REEF_SEEDS.slice();
+  for(let n=0;n<145;n++){
+    const angle=n*2.399963, r=[275,460,655,815,1000][n%5]+31*sin(n);
+    seeds.push([r*cos(angle),r*sin(angle)]);
+  }
+  let added=0;
+  for(const [index,[cx,cz]] of seeds.entries()){
+    if(added>=(LV===2?12:28)) break;
     rseed(407119+index*7499);
     const samples=[];
     for(let i=0;i<36;i++){
       const range=i===0?0:3+sqrt(i)*2.65,a=i*2.39996;
       const x=cx+cos(a)*range,z=cz+sin(a)*range,y=outerSurfaceAt(x,z);
       const radius=hypot(x,z);
-      if(y> -13 || y< -92 || excluded(x,z) || radius>coastlineRadius(atan2(z,x),LAKE_RADIUS)-30 ||
+      if(y> -13 || y< (index<QUIET_REEF_SEEDS.length?-92:-139) || excluded(x,z) || radius>coastlineRadius(atan2(z,x),LAKE_RADIUS)-30 ||
         habitats.some(reef=>hypot(x-reef.x,z-reef.z)<47)) continue;
       const relief=max(abs(outerSurfaceAt(x+2,z)-y),abs(outerSurfaceAt(x,z+2)-y),
         abs(outerSurfaceAt(x-2,z)-y),abs(outerSurfaceAt(x,z-2)-y));
@@ -8498,19 +8508,27 @@ function makeQuietReefs(){
       const slope=abs(outerSurfaceAt(px+.5,pz)-py)+abs(outerSurfaceAt(px,pz+.5)-py);
       if(slope>.74) continue;
       const scale=rr(.55,1.28),choice=y> -33?i%5<3?0:1:y> -58?i%3===0?1:2:2;
-      [reedTuft,umbrellaAlgae,featherAlgae][choice](mesh,px,py-.035,pz,scale,a);
+      if(py< -96) depthReefLife(mesh,[px,py,pz],[0,1,0],scale);
+      else [reedTuft,umbrellaAlgae,featherAlgae][choice](mesh,px,py-.035,pz,scale,a);
       roots.push({x:px,y:py,z:pz,plant:choice,indexEnd:mesh.indices.length});
     }
     if(roots.length<5) continue;
     habitat.mesh=mesh.upload();
     habitats.push(habitat);
+    if(index>=QUIET_REEF_SEEDS.length) added++;
   }
   _seed=previous;
   return habitats;
 }
 function quietReefFauna(){
   const groups=[];
-  for(const reef of quietReefs){
+  for(const [index,reef] of quietReefs.entries()){
+    const levels=index%2===0 && LV!==2?[5,-reef.y*.61]:[index%4===1?-reef.y-5.8:index%2?-reef.y*.52:5];
+    for(const altitude of levels){
+      groups.push({x:reef.x,z:reef.z,model:altitude>6?ANCHOVY_MODEL:reef.y< -55?9:ANTHIAS_MODEL,
+        count:LV===2?7:13,size:.34,school:3,spacing:.64,depth:reef.y+altitude,altitude:2.4,
+        radius:4,speed:.16,orbitPhase:index*2.39996+altitude});
+    }
     for(const [model,dx,dz] of [[URCHIN_MODEL,-2.6,1.6],[NUDIBRANCH_MODEL,2.4,-1.7],[FAN_WORM_MODEL,.4,2.9]]){
       const x=reef.x+dx,z=reef.z+dz,y=outerGround(x,z);
       groups.push({x,z,model,count:model===FAN_WORM_MODEL?6:3,size:model===URCHIN_MODEL?.86:model===NUDIBRANCH_MODEL?.73:.83,
@@ -11176,7 +11194,9 @@ function islandPlantDiversity(detail,plants,site,index){
     for(let i=start+11;i<detail.data.length;i+=12) detail.data[i]=-selection;
     plants.push({x,z,start,end:detail.data.length,margin});
   };
-  for(let patch=0;patch<18;patch++){
+  let patchSeed;
+  for(let patch=0;patch<24;patch++){
+    if(patch===18) patchSeed=_seed;
     const angle=patch*2.39996+index*.47, radius=patch<3?.28+.12*patch:.48+.28*rnd();
     const x=site.x+site.rx*radius*cos(angle),z=site.z+site.rz*radius*sin(angle),y=islandFooting(x,z);
     if(y<.36 || !clear(x,z)) continue;
@@ -11233,6 +11253,7 @@ function islandPlantDiversity(detail,plants,site,index){
       });
     }
   }
+  _seed=patchSeed;
   // Sparse tall reed stands in shallow coastal pockets.
   for(let patch=0;patch<5;patch++){
     const a=patch*TAU/5+index*.77;
@@ -14781,13 +14802,16 @@ function makeCoastalWildlife(){
       if(route && routes.every(other=>hypot(route.dry[0]-other.dry[0],route.dry[1]-other.dry[1])>11))
         routes.push(route);
     }
-    for(const [i,route] of routes.slice(0,5).entries()){
+    let beforeExtras;
+    for(const [i,route] of routes.slice(0,LV===2?5:7).entries()){
+      if(i===5) beforeExtras=_seed;
       const turtle=i===0 || i===3;
       const [x,z,depth]=route.wet;
       groups.push({x,z,depth,model:turtle?4:CRAB_MODEL,count:1,size:turtle?rr(.89,1.30):rr(.52,.77),
         coastal:route,coastId:site.id,cycle:rr(turtle?112:42,turtle?144:61),shift:rr(0,.87),
         wildlife:true,safeRange:turtle?115:64});
     }
+    if(beforeExtras!==undefined) _seed=beforeExtras;
   }
   return groups;
 }
@@ -22925,7 +22949,7 @@ function findVimBeachRun(site,angle,startX,startZ){
 
 function atollSandLandings(x,z){
   const paths=[];
-  for(const px of [ATOLL_SAND.x-2.8,ATOLL_SAND.x,ATOLL_SAND.x+2.8]){
+  for(const px of [0,-3.3,3.3,-6.6,6.6,-20,-23,-17].map(d=>ATOLL_SAND.x+d)){
     const waterZ=ATOLL_SAND.z+17.9, yaw=0;
     const py=localSeaElevation(px,waterZ,F[TIME])+.08;
     if(vimBodyClearance(px,py-.38,waterZ,yaw,.46)<.04) continue;
@@ -22952,10 +22976,10 @@ function atollSandLandings(x,z){
   return paths;
 }
 function atollSandDeparture(site,x,z,avoid,style){
-  if(site.id!=='atoll' || hypot(x-ATOLL_SAND.x,z-ATOLL_SAND.z)>23) return null;
+  if(site.id!=='atoll' || hypot(x-ATOLL_SAND.x,z-ATOLL_SAND.z)>32) return null;
   const recent=style?.recent??[];
   const valid=[];
-  for(const px of [ATOLL_SAND.x-2.8,ATOLL_SAND.x,ATOLL_SAND.x+2.8]){
+  for(const px of [0,-3.3,3.3,-6.6,6.6,-20,-23,-17].map(d=>ATOLL_SAND.x+d)){
     const pz=ATOLL_SAND.z+.7;
     if(!vimFirmShore(px,pz) || avoid && hypot(px-avoid[0],pz-avoid[1])<4.2) continue;
     const launch=vimShoreExitPath(px,vimGroundEye(px,pz),pz,PI);
@@ -26864,18 +26888,28 @@ function vimLandRoute(x,z,tx,tz) {
 function planVimGroundRoute(x,z,tx,tz) {
   const direct=vimTraverseLine(x,z,tx,tz);
   if(direct && direct.climb<.12) return [[tx,tz]];
-  const size=min(hypot(x-389,z+318),hypot(tx-389,tz+318))<21?.90:2;
+  const atoll=min(hypot(x+142,z+255),hypot(tx+142,tz+255))<72;
+  const size=atoll?(hypot(x-tx,z-tz)<30?.88:1.35):min(hypot(x-389,z+318),hypot(tx-389,tz+318))<21?.90:2;
   const snap=(p)=>round(p/size), sx=snap(x),sz=snap(z),ex=snap(tx),ez=snap(tz);
   const start={x:sx,z:sz,prev:null,d:0,rank:0}, open=[start], seen=new Map([[sx+','+sz,0]]);
-  for(let probes=0;open.length && probes<1050;probes++){
+  for(let probes=0;open.length && probes<(atoll?1650:1050);probes++){
     let best=0;
     for(let i=1;i<open.length;i++) if(open[i].rank<open[best].rank) best=i;
     const node=open.splice(best,1)[0];
+    if(node.d>seen.get(node.x+','+node.z)) continue;
     const ox=node.prev?node.x*size:x,oz=node.prev?node.z*size:z;
     if(hypot(node.x-ex,node.z-ez)<1.8 && vimTraverseLine(ox,oz,tx,tz)){
       const path=[[tx,tz]];
       for(let p=node;p?.prev;p=p.prev) path.push([p.x*size,p.z*size]);
-      return path.reverse();
+      path.reverse();
+      if(!atoll) return path;
+      const smooth=[];let ax=x,az=z;
+      for(let k=0;k<path.length;){
+        let end=min(path.length-1,k+5);
+        while(end>k && !vimTraverseLine(ax,az,...path[end],true)) end--;
+        smooth.push(path[end]);[ax,az]=path[end];k=end+1;
+      }
+      return smooth;
     }
     for(const [dx,dz] of [[-1,0],[1,0],[0,-1],[0,1],[-1,-1],[-1,1],[1,-1],[1,1]]){
       const px=node.x+dx,pz=node.z+dz,key=px+','+pz;
@@ -29866,72 +29900,66 @@ function vimFitBedLimbs(a,x,z,facing,rotations,shifts,side=0){
   }
   return corrections;
 }
-function vimSleepArmTargets(a,base,basis,shoulder,index,sideRest,size){
-  const [qx,qy,qz,qw]=basis, inverse=[-qx,-qy,-qz,qw];
-  const f=rotateVimJoint(basis,[0,-1,0]),h=hypot(f[0],f[2])||1,along=[f[0]/h,0,f[2]/h];
-  let right=[-along[2],0,along[0]];
-  if(vimDot(right,rotateVimJoint(basis,[0,0,1]))<0) right=right.map(v=>-v);
-  const side=index===3?1:-1, lean=sstep(.13,.91,abs(sideRest)), upper=side*sideRest>0?lean:0;
-  const local=p=>rotateVimJoint(inverse,vimVector(p,base));
-  const wp=rotateVimJoint(basis,shoulder).map((v,j)=>v+base[j]);
-  const flank=side*(1-2*upper), xz=(forward,out)=>[wp[0]+size*(along[0]*forward+right[0]*out),wp[2]+size*(along[2]*forward+right[2]*out)];
-  const floorAt=(x,z)=>vimRestSurface(a,x,z);
-  const [a0,b0,c0]=vimRigJoints.slice(index,index+3);
-  const limit=hypot(...vimVector(b0,a0))+hypot(...vimVector(c0,b0));
-  let choice=null, best=Infinity;
-  // Broad targets descend in world space, not in the model's rolled-up chest axes.
-  for(const [walk,spread] of [[.39,.17],[.48,.13],[.33,.24],[.27,.30],[.39,.30],[.27,.19],[.16,.33],[.48,.25],[.18,.10],[.24,.11],[.35,.09],[.30,.05],[.21,.06],[.42,.077]]){
-    const [x,z]=xz(walk-.12*upper,flank*(spread+.043*upper));
-    const surface=floorAt(x,z), hand=[x,surface+.027*size,z], target=local(hand);
-    const reach=hypot(...vimVector(target,shoulder)), candidate=new Map();
-    if(reach>limit+.095*size) continue;
-    for(const elbowOut of [.17,.26,.35,.08,-.03,null,.14,.05]) {
-      const [ex,ez]=elbowOut===null?[wp[0],wp[2]]:xz((walk-.12*upper)*.37,flank*(elbowOut+.01*upper));
-      const ey=elbowOut===null?wp[1]-.54*size:floorAt(ex,ez)+(elbowOut===.14 || elbowOut===.05?-.16:.047)*size;
-      const preferred=local([ex,ey,ez]);
-      vimChain(index,shoulder,target,[0,-1,0],[0,0,0,1],candidate,preferred);
-      const joint=j=>rotateVimJoint(basis,candidate.get(j)[1]).map((v,k)=>v+base[k]);
-      const el=joint(index+1),wr=joint(index+2);
-      const ec=el[1]-floorAt(el[0],el[2])-.047*size;
-      const wc=wr[1]-surface-.027*size;
-      const cross=wr.map((v,j)=>(v+el[j])*.5);
-      const mid=cross[1]-floorAt(cross[0],cross[2])-.035*size;
-      const score=abs(ec)*(ec<-.008?5:1.75)+abs(wc)*2.0+max(0,-mid)*2.4+
-        abs(spread-.22)*.055+abs(walk-.40)*.070+max(0,reach-limit+.014)*1.5;
-      if(score>=best) continue;
-      const finger=along.map((v,k)=>v*.94+right[k]*flank*.17);
-      finger[1]=clamp((floorAt(wr[0]+finger[0]*.105*size,wr[2]+finger[2]*.105*size)-surface)/(.105*size),-.36,.36);
-      choice={target,preferred,finger:rotateVimJoint(inverse,finger),palm:rotateVimJoint(inverse,[0,-1,0])};
-      best=score;
-    }
-  }
-  return choice;
-}
+// Pose in bed coordinates. A positive axial turn lowers the +Z shoulder.
+// Project each link onto its support circle without changing bone length.
 function poseVimSleepArms(a,x,z,height,basis,rotations,shifts,sideRest,size,weight,t){
-  const action=a.landAction,base=[x,height,z];
-  let fit=action.armContact;
-  if(!fit || fit.appearance!==appliedVimShape || abs(sideRest-fit.side)>.032 ||
-    t>=fit.time+.13 || t<fit.time || abs(fit.height-height)>.019 ||
-    abs(vimDot(fit.basis,basis))<.99985 || hypot(x-fit.x,z-fit.z)>.035){
-    fit=action.armContact={appearance:appliedVimShape,side:sideRest,time:t,height,basis,x,z,arms:[3,6].map(index=>
-      vimSleepArmTargets(a,base,basis,vimLimbPivot(index,rotations,shifts),index,sideRest,size))};
-  }
-  for(const [i,index] of [3,6].entries()){
-    const solution=fit.arms[i], side=i===0?1:-1;
-    if(!solution) continue;
-    const result=new Map(), shoulder=vimLimbPivot(index,rotations,shifts);
-    const oldWrist=vimLimbPivot(index+2,rotations,shifts), oldElbow=vimLimbPivot(index+1,rotations,shifts);
-    const wrist=oldWrist.map((v,k)=>mix(v,solution.target[k],weight));
-    const elbow=oldElbow.map((v,k)=>mix(v,solution.preferred[k],weight));
-    const relaxed=rotations[index+2];
-    const hand=vimSwimJointFrame([.78,-.57,side*.27],[-.137,-.535,-side*.834],solution.finger,solution.palm);
-    const flip=vimDot(relaxed,hand)<0?-1:1;
-    const q=relaxed.map((v,k)=>mix(v,flip*hand[k],weight));
-    const n=hypot(...q)||1;
-    vimChain(index,shoulder,wrist,[0,-1,0],q.map(v=>v/n),result,elbow);
-    for(const [j,[rot,start]] of result){
-      rotations[j]=rot;shifts[j]=vimVector(start,rotateVimJoint(rot,vimRigJoints[j]));
+  const base=[x,height,z],inv=[-basis[0],-basis[1],-basis[2],basis[3]];
+  const world=p=>rotateVimJoint(basis,p).map((v,k)=>v+base[k]);
+  const local=p=>rotateVimJoint(inv,vimVector(p,base));
+  const f=rotateVimJoint(basis,[0,-1,0]),h=hypot(f[0],f[2])||1;
+  const along=[f[0]/h,0,f[2]/h],right=[-along[2],0,along[0]];
+  const move=(p,d,r)=>p.map((v,k)=>v+d*along[k]+r*right[k]);
+  const length=i=>hypot(...vimVector(vimRigJoints[i+1],vimRigJoints[i]));
+  const floorAt=p=>vimRestSurface(a,p[0],p[2]);
+  const result=new Map();
+  function link(p,len,angle,pad,rest,blend){
+    let dest=move(p,len*cos(angle),len*sin(angle));
+    for(let n=0;n<3;n++){
+      const dy=clamp(mix(floorAt(dest)+pad*size,rest,blend)-p[1],-.98*len,.98*len);
+      const run=sqrt(max(0,len*len-dy*dy));
+      dest=move(p,run*cos(angle),run*sin(angle));dest[1]+=dy;
     }
+    return dest;
+  }
+  for(const i of [3,6]){
+    const side=i===3?1:-1, lower=sstep(0,1,side*sideRest),upper=sstep(0,1,-side*sideRest);
+    const root=world(vimLimbPivot(i,rotations,shifts));
+    // Protract the lower shoulder a little instead of raising the whole pelvis.
+    root[1]+=min(.041*size,max(0,floorAt(root)+.06*size-root[1]));
+    const shoulder=local(move(root,0,.026*size*side*lower));
+    const flank=world([.068*size,-.56*size,side*.148*size]);
+    const elbow=link(world(shoulder),length(i),side*(.52+1.14*lower-.93*upper),.043,flank[1],upper);
+    const lift=4*lower*(1-lower);
+    const free=link(elbow,length(i+1),side*(-.32+4.02*sstep(.04,.77,lower)),.051,
+      elbow[1]+.118*size,lift);
+    const abdomen=world([.146*size,(-.63+.021*sin(t*.28))*size,side*.073*size]);
+    const dir=vimVector(free,elbow).map((v,k)=>mix(v,abdomen[k]-elbow[k],upper));
+    const scale=length(i+1)/(hypot(...dir)||1);
+    const mid=local(elbow),end=local(elbow.map((v,k)=>v+dir[k]*scale));
+    const fingers=rotateVimJoint(inv,move([0,0,0],cos(2.84*lower),-side*(.20+.31*lower)))
+      .map((v,k)=>mix(v,[0,-.55,-side*.84][k],upper));
+    const palm=rotateVimJoint(inv,[0,-1,0]).map((v,k)=>mix(v,[-1,0,0][k],upper));
+    const hand=vimSwimJointFrame([.78,-.57,side*.27],[-.137,-.535,-side*.834],fingers,palm);
+    result.set(i,[vimJointAlignment(vimVector(vimRigJoints[i+1],vimRigJoints[i]),vimVector(mid,shoulder)),shoulder]);
+    result.set(i+1,[vimJointAlignment(vimVector(vimRigJoints[i+2],vimRigJoints[i+1]),vimVector(end,mid)),mid]);
+    result.set(i+2,[hand,end]);
+    const j=i+6,hip=vimLimbPivot(j,rotations,shifts),p=world(hip);
+    const reach=length(j)+length(j+1)-size*(.009+.028*lower+.080*upper);
+    const offset=side*size*(.052-.105*lower-.213*upper);
+    let ankle=move(p,reach,offset);
+    for(let pass=0;pass<4;pass++){
+      const dy=clamp(floorAt(ankle)+(.056-.007*lower-.032*upper)*size-p[1],-.94*reach,.94*reach);
+      ankle=move(p,sqrt(max(0,reach*reach-offset*offset-dy*dy)),offset);
+      ankle[1]+=dy;
+    }
+    const pole=rotateVimJoint(inv,move([0,1-.89*(lower+upper),0],0,side*(lower-upper)));
+    vimChain(j,hip,local(ankle),pole,qAxis(0,0,1,-.28),result);
+  }
+  for(const [j,[q,start]] of result){
+    const prev=rotations[j],old=vimLimbPivot(j,rotations,shifts),sign=vimDot(prev,q)<0?-1:1;
+    const blend=q.map((v,k)=>mix(prev[k],v*sign,weight)),norm=hypot(...blend)||1;
+    rotations[j]=blend.map(v=>v/norm);
+    shifts[j]=vimVector(start.map((v,k)=>mix(old[k],v,weight)),rotateVimJoint(rotations[j],vimRigJoints[j]));
   }
 }
 function collectVimWadeContacts(positions,normals,skin){
@@ -29967,7 +29995,7 @@ function vimSupportHeight(a,x,z,facing,rotations,shifts,ignoreArms=false) {
   let height=-Infinity;
   const mesh=vimAvatar.shore;
   for(const sample of mesh.contacts){
-    if(!vimContactVisible(a,sample.material) || ignoreArms && sample.joints[0]>=3 && sample.joints[0]<=8) continue;
+    if(!vimContactVisible(a,sample.material) || ignoreArms && sample.joints[0]>=3) continue;
     const [dx,dy,dz]=rotateVimJoint(facing,vimContactVertex(mesh,sample,rotations,shifts));
     height=max(height,vimRestSurface(a,x+dx,z+dz)-dy);
   }
@@ -30539,7 +30567,7 @@ function setVimAvatarPose(data,a=vim) {
   // On shore, roll sideways about the forward axis. In water, bank around the tilted spine.
   const recoveryTurn=recovery?qAxis(dry?1:0,dry?0:1,0,TAU*sstep(.16,.84,progress)):null;
   const facing=recoveryTurn?qMul(spin,dry?qMul(recoveryTurn,tilt):qMul(tilt,recoveryTurn)):
-    qMul(spin,qMul(qAxis(1,0,0,bank*rollDown+sideRest*.94),qMul(tilt,roll)));
+    qMul(spin,qMul(qAxis(1,0,0,bank*rollDown+sideRest*1.24),qMul(tilt,roll)));
   const focusTask=dry && ['gear','learn','build','write','review','revise','clothes','fish','seed','plant','material','harvest','bloom','snack','roomUse','roomBuild','brushArt','hangArt','hangPoster','moveFurniture','paintRoom','lamp'].includes(task);
   const elapsed=focusTask ? (a.landAction.seconds??0)+t-a.landAction.until : 0;
   const paintingFacing=task!=='brushArt' || abs(turnDelta(F[YAW],0))<.32;
@@ -30632,12 +30660,6 @@ function setVimAvatarPose(data,a=vim) {
     local[leg]=qAxis(0,0,1,cycle*(dry&&lie===0?.46:dry?0:.27)+sitting*.94+.79*crouch+(task==='bedSleep'?.014*lie:0)+(bathing?.swim??0)*.20*sin((bathing?.cycle??0)+side*1.57));
     local[leg+1]=qAxis(0,0,1,-max(0.,cycle)*(dry&&lie===0?.60:dry?0:.52)-sitting*1.17-1.44*crouch-(task==='bedSleep'?.032*lie:0)-(bathing?.swim??0)*(.23+.19*sin((bathing?.cycle??0)+side*1.57)));
     local[leg+2]=qAxis(0,0,1,dry?cycle*.12-lie*(task==='bedSleep'?.12:.30)+crouch*.53:mix(finPitch,.03,landing?.wade??0)+cycle*.17);
-    if(abs(sideRest)>.001){
-      const onTop=(side*sideRest>0?1:.42)*abs(sideRest);
-      local[leg]=qMul(qAxis(1,0,0,side*.16*onTop),qMul(local[leg],qAxis(0,0,1,.64*onTop)));
-      local[leg+1]=qMul(local[leg+1],qAxis(0,0,1,-.94*onTop));
-      local[leg+2]=qMul(local[leg+2],qAxis(1,0,0,-side*.19*onTop));
-    }
     if(recovery){
       local[arm]=qMul(qAxis(0,0,1,.62*tuck),qAxis(1,0,0,side*(.68+.19*tuck)));
       local[arm+1]=qAxis(0,0,1,-.12-1.14*tuck);
@@ -30829,7 +30851,7 @@ function setVimAvatarPose(data,a=vim) {
     data.set(rotation,8+index*8);
     data.set(shift,12+index*8);
   });
-  if((sleeping || task==='sun') && lie>.84){
+  if(task==='sun' && lie>.84){
     const weight=sstep(.84,1,lie), action=a.landAction, x=F[CX],z=F[CZ];
     let fit=action.limbContacts;
     if(!fit || fit.appearance!==appliedVimShape || abs(fit.side-sideRest)>.026 ||
@@ -30853,20 +30875,28 @@ function setVimAvatarPose(data,a=vim) {
     const moving=sleep && abs(sideRest)>.012;
     const independent=sleeping && lie>.84;
     let support=action.supportHeight;
-    if(lie<1 || support===undefined || moving && t>=(action.nextSleepSupport??0) ||
+    if(lie<1 || support===undefined || sleeping && abs((action.lastSupportSide??2)-sideRest)>.001 ||
         action.restWasMoving!==Boolean(moving) || action.usedLimbFit!==action.limbContacts){
       support=vimSupportHeight(a,F[CX],F[CZ],facing,rotations,shifts,independent);
+      if(independent){
+        const shoulder=rotateVimJoint(facing,vimLimbPivot(sideRest>0?3:6,rotations,shifts));
+        support=max(support,vimRestSurface(a,F[CX]+shoulder[0],F[CZ]+shoulder[2])+.021*size-shoulder[1]);
+      }
       if(lie===1){
         action.supportHeight=support;
-        action.nextSleepSupport=t+.15;
+        action.lastSupportSide=sideRest;
         action.restWasMoving=Boolean(moving);
         action.usedLimbFit=action.limbContacts;
       }
     }
+    if(independent){
+      support=action.smoothedHeight=action.smoothedHeight===undefined? support:
+        mix(action.smoothedHeight,support,1-exp(-16*poseDt));
+    }else delete action.smoothedHeight;
     modelHeight=mix(action.anchor[1]+heightOffset+.032,support,sstep(0,.12,lie));
     if(independent){
       poseVimSleepArms(a,F[CX],F[CZ],modelHeight,facing,rotations,shifts,sideRest,size,sstep(.84,.99,lie),t);
-      for(let index=3;index<=8;index++){
+      for(let index=3;index<=14;index++){
         data.set(rotations[index],8+index*8);
         data.set(shifts[index],12+index*8);
       }
@@ -31592,7 +31622,7 @@ function compactVimExportMesh(model){
 
 function vimExportGLB(model,texture){
   const {point,normal,joints,weights,uv,center,groups,minValue,maxValue}=model;
-  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.1.44'},scene:0,scenes:[{nodes:[0,1]}],
+  const doc={asset:{version:'2.0',generator:'Beyond the Kelp Line 2.1.45'},scene:0,scenes:[{nodes:[0,1]}],
     nodes:[{name:'VIM',mesh:0,skin:0}],meshes:[],skins:[],accessors:[],bufferViews:[],buffers:[{}],
     materials:[],images:[],textures:[{source:0,sampler:0}],samplers:[{magFilter:9729,minFilter:9987,wrapS:33071,wrapT:33071}]};
   const chunks=[];
@@ -32020,7 +32050,7 @@ function sampleVimDebug(){
 }
 function vimDebugLogFile(){
   return new Blob([
-    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.1.44',dropped:vimDebugDropped})+'\n',
+    JSON.stringify({format:'Beyond the Kelp Line debug log',version:'2.1.45',dropped:vimDebugDropped})+'\n',
     ...vimDebugLog.map(entry=>JSON.stringify(entry)+'\n'),
   ],{type:'text/plain'});
 }
