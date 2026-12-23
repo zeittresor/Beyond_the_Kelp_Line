@@ -1,6 +1,6 @@
 # Abyssal Garden - Extended Beyond the Kelp Line Version
 
-## What's New in Beyond the Kelp Line (v2.1.42)
+## What's New in Beyond the Kelp Line (v2.2.1)
 
 A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyssal-garden), transforming the original underwater exploration demo into an interactive world with autonomous virtual life.
 
@@ -11,6 +11,7 @@ A substantially expanded fork of [Abyssal Garden](https://github.com/Noniv/abyss
 - 🤖 **VIM (Virtual Intelligence Matrix)** – an autonomous virtual character with simulated behavior, memory, learning and exploration
 - 🧠 Visual cortex activity, behavioral tracking, research logs and exploration history
 - 👤 Advanced VIM character editor with body and face customization, hairstyles, clothing, colors and textures
+- 👨‍🚀 Embedded 35.184 parameter "daughter" Model (inspirat from the EIM1 "daughter" model incident) to learning from the VIM
 - 👗 Collect, change and customize clothing and equipment
 - 🏠 Autonomous building, resource gathering, gardening and home development
 - 🌱 Collect seeds, grow plants and harvest fruits
