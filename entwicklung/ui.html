@@ -1,0 +1,18 @@
+<div id="tl-radio" hidden></div>
+<dialog id="tide-lab">
+<header><strong>TideLab · Generationen</strong><button id="tl-close" type="button">Schließen</button></header>
+<p>Die Simulation läuft in der VIM-Beobachtung. Die Tochter ist eine lokale Lernsonde, kein EIM1-Modell. Ihre Äußerungen sind keine Belege für Erleben.</p>
+<div class="tl-row"><select id="tl-entity" aria-label="Identität"></select><select id="tl-scope"><option value="self">Eigenes Journal</option><option value="all">Gemeinsames Journal</option></select>
+<button id="tl-motif">Motiv hören</button><button id="tl-art">Bild sichern</button></div>
+<h3 id="tl-name"></h3><div id="tl-info"></div>
+<div class="tl-cols">
+<div><small id="tl-metrics">Versuche · Wert · mittlerer Schätzfehler · Interesse</small><pre id="tl-data"></pre></div>
+<pre id="tl-list"></pre></div>
+<details><summary>Sicherungen &amp; Modellverwaltung</summary>
+<p>Die normale Spielstanddatei enthält das Labor nicht. Vor Versionswechsel oder Browserwechsel die Gesamtsicherung exportieren. Wiederherstellung nur im Hauptmenü.</p>
+<div class="tl-row"><button id="tl-full">Gesamtsicherung</button><button id="tl-one">Einzelprofil</button><button id="tl-log">Chronik · JSON</button></div>
+<div class="tl-row"><button id="tl-copy">Checkpoint</button><select id="tl-copies"></select><button id="tl-revert">Wiederherstellen</button></div>
+<div class="tl-row"><label>Import · Sicherung, Begleiter oder Tidenwort/1 <input type="file" id="tl-file" accept=".json"></label><button id="tl-reset">Neuer Lernzweig</button></div>
+<p>Einzelimport erzeugt bei gleicher ID eine Kopie. VIM mit der Spielwelt über die Gesamtsicherung wiederherstellen. Gewichte nur mit Nutzungsrecht laden.</p>
+</details><output id="tl-state"></output>
+</dialog>

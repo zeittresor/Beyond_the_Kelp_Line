@@ -1,3 +1,45 @@
+## 2.2.1 · Tochter-Modus in den Optionen
+
+- Hauptmenü wie vor 2.2.0. Optionen → Funktionsschalter → Tochter-Modus. Funk im Bild beim Einschalten automatisch an, Messdaten aus, beide sowie Entwicklungsmeldungen nur im aktiven Modus einstellbar. Der Funk zeigt Text, keine Audioübertragung.
+- VIM lernt in der erweiterten Welt in der VIM-Beobachtung auch allein. Ihr Journal und die Sicherungen sind immer in den Optionen erreichbar. Namens- und Kontaktentscheidungen bleiben auf den Tochter-Modus begrenzt.
+- Neue Tochter startet als „Tochter“. VIM trifft später anhand gemeinsamer Erfahrungen und eigener Vorlieben einmalig eine regelbasierte Namenswahl. ID, Biografie und Entwicklung bleiben beim Ausschalten erhalten. Beim erneuten Einschalten erfolgt ein Neustart der aktuellen Bewegung neben VIM, nicht der Identität.
+- Neuer Test tidelab-options.mjs mit simulierten Bedienelementen und Speicher. Details und Grenzen in TECHNIK_2.2.1.md.
+
+## 2.2.0 · TideLab – experimentelle Testfassung
+
+- Optionales Labor in der erweiterten Welt: Luma als zweite bewegliche Entität, fünf kompetenzabhängige Phasen, Fürsorge, soziale Rückmeldung, lokale Erkundung und eigene Fundgeschichte.
+- Lernende Zielbewertung der VIM mit zeitversetztem Ergebnisfenster. Persönlicher neuronaler Handlungskopf der Sonden, Tidenwort/1 für kurze Äußerungen, Wortanpassung, Motive, Verse, Pigmentproben, Stationsbilder und Paint-Übernahme.
+- Profile, Entscheidungswerte, Funk, Entwicklungsmeldungen, gemeinsame Chronik, Checkpoints, rotierende Sicherungen und Modelldateien. Labor separat sichern, normale Savegames enthalten es nicht.
+- 34 Node-Prüfungen inkl. simulierter Interaktion und Speicherfehler. Keine Browser-/VR-Abnahme. Kein EIM1, keine freie Konversation; lokale Sonde statt unabhängiger humanoider Fernnavigation. Offene Punkte und Versuchsplan: TECHNIK_2.2.0.md.
+
+## 2.1.47 · Kurzfassung aus dem HTML-Stand rekonstruiert
+
+- Höher aufgelöstes Stationsatelier mit Import, Reef Pulse und zwölf Nereide-Relikte mit Musik.
+
+## 2.1.46
+
+- Optionen → Funktionsschalter → VIM-Meldungen zu Funden, Ausrüstung und Garten. Standard: an. Die Einstellung wird lokal gespeichert. Ausschalten verwirft auch noch wartende Meldungen, unabhängig von normalen Erfolgen.
+- Rechts oben: Entdeckung, tatsächliche Übernahme mit Menge, Ausrüstungswechsel, Bau und Pflanzung. Gleichzeitige Einträge werden in Dreiergruppen angezeigt.
+- Freiwilliger Rundblick nur im oberen 5-m-Bereich, nach Landgang frühestens nach 75–135 s. 30 % Chance je geeignetem Versuch. Bei Sichtkontakt 50 % Chance auf eine grobe Richtung für bis zu 24 s. Ab 95/190/350 m erhält Erkundung für 75/120/155 s Vorrang vor Routinewegen. Keine Sperre für notwendige Aufstiege.
+- VIM an Land: Ambient blendet bis 10 m Küstenabstand aus und bleibt bis zur Rückkehr ins Wasser gedämpft. Wellen bei der Hütte auf 20 % des normalen Pegelfaktors.
+- Erweiterte Welt: regional gemischte Bodenbesiedlung, Fischschwärme in mehreren Wasserschichten, Kraken sowie drei Orca- und vier Kalmar-Reviere. Bodenbewuchs wird beim Annähern nachgeladen.
+- Saatgutdosen bei benannten Fundorten, Regionen, Expeditionsfeldern und Schloten. Vier Saatarten einschließlich neuer Lagunenbeere (Ernte zählt zum Beerenvorrat). Bei trockenen Orten im vorgelagerten Wasser, bei Höhlenluft am Zugang. Ohne freien Platz im Suchradius entfällt die Dose mit Konsolenhinweis.
+
+## 2.1.45
+
+- Schlaf: kontinuierliche Armführung, untere Schulter nach vorn, Hände nahe Kopf und Bauch in Seitenlage, getrennte Beinziele mit Höhenanpassung an die Liegefläche.
+- Riffatoll: breitere Sandzone und westliche Flachwasserzunge, acht mögliche Anlandeachsen, feinere Wegsuche mit Prüfung von Abkürzungen.
+- Erweiterte Welt: bis zu 28 zusätzliche Riffgruppen (12 bei niedrigem Detail), Schwärme über den Riffen und im Freiwasser, mehr Küstenvegetation und zusätzliche Routen für Küstentiere.
+- Speicherformat bleibt bei Version 1. Neue Tests und Hinweise in REVIEW_2.1.45.md.
+
+## 2.1.44
+
+- Optionen: Das Cheat-Eingabefeld steht am Ende und ist nur im Debug-Modus sichtbar.
+- `daydream`: 14:20 Uhr, sofort klarer Himmel und warme Temperaturen. Bei laufender Weltzeit setzen sich Tages- und Wetterwechsel danach normal fort.
+- `ohgodohgodohgod`: Depot an der Kiste auf der Hauptinsel mit Ausrüstung, Kleidung, Vorräten, Notenblättern und den unterstützten Sammelfunden. Spieler und VIM behalten ihre jeweiligen Inventare und Verwendungsregeln.
+- `bugbuggy`: Zwei getrennte Amphibienbuggys auf der Hauptinsel. Befreundete VIM kann mit ihrem eigenen Fahrzeug folgen oder eine Fahrt anführen.
+- VIMs Galerie: Archiviert die tatsächlich angespielten Instrumental-Arrangements, auch Standardstücke. WAV, MIDI und ProTracker-MOD; für Gitarre zusätzlich Tabulatur. Leichte Variationen in Tempo, Akzenten und Rhythmus werden separat benannt.
+
 ## 2.1.43
 
 - Der Buggy ist amphibisch. Das Fahrwerk behält im Gelände mehr Antrieb, kann beim Rangieren die Fahrtrichtung ändern und folgt im Wasser der Oberfläche mit teilweise eingetauchtem Rumpf. Die Karosserie hat eine matte Tarnlackierung.
