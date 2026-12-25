@@ -7,9 +7,13 @@ const tideLab=(()=>{
  let state=defaults(),db,ready=false,queue=[],epoch=0,dirty=false,delay=0,selected='',status='',elapsed=0,refresh=0;
  const mother=()=>state.actors[0], children=()=>state.actors.slice(1);
  const models=()=>[...C.models].filter(([k])=>k!=='base');
+ const crcTable=Uint32Array.from({length:256},(_,c)=>{
+   for(let i=0;i<8;i++)c=(c>>>1)^((c&1)?0xedb88320:0);
+   return c;
+ });
  const checksum=text=>{
    let c=0xffffffff;
-   for(const n of new TextEncoder().encode(text)){c^=n;for(let i=0;i<8;i++)c=(c>>>1)^((c&1)?0xedb88320:0);}
+   for(const n of new TextEncoder().encode(text))c=(c>>>8)^crcTable[(c^n)&255];
    return (c^0xffffffff)>>>0;
  };
  function pack(data){const text=JSON.stringify(data);return {text,crc32:checksum(text)};}
@@ -125,9 +129,9 @@ const tideLab=(()=>{
  }
  const alive=()=>ready&&expandedWorld;
  const family=()=>alive()&&state.enabled;
- const dist=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]));
+ const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2]);
  const pos=()=>[F[CX],F[CY],F[CZ]];
- const clear=p=>densityDistance(...p)<-.19&&vimRockClearance(...p)>.18;
+ const clear=p=>densityDistance(...p,true)<-.19&&vimRockClearance(...p)>(p[1]>=-9?.19:.18);
  const path=(p,q)=>{
    const n=Math.ceil(dist(p,q)/.48);
    for(let i=1;i<=n;i++)if(!clear(p.map((x,j)=>mix(x,q[j],i/n))))return false;return true;
@@ -200,28 +204,50 @@ const tideLab=(()=>{
    emit(a,'Funk',verse,{packet:{to:b.id,kind:'Motiv',notes},via:'Neuronaler Vers + stochastische Variation'});
    emit(b,'Erbe',verse,{from:a.id,notes,via:'Gemeinsames Motiv'});a.skill[3]++;
  }
+ // Transient dynamics: don't serialize old velocity across reloads or rescues.
+ const swimmers=new WeakMap();
+ const wrapAngle=x=>Math.atan2(Math.sin(x),Math.cos(x));
  function move(a,dt,index){
    const p=pos(),q=a.pos;
-   const bearing=F[YAW]+(index%2?-1:1)*(.78+index*.17);
-   const dock=[p[0]+1.22*Math.sin(bearing),p[1]+.18+.09*Math.sin(state.clock*2+index),p[2]-1.22*Math.cos(bearing)];
-   const safe=clear(dock)&&path(p,dock)?dock:p;
-   if(!q||dist(q,p)>32||!clear(q)){
+   const f=F[YAW]+(index%2?-1:1)*(.78+index*.17);
+   let m=swimmers.get(a);
+   if(!q||!m){
+     m={bearing:f,yaw:-F[YAW],pitch:0,bank:0,v:[0,0,0],beat:index,until:0};
+     swimmers.set(a,m);
+   }
+   m.bearing+=wrapAngle(f-m.bearing)*(1-Math.exp(-3.2*dt));
+   const bearing=m.bearing,c=Math.cos(bearing),s=Math.sin(bearing);
+   const dock=[p[0]+1.34*s,p[1]+.18+.075*Math.sin(state.clock*1.6+index),p[2]-1.34*c];
+   // Recheck the whole corridor on travel or at 8 Hz; individual steps always collide.
+   if(a.age>=m.until||!m.center||dist(p,m.center)>.32||dist(dock,m.dock)>.36){
+     m.open=clear(dock)&&path(p,dock);m.until=a.age+.125;m.center=p;m.dock=dock;
+   }
+   const safe=m.open?dock:p, gap=q?dist(q,p):Infinity;
+   if(!q||gap>32||!clear(q)||a.blocked>2){
      if(q&&a.age>=(a.nextRescue||0)){a.nextRescue=a.age+6;emit(a,'Bergung','Rückholanker',{via:'Sicherheitsversatz',from:q,to:safe});a.tension=clamp(a.tension+.25);}
-     a.pos=safe;a.pending=null;return;
+     a.pos=clear(safe)?safe:p;a.blocked=0;m.v.fill(0);m.until=0;
+     if(a.pending)a.pending.failed=true;
+     return;
    }
-   let dest=a.pending?.dest??safe;
-   if(dist(q,p)>6+3*a.phase||a.energy<.15)dest=safe;
-   const n=dist(q,dest),speed=dist(q,p)>4?9:2.7;
-   if(n<.08)return;
-   const next=q.map((x,i)=>mix(x,dest[i],Math.min(1,dt*speed/n)));
-   if(path(q,next)){a.pos=next;a.blocked=Math.max(0,a.blocked-dt);}
+   const leash=6+3*a.phase;
+   if(gap>leash&&a.pending?.dest)a.pending.failed=true;
+   const dest=a.pending?.failed||a.energy<.15?safe:(a.pending?.dest??safe);
+   const n=dist(q,dest),speed=Math.min(5*n,2.7+6.3*clamp((gap-2.6)/4.3));
+   const blend=1-Math.exp(-12*dt);
+   for(let j=0;j<3;j++)m.v[j]+=((dest[j]-q[j])*speed/Math.max(.001,n)-m.v[j])*blend;
+   const next=q.map((x,j)=>x+m.v[j]*dt);
+   if(path(q,next)){a.pos=next;a.blocked=Math.max(0,a.blocked-dt*2);}
    else{
-     a.blocked+=dt;
-     const side=[q[0]+dt*Math.cos(bearing),q[1]+dt,q[2]+dt*Math.sin(bearing)];
-     if(clear(side))a.pos=side;
-     if(a.blocked>2){a.pos=safe;a.blocked=0;a.tension=clamp(a.tension+.32);if(a.pending)a.pending.failed=true;
-       emit(a,'Bergung','Blockierter Weg',{via:'Sicherheitsversatz'});}
+     a.blocked+=dt;m.until=0;
+     const side=[q[0]+dt*c,q[1]+dt,q[2]+dt*s];
+     if(clear(side)){a.pos=side;m.v=[c,1,s];}else m.v.fill(0);
    }
+   const [dx,dy,dz]=m.v,h=Math.hypot(dx,dz);
+   const turn=h>.17?wrapAngle(Math.atan2(-dx,-dz)-m.yaw):0;
+   m.yaw=wrapAngle(m.yaw+clamp(turn*(1-Math.exp(-6*dt)),-3.6*dt,3.6*dt));
+   m.bank+=(clamp(-turn*.32,-.38,.38)-m.bank)*(1-Math.exp(-5*dt));
+   m.pitch+=(clamp(Math.atan2(dy,h+.3),-.55,.55)-m.pitch)*(1-Math.exp(-5*dt));
+   m.beat+=dt*(2.45+Math.min(3.2,h*.85));
  }
  function decide(a,v){
    const b=mother(),parent=social(b,a),p=pos(),d=dist(a.pos,p),wet=!walking;
@@ -322,11 +348,12 @@ const tideLab=(()=>{
      const needs=v.life.homeNeeds;
      b.energy=needs.energy;b.tension=clamp((1-needs.warmth)*.45+(v.waterStall||0)*.25+b.tension*.96);
      let inferred=false;
-     if(state.enabled)children().forEach((a,i)=>{
+     if(state.enabled)for(let i=0;i<state.actors.length-1;i++){
+       const a=state.actors[i+1];
        a.age+=dt;move(a,Math.min(dt,.1),i);
        a.energy=clamp(a.energy+dt*(a.pending?.k===4?.059:-.006));
        if(!inferred&&a.age>=(a.next||0)){decide(a,v);inferred=true;}
-     });
+     }
      if(state.trace&&state.clock>=state.trace.when){
        const t=state.trace;state.trace=null;
        const net=clamp((needs.energy-t.energy)+(needs.warmth-t.warmth)*.5+(needs.hygiene-t.hygiene)*.3+
@@ -360,26 +387,56 @@ const tideLab=(()=>{
  }
  function drawing(){return family()?children().find(a=>a.art)?.art:null;}
  const bodies=[];
+ function youngRay(i){
+   const mesh=new LakeMesh(),tint=(i%3)*.5;
+   // Dorsal and ventral surfaces meet at the rim. UVs occupy the colour channels.
+   for(const side of [1,-1]){
+     mesh.patch(32,18,(u,v)=>{
+       const x=2*u-1,r=Math.abs(x),core=Math.exp(-x*x*15);
+       const chord=Math.sqrt(Math.max(0,1-x*x))*(.067+.115*core+.049*(1-r));
+       const y=(.016+.056*core)*(1-r*r)*Math.sin(Math.PI*v)*side-.024*r*r;
+       return [.415*x,y,.105*r*r+chord*(v*2-1)+.022*core];
+     },(u,v)=>[u,v,tint,side>0?1:0],76);
+   }
+   for(const side of [-1,1]){
+     const x=side*.09;
+     mesh.ball(x,.026,-.108,.033,.026,.041,[.042,.19,.21],58,0,0,6,9);
+     mesh.ball(x+side*.013,.034,-.129,.018,.016,.02,[.005,.014,.028],58,0,0,6,9);
+     mesh.ball(x+side*.017,.043,-.144,.005,.005,.005,[.82,.95,1],15,0,0,4,6);
+     mesh.patch(9,8,(u,v)=>{
+       const r=.024*(1-.83*u);
+       return [side*(.058+.021*Math.sin(u*3.14))+r*Math.cos(v*TAU),-.009-.035*u*u+r*Math.sin(v*TAU),-.115-.132*u];
+     },u=>[.07+.21*u,.29+.35*u,.32+.33*u],58);
+   }
+   mesh.patch(18,7,(u,v)=>{
+     const r=.021*(1-.91*u);
+     return [r*Math.cos(v*TAU),r*Math.sin(v*TAU),.165+.37*u];
+   },u=>[.04+.04*u,.21+.17*u,.28+.15*u],58);
+   const m=mesh.upload();m.rest=new Float32Array(mesh.data);m.bind=m.rest.slice();m.posed=m.rest.slice();return m;
+ }
  function draw(r){
    if(!family()||!vim)return;
    children().forEach((a,i)=>{
-     if(!a.pos||dist(pos(),a.pos)>36||dist(pos(),a.pos)<.5)return;
-     if(!bodies[i]){
-       const m=new LakeMesh(),light=[[.24,1,.84],[1,.57,.3],[.77,.5,1]][i%3];
-       m.ball(0,0,0,.142,.094,.185,[.07,.23,.32],58);
-       m.ball(0,.034,-.071,.121,.078,.115,light,55);
-       for(const s of [-1,1]){
-         m.ball(.156*s,-.012,0,.134,.016,.095,light,58,s*.17);
-         m.ball(.058*s,.018,-.179,.029,.03,.021,[.014,.042,.08],58);
+     const swim=swimmers.get(a);
+     if(!a.pos||!swim||dist(pos(),a.pos)>36)return;
+     const m=bodies[i]??=youngRay(i);
+     if(m.last!==state.clock||m.actor!==a){
+       const {beat,yaw,bank,pitch}=swim;
+       for(let j=0;j<m.rest.length;j+=12){
+         const x=m.rest[j],z=m.rest[j+2],wing=Math.max(0,Math.abs(x)-.094),tail=Math.max(0,z-.21);
+         if(wing>0||tail>0){
+           const angle=wing*1.63*Math.sin(beat-3*wing-2*z);
+           const sn=Math.sin(angle)*Math.sign(x),cs=Math.cos(angle);
+           m.bind[j]=x+Math.sign(x)*wing*(cs-1)+.12*tail*Math.sin(beat-8*tail);
+           m.bind[j+1]=m.rest[j+1]+sn*Math.sign(x)*wing+.17*tail*Math.sin(beat-7*tail);
+           m.bind[j+3]=cs*m.rest[j+3]-sn*m.rest[j+4];
+           m.bind[j+4]=sn*m.rest[j+3]+cs*m.rest[j+4];
+         }
        }
-       for(let j=0;j<5;j++)m.ball(0,.02-j*.009,.175+.039*j,.032-.004*j,.026,.033,light,55);
-       const m2=m.upload();m2.bind=new Float32Array(m.data);m2.posed=m2.bind.slice();bodies[i]=m2;
+       const y=Math.sin(yaw/2),Y=Math.cos(yaw/2),x=Math.sin(pitch/2),X=Math.cos(pitch/2),z=Math.sin(bank/2),Z=Math.cos(bank/2);
+       moveBlenderModel(m,a.pos,[Y*x*Z+y*X*z,y*X*Z-Y*x*z,Y*X*z-y*x*Z,Y*X*Z+y*x*z]);
+       m.last=state.clock;m.actor=a;
      }
-     const m=bodies[i],t=state.clock*4+i;
-     for(let j=0;j<m.bind.length;j+=12)m.bind[j+1]=m.bind[j+1]-(m.wing||0)*Math.max(0,Math.abs(m.bind[j])-.14)+Math.sin(t)*.37*Math.max(0,Math.abs(m.bind[j])-.14);
-     m.wing=Math.sin(t)*.37;
-     const dest=a.pending?.dest??pos(),yaw=Math.atan2(a.pos[0]-dest[0],a.pos[2]-dest[2])/2;
-     moveBlenderModel(m,a.pos,[0,Math.sin(yaw),0,Math.cos(yaw)]);
      drawLakeMesh(r,m);
    });
  }
@@ -564,3 +621,4 @@ const tideLab=(()=>{
  }
  return {protect,step,result,bias,drawing,seen,draw,bind,safeSave};
 })();
+
